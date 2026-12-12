@@ -668,6 +668,15 @@ async function build(){
           if(s.full.nb>0&&s.full.ok.length>bestOwned){s.buy=true;s.covers=squadT.filter(t=>s.full.ok.includes(t.id));buy=s;}}
       }
     }
+    // Otherwise: which purchases would let you do the objectives your club can't do at all (in an extra squad)?
+    if(!buy&&cant.length){
+      const cT=cant.map(c=>c.t),extra=buyables(cT,players);
+      if(extra.length){
+        const s=await solve(cT,players.concat(extra),forms,iters,tick);
+        if(s){s.full=evaluate(s.sq,s.slots,squadT);const got=cT.filter(t=>s.full.ok.includes(t.id));
+          if(s.full.nb>0&&got.length){s.buy=true;s.rest=true;s.covers=got;buy=s;}}
+      }
+    }
     st.result={squads,cant,anyT,squadT,all:comp,buy};st.tab=0;
   }catch(e){if(e==='stale')return;console.error(e);st.result={error:String(e)};}
   showProgress(1);renderResult();
@@ -734,10 +743,12 @@ function renderResult(){
     const allOk=!R.cant.length&&S.length===1;
     h+='<div><h2>'+(allOk?'One squad does it all':S.length>1?S.length+' squads cover your objectives':S.length?'Best squad':'Possible if you buy players')+'</h2>'
       +(R.cant.length?'<p class="note" style="margin:6px 0 0">'+R.cant.length+' objective'+(R.cant.length>1?'s':'')+' can\'t be done with your club right now (see the bottom).</p>':'')+'</div>';
-    if(R.buy){const k=R.buy.full.nb,m=R.buy.full.ok.length;
-      h+='<div class="block buytip"><b>Buy '+k+' player'+(k>1?'s':'')+' and '+m+' objectives fit in one squad.</b> <span class="note">Your own club manages '+S.reduce((a,s)=>Math.max(a,s.full.ok.length),0)+' in one squad.</span>'
+    if(R.buy){const k=R.buy.full.nb,m=R.buy.rest?R.buy.covers.length:R.buy.full.ok.length;
+      h+='<div class="block buytip">'+(R.buy.rest
+          ?'<b>Buy '+k+' player'+(k>1?'s':'')+' to also do '+m+' objective'+(m>1?'s':'')+' your club can\'t do yet.</b> <span class="note">They go in an extra squad.</span>'
+          :'<b>Buy '+k+' player'+(k>1?'s':'')+' and '+m+' objectives fit in one squad.</b> <span class="note">Your own club manages '+S.reduce((a,s)=>Math.max(a,s.full.ok.length),0)+' in one squad.</span>')
         +(st.tab!==S.length?' <button class="btn alt" data-tab="'+S.length+'" style="min-height:36px;padding:4px 12px;margin-left:6px">Show me</button>':'')+'</div>';}
-    if(L.length>1)h+='<div class="tabs" role="tablist">'+L.map((s,i)=>'<button role="tab" id="tab'+i+'" aria-selected="'+(i===st.tab)+'" data-tab="'+i+'">'+(s.buy?'With purchases':'Squad '+(i+1))+'<small>'+s.full.ok.length+' objective'+(s.full.ok.length===1?'':'s')+' · '+(s.buy?'buy '+s.full.nb:esc(s.form))+'</small></button>').join('')+'</div>';
+    if(L.length>1)h+='<div class="tabs" role="tablist">'+L.map((s,i)=>'<button role="tab" id="tab'+i+'" aria-selected="'+(i===st.tab)+'" data-tab="'+i+'">'+(s.buy?(s.rest?'Extra, with purchases':'With purchases'):'Squad '+(i+1))+'<small>'+s.full.ok.length+' objective'+(s.full.ok.length===1?'':'s')+' · '+(s.buy?'buy '+s.full.nb:esc(s.form))+'</small></button>').join('')+'</div>';
     const s=L[Math.min(st.tab,L.length-1)];
     const buys=s.buy?s.sq.map((p,i)=>({p,slot:s.slots[i]})).filter(x=>x.p.v):[];
     const hitIdx=new Set();for(const t of R.squadT)if(s.full.ok.includes(t.id))for(const r of t.rules)if(r.k==='count')s.sq.forEach((p,i)=>{if((!r.area||r.area.has(s.slots[i][0]))&&r.test(p))hitIdx.add(i);});
@@ -762,7 +773,7 @@ function renderResult(){
         ?'<tr><td>'+esc(s.slots[i][0])+'</td><td><b>BUY</b> '+esc(buyDesc(p))+'</td><td>'+esc(p.vk==='club'?p.vlabel:'any')+'</td><td>'+esc(p.vk==='league'?p.vlabel:p.vk==='club'&&!String(p.l).startsWith('x')?lname(p.l):'any')+'</td><td>'+esc(p.vk==='nation'?p.vlabel:'any')+'</td><td>'+s.e.chem.per[i]+'</td></tr>'
         :'<tr><td>'+esc(s.slots[i][0])+'</td><td><b>'+p.r+'</b> '+esc(p.n)+'</td><td>'+esc(tname(p.t))+'</td><td>'+esc(lname(p.l))+'</td><td>'+esc(nname(p.na))+'</td><td>'+s.e.chem.per[i]+'</td></tr>').join('')+'</tbody></table></div></div>';
   } else if(!R.cant.length){h+=anyBlock(R.anyT);}
-  if(R.cant.length)h+='<div class="block cant"><h3>Can\'t be done with your club right now</h3><div class="cov">'+R.cant.map(c=>taskLine(c.t,'x','<div class="why">'+esc(c.why)+(R.buy&&R.buy.full.ok.includes(c.t.id)?' Possible if you buy players: see "With purchases".':'')+'</div>')).join('')+'</div></div>';
+  if(R.cant.length)h+='<div class="block cant"><h3>Can\'t be done with your club right now</h3><div class="cov">'+R.cant.map(c=>taskLine(c.t,'x','<div class="why">'+esc(c.why)+(R.buy&&R.buy.full.ok.includes(c.t.id)?' Possible if you buy players: see "'+(R.buy.rest?'Extra, with purchases':'With purchases')+'".':'')+'</div>')).join('')+'</div></div>';
   if(!S.length&&R.cant.length)h+=anyBlock(R.anyT);
   el.innerHTML=h;
 }
