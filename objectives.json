@@ -1,1 +1,1727 @@
-{"fetchedAt": 0, "source": "fut.gg", "groups": []}
+{
+ "fetchedAt": 1797076470304,
+ "source": "fut.gg",
+ "groups": [
+  {
+   "id": "269-daily-fixings",
+   "name": "Daily Fixings",
+   "desc": "Complete these objectives to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": null,
+   "endsAt": "2027-01-14T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/269-daily-fixings/",
+   "order": 2,
+   "rewards": "10x 78+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "269:4632",
+     "title": "Play 10",
+     "text": "Play 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "10x 75-82 Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "269:4631",
+     "title": "Play 7",
+     "text": "Play 7 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "10x 75-82 Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "269:4630",
+     "title": "Play 5",
+     "text": "Play 5 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "5x 75-82 Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "269:4629",
+     "title": "Play 3",
+     "text": "Play 3 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "5x 75-82 Gold Players Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "271-festive-knockout",
+   "name": "Festive Knockout",
+   "desc": "Complete challenges in the Festive Knockout Tournament to earn packs and exclusive rewards! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 18",
+   "endsAt": "2026-12-18T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/271-festive-knockout/",
+   "order": 2,
+   "rewards": "Justin Kluivert",
+   "tasks": [
+    {
+     "id": "271:4657",
+     "title": "Score in 10",
+     "text": "Score at least 1 goal in 10 separate matches in the Festive Knockout Tournament.",
+     "reward": "200 PL Barclaysmen Tokens, 5x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4656",
+     "title": "Score in 8",
+     "text": "Score at least 1 goal in 8 separate matches in the Festive Knockout Tournament.",
+     "reward": "350 SP, 150 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4655",
+     "title": "Score in 6",
+     "text": "Score at least 1 goal in 6 separate matches in the Festive Knockout Tournament.",
+     "reward": "3x 84+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4654",
+     "title": "Score in 4",
+     "text": "Score at least 1 goal in 4 separate matches in the Festive Knockout Tournament.",
+     "reward": "Patrik Schick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4653",
+     "title": "Score 2",
+     "text": "Score at least 2 goals in one match in the Festive Knockout Tournament.",
+     "reward": "150 SP, 100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4652",
+     "title": "Play 5",
+     "text": "Play 5 matches in the Festive Knockout Tournament.",
+     "reward": "80 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "271:4651",
+     "title": "Play 1",
+     "text": "Play 1 match in the Festive Knockout Tournament.",
+     "reward": "3x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "279-festive-knockout-bonus-obj",
+   "name": "Festive Knockout Bonus Obj",
+   "desc": "Compete in the Festive Knockout Tournament to earn rewards! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 18",
+   "endsAt": "2026-12-18T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/279-festive-knockout-bonus-obj/",
+   "order": 2,
+   "rewards": "3x 86+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "279:4715",
+     "title": "Win Tournament twice",
+     "text": "Win the Festive Knockout Tournament twice.",
+     "reward": "250 PL Barclaysmen Tokens, 5x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "279:4714",
+     "title": "Win Tournament",
+     "text": "Win the Festive Knockout Tournament.",
+     "reward": "3x 85+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "279:4713",
+     "title": "Win the QF",
+     "text": "Win the QF in the Festive Knockout Tournament.",
+     "reward": "150 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "279:4712",
+     "title": "Win 3",
+     "text": "Win 3 matches in the Festive Knockout Tournament.",
+     "reward": "Artem Dovbyk",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "297-liga-bbva-mx-global-stage",
+   "name": "Liga BBVA MX - Global Stage",
+   "desc": "Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 18",
+   "endsAt": "2026-12-18T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/297-liga-bbva-mx-global-stage/",
+   "order": 2,
+   "rewards": "Pentapichichi evo, 15000 Coins",
+   "tasks": [
+    {
+     "id": "297:4874",
+     "title": "Full Shift",
+     "text": "Play 7 matches with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "297:4873",
+     "title": "Victory Lap",
+     "text": "Win 3 matches with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "297:4872",
+     "title": "Squeaky Clean",
+     "text": "Keep a clean sheet with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "297:4871",
+     "title": "Perfect Timing",
+     "text": "Score a volley in any FUT game mode with a player from Mexico in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "Mexico",
+       "ids": [
+        83
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "297:4870",
+     "title": "Thread the Needle",
+     "text": "Assist 1 goal with a through ball in 3 separate matches with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "297:4869",
+     "title": "Top Scorer",
+     "text": "Score 15 goals in any FUT game mode with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "295-liga-bbva-mx-homegrown",
+   "name": "Liga BBVA MX - Homegrown",
+   "desc": "Bring the energy of the stadium to the pitch with Liga BBVA MX's finest. Complete all challenges to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 18",
+   "endsAt": "2026-12-18T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/295-liga-bbva-mx-homegrown/",
+   "order": 2,
+   "rewards": "1 of 3 Liga BBVA MX Player Pick, Award item",
+   "tasks": [
+    {
+     "id": "295:4866",
+     "title": "Unstoppable",
+     "text": "Win 5 matches with min. 3 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "295:4865",
+     "title": "Perfection",
+     "text": "Keep a clean sheet for 2 matches with a player from Mexico in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Stadium Theme, Stadium item",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "295:4864",
+     "title": "Playmaker",
+     "text": "Assist 10 goals with min. 5 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Stadium Background Tifo, Stadium Tifo",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "295:4863",
+     "title": "Goal Machine",
+     "text": "Score 15 goals in any FUT game mode with min. 5 Liga BBVA MX players in your starting 11.",
+     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Hugo Sánchez 2 Tifo",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "273-play-3",
+   "name": "Play 3",
+   "desc": "Complete these objectives to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/273-play-3/",
+   "order": 2,
+   "rewards": "4x 85+ Gold Players Pack, 250 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "273:4681",
+     "title": "Play 3",
+     "text": "Play 3 matches in any FUT game mode.",
+     "reward": "100 Coins",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "244-premier-league-barclaysmen-era-home-kit",
+   "name": "Premier League Barclaysmen Era Home Kit",
+   "desc": "Complete this objective to earn the Premier League Barclaysmen Era Home Kit! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 31",
+   "endsAt": "2026-12-31T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/244-premier-league-barclaysmen-era-home-kit/",
+   "order": 2,
+   "rewards": "Premier League Barclaysmen Era",
+   "tasks": [
+    {
+     "id": "244:3551",
+     "title": "Premier League Finisher",
+     "text": "Score 3 goals in any Football Ultimate Team game mode using players from the Premier League.",
+     "reward": "Gold Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Premier League",
+       "ids": [
+        13
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "267-premier-league-showcase",
+   "name": "Premier League Showcase",
+   "desc": "Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 12",
+   "endsAt": "2026-12-12T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
+   "order": 2,
+   "rewards": "PL Barclaysmen Premium Badge evo, 150 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "267:4605",
+     "title": "Win 8",
+     "text": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
+     "reward": "50 SP, 100 PL Barclaysmen Tokens, Positional Excellence evo",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "PL",
+       "ids": [
+        13
+       ],
+       "n": 7
+      }
+     ]
+    },
+    {
+     "id": "267:4604",
+     "title": "Play 15",
+     "text": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
+     "reward": "50 SP, 80 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "PL",
+       "ids": [
+        13
+       ],
+       "n": 7
+      }
+     ]
+    },
+    {
+     "id": "267:4603",
+     "title": "Premier 10",
+     "text": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode.",
+     "reward": "50 SP, 60 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "PL",
+       "ids": [
+        13
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "267:4602",
+     "title": "Score 25",
+     "text": "Score 25 goals using PL players in any Football Ultimate Team game mode.",
+     "reward": "50 SP, 40 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "PL",
+       "ids": [
+        13
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "267:4601",
+     "title": "Score 5",
+     "text": "Score 5 goals using PL players in any Football Ultimate Team game mode.",
+     "reward": "50 SP, 20 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "PL",
+       "ids": [
+        13
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "283-rivals-across-europe-objective",
+   "name": "Rivals Across Europe Objective",
+   "desc": "Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 18",
+   "endsAt": "2026-12-18T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/283-rivals-across-europe-objective/",
+   "order": 2,
+   "rewards": "Harry Wilson, 100 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "283:4752",
+     "title": "Le Classique",
+     "text": "Score 2 free kick goals while having min 1 player from both Ligue 1 PSG and OM in your starting 11 in any FUT game mode.",
+     "reward": "300 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "PSG",
+       "ids": [
+        73
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "OM",
+       "ids": [
+        219
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4751",
+     "title": "El Clásico",
+     "text": "Score a finesse goal in 5 separate matches while having min 1 player from both LALIGA Real Madrid and FC Barcelona in your starting 11 in any FUT game mode.",
+     "reward": "250 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Real Madrid",
+       "ids": [
+        243
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "FC Barcelona",
+       "ids": [
+        241
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4750",
+     "title": "El Gran Derbi",
+     "text": "Score 3 chip shot goals while having min 1 player from both LALIGA Sevilla FC and Real Betis in your starting 11 in any FUT game mode.",
+     "reward": "120 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Sevilla FC",
+       "ids": [
+        481
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "Real Betis",
+       "ids": [
+        449
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4749",
+     "title": "Der Klassiker",
+     "text": "Score 3 goals from outside the box while having min 1 player from both Bundesliga FC Bayern München and Borussia Dortmund in your starting 11 in any FUT game mode.",
+     "reward": "5x 82+ Gold Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "FC Bayern München",
+       "ids": [
+        21
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "Borussia Dortmund",
+       "ids": [
+        22
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4748",
+     "title": "North London Derby",
+     "text": "Assist with a cross in 4 separate matches while having min 1 player from both Premier League Arsenal and Spurs in your starting 11 in any FUT game mode.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Arsenal",
+       "ids": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "Spurs",
+       "ids": [
+        18
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4747",
+     "title": "Derby d'Italia",
+     "text": "Assist with a through ball in 3 separate matches while having min 1 player from both Serie A Juventus and Lombardia FC in your starting 11 in any FUT game mode.",
+     "reward": "3x 82+ Gold Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Juventus",
+       "ids": [
+        45
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "Lombardia FC",
+       "ids": [
+        131682
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4746",
+     "title": "Derby della Capitale",
+     "text": "Concede less than 2 goals in 3 separate matches while having min 1 player from both Serie A AS Roma and SS Lazio in your starting 11 in any FUT game mode.",
+     "reward": "5x 81+ Gold Players Pack",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "AS Roma",
+       "ids": [
+        52
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "SS Lazio",
+       "ids": [
+        115841
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "283:4745",
+     "title": "North West Derby",
+     "text": "Score at least 1 low driven goal in 5 separate matches while having min 1 player from both Premier League Liverpool and Manchester United in your starting 11 in any FUT game mode.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Liverpool",
+       "ids": [
+        9
+       ],
+       "n": 1
+      },
+      {
+       "k": "club",
+       "v": "Manchester United",
+       "ids": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "270-season-3-pl-barclaysmen-tiered-objective",
+   "name": "Season 3 PL Barclaysmen Tiered Objective",
+   "desc": "Earn points in the PL Barclaysmen Live Event. The higher you rank, the better your reward will be when the Objective Group ends on January 14th! All rewards are untradable.",
+   "cat": "campaigns",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:57Z",
+   "url": "https://www.fut.gg/objectives/campaigns/270-season-3-pl-barclaysmen-tiered-objective/",
+   "order": 2,
+   "rewards": "",
+   "tasks": [
+    {
+     "id": "270:4650",
+     "title": "Tier 5",
+     "text": "Reach 150,000 Points in the Premier League Barclaysmen Live Event.",
+     "reward": "1 of 3 88+ PL Barclaysmen Player Pick, PL Barclaysmen: Still Got It evo",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "270:4649",
+     "title": "Tier 4",
+     "text": "Reach 130,000 Points in the Premier League Barclaysmen Live Event.",
+     "reward": "PL Barclaysmen: Still Got It evo, 1 of 3 PL Barclaysmen Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "270:4648",
+     "title": "Tier 3",
+     "text": "Reach 110,000 Points in the Premier League Barclaysmen Live Event.",
+     "reward": "PL Barclaysmen: Still Got It evo, 1 of 2 PL Barclaysmen Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "270:4647",
+     "title": "Tier 2",
+     "text": "Reach 40,000 Points in the Premier League Barclaysmen Live Event.",
+     "reward": "PL Barclaysmen: Still Got It evo, PL Barclaysmen Guarantee Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "270:4646",
+     "title": "Tier 1",
+     "text": "Reach 17,500 Points in the Premier League Barclaysmen Live Event.",
+     "reward": "Max. 89 PL Barclaysmen Guarantee Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "112-claim-the-armband",
+   "name": "Claim the Armband",
+   "desc": "Complete this objective and choose 1 Squad Foundations Player Item from: Miley (Premier League), Moi Gómez (LALIGA EA SPORTS), Banzuzi (Bundesliga), or Danois (Ligue 1). All rewards are untradeable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/112-claim-the-armband/",
+   "order": 3,
+   "rewards": "1 of 4 Squad Foundations Pick",
+   "tasks": [
+    {
+     "id": "112:1746",
+     "title": "Play 1",
+     "text": "Play a match in any FUT game mode.",
+     "reward": "500 Coins",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "221-daily-objectives",
+   "name": "Daily Objectives",
+   "desc": "Play, complete and earn SP from daily objective every 24 hours!",
+   "cat": "seasonal",
+   "ends": "Dec 17",
+   "endsAt": "2026-12-17T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+   "order": 3,
+   "rewards": "10 SP",
+   "tasks": [
+    {
+     "id": "221:3395",
+     "title": "Play 1",
+     "text": "Play 1 match in any FUT game mode.",
+     "reward": "10 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "221:3394",
+     "title": "Scoring Success",
+     "text": "Score 2 goals in any FUT game mode.",
+     "reward": "10 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "264-london-blues",
+   "name": "London Blues",
+   "desc": "Celebrate Chelsea's dominance at the start of the era and earn exclusive rewards! All rewards are untradable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/264-london-blues/",
+   "order": 3,
+   "rewards": "Frank Lampard (loan), 300 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "264:4590",
+     "title": "POTY",
+     "text": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "England",
+       "ids": [
+        14
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "264:4589",
+     "title": "Champions",
+     "text": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11.",
+     "reward": "100 PL Barclaysmen Tokens, Badge item",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Men's Chelsea",
+       "ids": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "264:4588",
+     "title": "Golden Boot",
+     "text": "Score 5 goals in the PL Barclaysmen Live Event with a player from France.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "France",
+       "ids": [
+        18
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "272-red-devils-resurgence",
+   "name": "Red Devils Resurgence",
+   "desc": "Relive Manchester United's iconic resurgence and earn exclusive rewards! All rewards are untreadable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/272-red-devils-resurgence/",
+   "order": 3,
+   "rewards": "Rio Ferdinand (loan), 300 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "272:4675",
+     "title": "Relentless Flair",
+     "text": "Score 5 goals in the PL Barclaysmen Live Event with a player from Portugal.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "Portugal",
+       "ids": [
+        38
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "272:4674",
+     "title": "Midfield Maestro",
+     "text": "Assist 3 goals in the PL Barclaysmen Live Event with a player from England.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "England",
+       "ids": [
+        14
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "272:4673",
+     "title": "Red Dominance",
+     "text": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Manchester United player in your starting 11.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Men's Manchester United",
+       "ids": [
+        11
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "228-weekly-objectives",
+   "name": "Weekly Objectives",
+   "desc": "Complete Weekly Objectives to earn SP!",
+   "cat": "seasonal",
+   "ends": "Dec 17",
+   "endsAt": "2026-12-17T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
+   "order": 3,
+   "rewards": "250 SP",
+   "tasks": [
+    {
+     "id": "228:3418",
+     "title": "Score 10",
+     "text": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
+     "reward": "50 SP",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Manchester United (Premier League)",
+       "ids": [
+        11
+       ],
+       "n": 1,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "228:3417",
+     "title": "Win 10",
+     "text": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "228:3416",
+     "title": "Play 10",
+     "text": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "228:3415",
+     "title": "Buy 10",
+     "text": "Buy 10 Player Items using Buy Now in the Transfer Market.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "228:3414",
+     "title": "List 10",
+     "text": "List 10 player items in the Transfer Market.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "213-weekly-rush-points",
+   "name": "Weekly Rush Points",
+   "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
+   "cat": "seasonal",
+   "ends": "Dec 17",
+   "endsAt": "2026-12-17T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
+   "order": 3,
+   "rewards": "100 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "213:3293",
+     "title": "35,000 Rush Points",
+     "text": "Earn 35,000 points by completing bonuses in Rush.",
+     "reward": "60 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "213:3292",
+     "title": "25,000 Rush Points",
+     "text": "Earn 25,000 points by completing bonuses in Rush.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "213:3291",
+     "title": "20,000 Rush Points",
+     "text": "Earn 20,000 points by completing bonuses in Rush.",
+     "reward": "40 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "213:3290",
+     "title": "10,000 Rush Points",
+     "text": "Earn 10,000 points by completing bonuses in Rush.",
+     "reward": "30 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "213:3289",
+     "title": "2,500 Rush Points",
+     "text": "Earn 2,500 points by completing bonuses in Rush.",
+     "reward": "20 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "246-welcome-to-premier-league-barclaysmen",
+   "name": "Welcome to Premier League Barclaysmen",
+   "desc": "Welcome to Premier League Barclaysmen! Complete this objective to earn rewards. All rewards are untradeable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/246-welcome-to-premier-league-barclaysmen/",
+   "order": 3,
+   "rewards": "Premier League Starting XI Pack",
+   "tasks": [
+    {
+     "id": "246:3605",
+     "title": "Play 5",
+     "text": "Play 5 matches in any FUT game mode.",
+     "reward": "82+ Premier League Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "246:3604",
+     "title": "Play 3",
+     "text": "Play 3 matches in any FUT game mode.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "246:3603",
+     "title": "Play 1",
+     "text": "Play 1 match in any FUT game mode.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "44-champions-milestone",
+   "name": "Champions Milestone",
+   "desc": "Every legend has a beginning. Enter Champions and begin your path to becoming the Golden G.O.A.T.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/44-champions-milestone/",
+   "order": 4,
+   "rewards": "5000 Coins, 81+ Gold Player Pack",
+   "tasks": [
+    {
+     "id": "44:211",
+     "title": "Play 15",
+     "text": "Play 15 Champions matches.",
+     "reward": "4x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "44:210",
+     "title": "Play 10",
+     "text": "Play 10 Champions matches.",
+     "reward": "75-83 Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "44:209",
+     "title": "Play 5",
+     "text": "Play 5 Champions matches.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "46-co-op-milestone",
+   "name": "Co-Op Milestone",
+   "desc": "Team up with Friends to embark on the Co-op journey!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/46-co-op-milestone/",
+   "order": 4,
+   "rewards": "5000 Coins, 80+ Gold Player Pack",
+   "tasks": [
+    {
+     "id": "46:217",
+     "title": "Play 50",
+     "text": "Play 50 Co-Op matches.",
+     "reward": "75+ Gold Player Pack, x2 Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "46:216",
+     "title": "Play 10",
+     "text": "Play 10 Co-Op matches.",
+     "reward": "1 of 2 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "46:215",
+     "title": "Play 5",
+     "text": "Play 5 Co-Op matches.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "45-draft-milestone",
+   "name": "Draft Milestone",
+   "desc": "Draft your path to greatness!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/45-draft-milestone/",
+   "order": 4,
+   "rewards": "Large Gold Pack",
+   "tasks": [
+    {
+     "id": "45:214",
+     "title": "Play 15",
+     "text": "Play 15 Draft matches.",
+     "reward": "75+ Gold Player Pack, x2 Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "45:213",
+     "title": "Play 10",
+     "text": "Play 10 Draft matches.",
+     "reward": "1 of 2 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "45:212",
+     "title": "Play 5",
+     "text": "Play 5 Draft matches.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "123-gallery-foundations",
+   "name": "Gallery Foundations",
+   "desc": "Learn the basics of the Gallery! Grade and complete Sets, achieve Rank S, and increase your Gallery Level as you explore everything the Gallery has to offer. All rewards are untradeable.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/123-gallery-foundations/",
+   "order": 4,
+   "rewards": "1000 Coins, 5 Gallery Tokens",
+   "tasks": [
+    {
+     "id": "123:1810",
+     "title": "Level Up",
+     "text": "Earn Gallery Score and reach Gallery Level 2.",
+     "reward": "75+ Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "123:1809",
+     "title": "Three of a Kind",
+     "text": "Complete 3 Sets in the Gallery.",
+     "reward": "Jumbo Gold Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "123:1808",
+     "title": "Set the Standard",
+     "text": "Achieve Rank S on any Set in the Gallery.",
+     "reward": "Small Silver Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "123:1807",
+     "title": "Set in Motion",
+     "text": "Complete the Starter Set and get familiar with the Gallery.",
+     "reward": "Jumbo Bronze Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "123:1806",
+     "title": "Make the Grade",
+     "text": "Grade any Set in the Gallery and see how your squad measures up.",
+     "reward": "250 Coins",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "81-gallery-milestone",
+   "name": "Gallery Milestone",
+   "desc": "Grow your Gallery Score, hit new levels, and earn rewards to build the ultimate club showcase!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/81-gallery-milestone/",
+   "order": 4,
+   "rewards": "Gallery Excellence evo",
+   "tasks": [
+    {
+     "id": "81:723",
+     "title": "Level 25",
+     "text": "Reach Gallery Level 25.",
+     "reward": "1 of 5 92+ Holographic Base Icon Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "81:722",
+     "title": "Level 20",
+     "text": "Reach Gallery Level 20.",
+     "reward": "1 of 5 88+ Holographic Base Hero Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "81:721",
+     "title": "Level 15",
+     "text": "Reach Gallery Level 15.",
+     "reward": "1 of 5 Holographic Base Icon Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "81:720",
+     "title": "Level 10",
+     "text": "Reach Gallery Level 10.",
+     "reward": "1 of 5 Holographic Base Hero Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "81:719",
+     "title": "Level 5",
+     "text": "Reach Gallery Level 5.",
+     "reward": "Jesús Corona",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "48-live-events-milestone",
+   "name": "Live Events Milestone",
+   "desc": "Get acquainted with Live Events matches.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/48-live-events-milestone/",
+   "order": 4,
+   "rewards": "1 of 2 80+ Gold Player Pick",
+   "tasks": [
+    {
+     "id": "48:224",
+     "title": "Play 20",
+     "text": "Play 20 Live Events matches.",
+     "reward": "Small Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "48:223",
+     "title": "Play 10",
+     "text": "Play 10 Live Events matches.",
+     "reward": "Jumbo Gold Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "48:222",
+     "title": "Play 5",
+     "text": "Play 5 Live Events matches.",
+     "reward": "1 of 3 79+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "51-moments-stars-milestone",
+   "name": "Moments Stars Milestone",
+   "desc": "Complete Moments challenges and earn stars to show your football dominance!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/51-moments-stars-milestone/",
+   "order": 4,
+   "rewards": "Coin Boost, 5000 Coins",
+   "tasks": [
+    {
+     "id": "51:236",
+     "title": "60 Stars",
+     "text": "Complete Moments challenges to earn 60 Stars.",
+     "reward": "Small Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "51:235",
+     "title": "30 Stars",
+     "text": "Complete Moments challenges to earn 30 Stars.",
+     "reward": "Large Silver Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "51:234",
+     "title": "15 Stars",
+     "text": "Complete Moments challenges to earn 15 Stars.",
+     "reward": "Large Bronze Players Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "43-rivals-milestone",
+   "name": "Rivals Milestone",
+   "desc": "The ultimate test of skill awaits in Division Rivals. Battle against the competition and emerge victorious.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/43-rivals-milestone/",
+   "order": 4,
+   "rewards": "2x 82+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "43:208",
+     "title": "Play 15",
+     "text": "Play 15 Rivals matches.",
+     "reward": "5000 Coins, 75+ Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "43:207",
+     "title": "Play 10",
+     "text": "Play 10 Rivals matches.",
+     "reward": "1 of 2 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "43:206",
+     "title": "Play 5",
+     "text": "Play 5 Rivals matches.",
+     "reward": "1 of 2 77+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "50-rush-milestone",
+   "name": "Rush Milestone",
+   "desc": "Squad up and complete Rush bonuses alongside other players as you try to reign supreme in Rush!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/50-rush-milestone/",
+   "order": 4,
+   "rewards": "1 of 2 78+ Gold Player Pick, Coin Boost",
+   "tasks": [
+    {
+     "id": "50:233",
+     "title": "Score 20",
+     "text": "Score 20 goals as a team in Rush.",
+     "reward": "Small Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "50:232",
+     "title": "Complete 20 Bonuses",
+     "text": "Complete 20 Rush bonuses.",
+     "reward": "75+ Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "50:231",
+     "title": "Complete 10 Bonuses",
+     "text": "Complete 10 Rush bonuses.",
+     "reward": "75+ Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "50:230",
+     "title": "Play 15",
+     "text": "Play 15 Rush matches.",
+     "reward": "Jumbo Gold Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "50:229",
+     "title": "Play 10",
+     "text": "Play 10 Rush matches.",
+     "reward": "1 of 2 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "50:228",
+     "title": "Play 5",
+     "text": "Play 5 Rush matches.",
+     "reward": "1 of 2 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "42-squad-battles-milestone",
+   "name": "Squad Battles Milestone",
+   "desc": "The challenge is set. Take to the pitch in Squad Battles and battle through the competition.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/42-squad-battles-milestone/",
+   "order": 4,
+   "rewards": "Large Gold Pack",
+   "tasks": [
+    {
+     "id": "42:205",
+     "title": "Play 15",
+     "text": "Play 15 Squad Battles Matches on any difficulty.",
+     "reward": "75+ Gold Player Pack, x2 Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "42:204",
+     "title": "Play 10",
+     "text": "Play 10 Squad Battles Matches on any difficulty.",
+     "reward": "75+ Gold Player Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "42:203",
+     "title": "Play 5",
+     "text": "Play 5 Squad Battles Matches on any difficulty.",
+     "reward": "Coin Boost",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "49-squad-building-milestone",
+   "name": "Squad Building Milestone",
+   "desc": "Build your way up to become a Squad Building Master!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/49-squad-building-milestone/",
+   "order": 4,
+   "rewards": "Large Gold Pack",
+   "tasks": [
+    {
+     "id": "49:227",
+     "title": "25 SBCs",
+     "text": "Complete 25 Squad Building Challenge groups.",
+     "reward": "Small Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "49:226",
+     "title": "10 SBCs",
+     "text": "Complete 10 Squad Building Challenge groups.",
+     "reward": "Jumbo Gold Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "49:225",
+     "title": "5 SBCs",
+     "text": "Complete 5 Squad Building Challenge groups.",
+     "reward": "1 of 3 79+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "98-ted-lassos-masterclass",
+   "name": "Ted Lasso's Masterclass",
+   "desc": "Complete challenges celebrating manager Ted Lasso and AFC Richmond to earn exclusive rewards! All rewards are untradeable.",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/98-ted-lassos-masterclass/",
+   "order": 4,
+   "rewards": "Manager item, Believe evo",
+   "tasks": [
+    {
+     "id": "98:1711",
+     "title": "Believe",
+     "text": "Win 1 match in any Football Ultimate Team game mode.",
+     "reward": "Award item",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "98:1710",
+     "title": "Biscuits with the Boss",
+     "text": "Build 20+ Chemistry in your squad.",
+     "reward": "Manager item",
+     "squad": true,
+     "rules": [
+      {
+       "k": "chem",
+       "v": 20
+      }
+     ]
+    },
+    {
+     "id": "98:1709",
+     "title": "Barbecue Sauce",
+     "text": "Score 5 goals in any Football Ultimate Team game mode while having at least 1 player from any Premier League team and 1 player from any Women's Super League team in your starting 11.",
+     "reward": "Award item",
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Premier League",
+       "ids": [
+        13
+       ],
+       "n": 1
+      },
+      {
+       "k": "league",
+       "v": "Women's Super League",
+       "ids": [
+        2216
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "98:1708",
+     "title": "Be a Goldfish",
+     "text": "Play 3 matches in any Football Ultimate Team game mode while having at least 2 players from USA in your starting 11.",
+     "reward": "Stadium Tifo, Stadium Background Tifo",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "USA",
+       "ids": [
+        95
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "98:1707",
+     "title": "Unselfish Play",
+     "text": "Assist 4 goals in any Football Ultimate Team game mode.",
+     "reward": "Badge item, Stadium Theme",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "98:1706",
+     "title": "Football is Life",
+     "text": "Play 1 match in any Football Ultimate Team game mode.",
+     "reward": "Award item",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  },
+  {
+   "id": "47-transfer-market-milestone",
+   "name": "Transfer Market Milestone",
+   "desc": "Wheel and deal your way to Transfer Market Mastery!",
+   "cat": "milestones",
+   "ends": null,
+   "endsAt": "2031-10-01T16:59:59Z",
+   "url": "https://www.fut.gg/objectives/milestones/47-transfer-market-milestone/",
+   "order": 4,
+   "rewards": "Coin Boost",
+   "tasks": [
+    {
+     "id": "47:221",
+     "title": "List 50",
+     "text": "List 50 players on the Transfer Market.",
+     "reward": "5000 Coins",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "47:220",
+     "title": "List 25",
+     "text": "List 25 players on the Transfer Market.",
+     "reward": "2500 Coins",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "47:219",
+     "title": "50 Buy Now",
+     "text": "Buy 50 players using Buy Now on the Transfer Market.",
+     "reward": "5000 Coins",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "47:218",
+     "title": "25 Buy Now",
+     "text": "Buy 25 players using Buy Now on the Transfer Market.",
+     "reward": "2500 Coins",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797076470304
+  }
+ ]
+}
