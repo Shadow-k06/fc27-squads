@@ -23,6 +23,10 @@ a{color:var(--gold)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .band{padding-inline:max(4vw,16px)}
 
+.moved{background:var(--gold);color:#1d1606;padding-block:12px}
+.moved p{max-width:1320px;margin:auto;font-size:16px}
+.moved a{color:#1d1606;font-weight:700}
+.moved[hidden]{display:none}
 /* header */
 header{position:relative;overflow:hidden;padding-block:30px 26px;
  background:radial-gradient(90% 160% at 92% -30%,rgba(79,220,138,.28),transparent 55%),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 70px,transparent 70px 140px),linear-gradient(180deg,#123222,#08140f)}
@@ -179,6 +183,9 @@ kbd{font:600 13px Barlow,sans-serif;border:1px solid var(--line);border-bottom-w
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<div class="moved band" id="moved" hidden>
+  <p><b>This page has moved.</b> Its objectives no longer update. Use <a href="https://shadow-k06.github.io/fc27-squads/">shadow-k06.github.io/fc27-squads</a>: it updates by itself every evening, and your bookmark works there too. Import your club there once.</p>
+</div>
 <header class="band">
   <div class="row">
     <div>
@@ -847,22 +854,26 @@ applyPrefs(lsGet('fc27prefs'));renderFilters();renderStatus();renderObjectives()
     const user=window.claude&&window.claude.use?await window.claude.use('user'):null;
     if(user)uid=await user.id();
   }catch(e){db=null;}
+  // Objectives written daily by the free GitHub job (no PC or Claude needed).
+  const loadJson=async url=>{
+    const r=await fetch(url,{cache:'no-store'});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const j=await r.json();const gs=Array.isArray(j.groups)?j.groups:[];
+    if(!gs.length)throw new Error('empty');
+    clearTimeout(timer);
+    setGroups([{id:'meta',data:{fetchedAt:j.fetchedAt,source:j.source,active:gs.map(g=>g.id)}},...gs.map(g=>({id:g.id,data:g}))]);
+  };
   if(!db){
-    // Standalone version (e.g. GitHub Pages): objectives come from objectives.json next to this page,
-    // written daily by the GitHub job. Club and settings stay in this browser.
-    try{
-      const r=await fetch('objectives.json',{cache:'no-store'});
-      if(!r.ok)throw new Error('HTTP '+r.status);
-      const j=await r.json();const gs=Array.isArray(j.groups)?j.groups:[];
-      clearTimeout(timer);
-      setGroups([{id:'meta',data:{fetchedAt:j.fetchedAt,source:j.source,active:gs.map(g=>g.id)}},...gs.map(g=>({id:g.id,data:g}))]);
-    }catch(e){clearTimeout(timer);console.warn(e);st.objState='nodb';renderObjectives();}
+    // Standalone version (GitHub Pages): objectives.json sits next to this page. Club and settings stay in this browser.
+    try{await loadJson('objectives.json');}catch(e){clearTimeout(timer);console.warn(e);st.objState='nodb';renderObjectives();}
     return;
   }
   if(uid){
     try{const s=await db.doc('data/users/'+uid+'/prefs').get();if(s.exists){applyPrefs(s.data());renderFilters();}}catch(e){}
     const c=await loadClub();if(c&&!st.sample)setClub(c,false);
   }
+  // claude.ai copy: its objectives no longer update (the daily Claude task was retired). Point to the GitHub page.
+  $('#moved').hidden=false;
   db.collection('objectives').onSnapshot(snap=>{clearTimeout(timer);setGroups(snap.docs.map(d=>({id:d.id,data:d.data()})));},err=>{clearTimeout(timer);console.warn(err);st.objState='empty';renderObjectives();});
 })();
 }
