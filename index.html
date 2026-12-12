@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FC 27 objective squads</title>
+<meta name="claude:search" content="A squad builder for EA Sports FC 27 Ultimate Team objectives. Tick the objectives you want, read what each one asks and what it rewards, and it builds starting XIs from your own club that meet as many as possible with good chemistry, real positions and the strongest players. Shows squads on a night-time football pitch with gold player cards, reward totals per squad, alternatives and objectives that can't be done yet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08140f;--panel:#10241a;--panel2:#152e22;--line:#22402f;--ink:#eef6f0;--mut:#9cb5a5;
+--gold:#f2cb57;--gold2:#c4952a;--acc:#ff5a3c;--ok:#4fdc8a;--g1:#1f7546;--g2:#1a6a3e;--req:#a6f0c6}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;letter-spacing:.2px}
+h1{font-size:clamp(36px,5vw,56px);font-weight:800}h2{font-size:clamp(26px,3vw,32px)}h3{font-size:20px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding-inline:max(4vw,16px)}
+
+/* header */
+header{position:relative;overflow:hidden;padding-block:30px 26px;
+ background:radial-gradient(90% 160% at 92% -30%,rgba(79,220,138,.28),transparent 55%),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 70px,transparent 70px 140px),linear-gradient(180deg,#123222,#08140f)}
+header .row{max-width:1320px;margin:auto;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:end;justify-content:space-between}
+header p.sub{margin:8px 0 0;color:var(--mut);font-size:17px}
+.figs{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px}
+.fig b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif}
+.fig span{font-size:14px;color:var(--mut)}
+.fig.warn b{color:var(--acc)}
+.hact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ink);text-decoration:none;font-weight:600}
+.pill select{background:transparent;border:0;color:var(--ink);font-weight:600;min-height:32px;padding:0 4px}
+.pill select option{background:#10241a}
+.pill.gold{background:var(--gold);color:#1d1606;border-color:var(--gold)}
+
+/* layout */
+main{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.noclub #result{order:-1}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px}
+aside.panel{display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px;overflow:hidden}
+@media(max-width:960px){aside.panel{position:static;max-height:none}}
+.ahead{padding:18px 18px 12px;display:grid;gap:12px;border-bottom:1px solid var(--line);background:var(--panel2)}
+input[type=search],textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 14px;font-size:16px;min-height:44px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:none;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;min-height:36px;color:var(--mut)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.opts label{display:flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
+#objList{overflow:auto;flex:1}
+.afoot{border-top:1px solid var(--line);padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--panel2)}
+#selCount{font-weight:600}
+
+/* objective groups */
+.grp{padding:18px 18px 6px;border-bottom:1px solid var(--line)}
+.gh{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.cat{display:inline-block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.ends{flex:none;font-size:13px;font-weight:700;color:var(--acc);border:1px solid rgba(255,90,60,.4);border-radius:999px;padding:2px 10px}
+.gdesc{font-size:15px;color:var(--mut);margin:6px 0 0}
+.bonus{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 4px;padding:8px 10px;border-radius:10px;background:rgba(242,203,87,.07);border:1px dashed rgba(242,203,87,.3)}
+.bonus>span:first-child{font-size:13px;font-weight:700;color:var(--gold);margin-right:2px}
+.task{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:6px 10px;padding:14px 0;border-top:1px solid rgba(255,255,255,.06);align-items:start}
+.grp .task:first-of-type{border-top:0}
+.task input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:1px 0 0;border:2px solid #4b6b58;border-radius:7px;background:var(--bg);cursor:pointer;display:grid;place-content:center}
+.task input:checked{background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat;border-color:var(--acc)}
+.task label{cursor:pointer}
+.tt{font-weight:700;font-size:17px;line-height:1.25}
+.todo{font-size:15px;line-height:1.4;margin-top:3px;color:#d9e8de}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.rq{font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:rgba(79,220,138,.12);color:var(--req)}
+.rq.any{background:none;border:1px dashed var(--line);color:var(--mut);font-weight:500}
+.rw{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px 2px 7px;background:rgba(242,203,87,.12);color:var(--gold);border:1px solid rgba(242,203,87,.22);line-height:1.5}
+.rw svg{width:13px;height:13px;flex:none}
+.done-btn{border:1px solid var(--line);background:none;border-radius:8px;font-size:13px;padding:4px 10px;min-height:34px;color:var(--mut)}
+.task.is-done .tt,.task.is-done .todo{text-decoration:line-through;color:var(--mut)}
+.btn{border:0;border-radius:12px;background:var(--acc);color:#fff;font-weight:700;padding:10px 18px;min-height:44px}
+.btn.alt{background:none;border:1px solid var(--line);color:var(--ink)}
+.empty{padding:28px 18px;color:var(--mut)}
+.empty b{color:var(--ink)}
+
+/* results */
+section#result{display:grid;gap:18px;align-content:start}
+.worth{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:end;padding:20px 22px;border-radius:16px;background:linear-gradient(135deg,rgba(242,203,87,.16),rgba(242,203,87,.03));border:1px solid rgba(242,203,87,.25)}
+@media(max-width:700px){.worth{grid-template-columns:minmax(0,1fr)}}
+.worth h2 small{display:block;font:500 15px Barlow,sans-serif;color:var(--mut);margin-top:6px}
+.tot{display:flex;flex-wrap:wrap;gap:8px 22px}
+.tot div b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;color:var(--gold)}
+.tot div span{font-size:13px;color:var(--mut)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 16px;min-height:48px;text-align:left;line-height:1.2;font-weight:700}
+.tabs button small{display:block;color:var(--mut);font-size:13px;font-weight:500}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tabs button[aria-selected=true] small{color:#3e5246}
+.squad{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:1150px){.squad{grid-template-columns:minmax(0,1fr)}}
+.pitch{position:relative;aspect-ratio:68/96;width:100%;max-width:620px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.1);
+ background:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.1),transparent 60%),repeating-linear-gradient(180deg,var(--g1) 0 8.33%,var(--g2) 8.33% 16.66%);box-shadow:inset 0 0 90px rgba(0,0,0,.45)}
+.pitch svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.slot{position:absolute;transform:translate(-50%,-50%);width:clamp(54px,15.5%,92px);filter:drop-shadow(0 6px 6px rgba(0,0,0,.35))}
+.card{aspect-ratio:4/5.2;clip-path:polygon(0 7%,7% 0,93% 0,100% 7%,100% 84%,50% 100%,0 84%);background:linear-gradient(160deg,#f8e7a2,#d7b04c 55%,#b8902e);color:#2a1f05;padding:6px 6px 12%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.card.sp{background:linear-gradient(160deg,#2e7f8f,#123a44 60%,#0b2229);color:#f7e3a0}
+.card.ic{background:linear-gradient(160deg,#fff8e4,#e2cd91 60%,#c7aa5c);color:#3b2d07}
+.card.he{background:linear-gradient(160deg,#c23c49,#6a1424 60%,#420b16);color:#ffe2c0}
+.card.si{background:linear-gradient(160deg,#eef1f4,#b4bcc5 60%,#8d96a0);color:#20262c}
+.card.br{background:linear-gradient(160deg,#ecc19a,#b37748 60%,#8a5530);color:#2b1606}
+.card .top{display:flex;justify-content:space-between;width:100%;font:800 clamp(16px,2.3vw,24px)/1 "Barlow Condensed",sans-serif}
+.card .top small{font-size:.58em;align-self:start;opacity:.85}
+.card .nm{font:700 clamp(11px,1.4vw,15px)/1.05 "Barlow Condensed",sans-serif;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:uppercase}
+.card .meta{font-size:clamp(9px,1.05vw,11px);line-height:1.1;opacity:.8;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dots{display:flex;gap:3px;justify-content:center}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(0,0,0,.22)}
+.card.sp .dots i,.card.he .dots i{background:rgba(255,255,255,.25)}
+.dots i.on{background:#12a454}
+.slot .hit{position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;background:var(--acc);display:grid;place-content:center;box-shadow:0 0 0 2px #0b1d14}
+.slot .hit svg{width:12px;height:12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif}
+.stat b small{font-size:18px;color:var(--mut)}
+.stat span{font-size:13px;color:var(--mut)}
+.stat b.fm{font-size:clamp(18px,1.8vw,24px);line-height:34px;white-space:nowrap}
+.block{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.block h3{margin-bottom:12px}
+.cov{display:grid;gap:12px}
+.ci{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}
+.ci .mk{width:24px;height:24px;border-radius:50%;display:grid;place-content:center;font-weight:800;font-size:14px;background:rgba(79,220,138,.15);color:var(--ok)}
+.ci.n .mk{background:rgba(255,255,255,.06);color:var(--mut)}
+.ci.x .mk{background:rgba(255,90,60,.15);color:var(--acc)}
+.ci .t{font-weight:700;line-height:1.25}
+.ci .t small{font-weight:500;color:var(--mut);font-size:13px;margin-left:6px}
+.ci .todo{font-size:14px;color:#c9dbcf}
+.ci .why{font-size:14px;color:var(--mut);margin-top:2px}
+.ci.n .t,.ci.n .todo{color:var(--mut)}
+.ci .chips{margin-top:6px}
+.cant{border-color:rgba(255,90,60,.45)}
+.cant h3{color:var(--acc)}
+.note{font-size:14px;color:var(--mut)}
+.earn .tot{margin-bottom:10px}
+.prog{height:6px;border-radius:6px;background:var(--line);margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .2s}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:13px;color:var(--mut);font-weight:600;text-align:left}
+th,td{padding:8px 10px 8px 0}
+tbody tr{border-top:1px solid var(--line)}
+.sample{font-size:14px;color:var(--gold);margin:0}
+
+/* club */
+#club{padding-bottom:64px}
+#club .wrap{max-width:1320px;margin:auto}
+#club .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:14px}
+@media(max-width:820px){#club .grid{grid-template-columns:minmax(0,1fr)}}
+ol.steps{margin:10px 0 0;padding-left:22px;display:grid;gap:10px}
+.bm{display:inline-block;background:var(--gold);color:#1d1606;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 16px;cursor:grab;min-height:44px}
+.bars{display:grid;gap:8px;margin-top:10px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
+.bar span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:12px;border-radius:4px;background:linear-gradient(90deg,var(--g1),var(--ok))}
+.bar b{text-align:right}
+textarea{min-height:110px;font:13px/1.4 ui-monospace,Consolas,monospace;margin-top:12px}
+.msg{font-size:14px;margin-top:8px;min-height:1.4em}
+.msg.err{color:var(--acc)}
+.onb{border-color:rgba(242,203,87,.45);background:linear-gradient(135deg,rgba(242,203,87,.1),var(--panel) 60%)}
+.onb ol.steps{gap:16px;margin-top:16px}
+.onb li{line-height:1.5}
+.bmcode{min-height:64px;margin-top:8px;font-size:11px;color:var(--mut)}
+dialog#bmDlg{width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--panel);color:var(--ink);border:1px solid rgba(242,203,87,.45);border-radius:16px;padding:22px}
+dialog#bmDlg::backdrop{background:rgba(0,0,0,.6)}
+dialog#bmDlg ol.steps{gap:14px;margin-top:16px}
+#dlgCode{min-height:56px;margin-top:8px;font-size:11px;color:var(--mut)}
+button.pill{cursor:pointer;font:inherit;font-weight:600}
+kbd{font:600 13px Barlow,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:var(--bg)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="row">
+    <div>
+      <h1>FC 27 objective squads</h1>
+      <p class="sub">Tick objectives, see what they pay, and get squads built from your own club.</p>
+      <div class="figs" id="status"></div>
+    </div>
+    <div class="hact">
+      <button class="pill gold" id="openBm">Get the bookmark</button>
+      <a class="pill" href="#club">Your club</a>
+      <label class="pill" for="form">Formation <select id="form"></select></label>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <aside class="panel" aria-label="Objectives">
+    <div class="ahead">
+      <h2>Objectives</h2>
+      <input type="search" id="q" placeholder="Search objectives, leagues, rewards" aria-label="Search objectives">
+      <div class="filters" id="filters"></div>
+      <div class="opts">
+        <label><input type="checkbox" id="onlySquad"> Needs a squad only</label>
+        <label><input type="checkbox" id="hideDone" checked> Hide done</label>
+      </div>
+    </div>
+    <div id="objList"><div class="empty">Loading objectives…</div></div>
+    <div class="afoot"><span id="selCount">Nothing ticked</span><button class="btn alt" id="clearSel">Clear</button></div>
+  </aside>
+
+  <section id="result" aria-live="polite"></section>
+</main>
+
+<section class="band" id="club">
+  <div class="wrap block">
+    <h2>Your club</h2>
+    <div class="grid">
+      <div>
+        <h3>Import in one click</h3>
+        <ol class="steps">
+          <li>Drag this button to your bookmarks bar: <a class="bm" id="bm" href="#">FC 27 objective squads</a><br><span class="note"><button class="btn alt" id="copyBm" style="min-height:36px;padding:4px 12px">Copy bookmark code</button> and paste it as the URL of a new bookmark (Ctrl+Shift+O → ⋮ → Add new bookmark). Made one before? Paste the new code over its URL.</span></li>
+          <li>Open the <a href="https://www.ea.com/ea-sports-fc/ultimate-team/web-app/">FC 27 Web App</a> on your PC, log in and wait for the home screen.</li>
+          <li>Click the bookmark and press <b>Export my club</b>. It reads your club and shows a <b>Copy club</b> button.</li>
+          <li>Come back here and paste it below.</li>
+        </ol>
+        <p class="note">The same bookmark sends squads into FC 27: press <b>Send to FC 27</b> under a squad, click the bookmark and paste. It only changes your squad named <b>Objectives</b> (create it once in Squads → My Squads). EA's terms don't allow third-party tools on the Web App, so there's still a small risk to your Web App access.</p>
+        <textarea id="paste" placeholder="Paste your club here" aria-label="Paste club export"></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button class="btn" id="doImport">Import club</button>
+          <button class="btn alt" id="useSample">Try with a sample club</button>
+          <button class="btn alt" id="wipe">Remove saved club</button>
+        </div>
+        <div class="msg" id="impMsg"></div>
+      </div>
+      <div>
+        <h3 id="clubTitle">No club yet</h3>
+        <p class="note" id="clubNote">Import your club to build real squads.</p>
+        <div class="opts" style="margin:6px 0">
+          <label><input type="checkbox" id="noLoans" checked> Leave out loan players</label>
+        </div>
+        <div class="bars" id="leagueBars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog id="bmDlg" aria-labelledby="bmDlgT">
+  <h2 id="bmDlgT">Your FC 27 bookmark</h2>
+  <p class="note" style="margin:6px 0 0">One bookmark does both jobs: export your club and send squads into FC 27.</p>
+  <ol class="steps">
+    <li><button class="btn" id="dlgCopy">Copy bookmark code</button><textarea id="dlgCode" readonly aria-label="Bookmark code"></textarea></li>
+    <li>In Chrome press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> to open Bookmarks.</li>
+    <li><b>Already have the old bookmark?</b> Right-click it, choose <b>Edit</b>, paste the code over the <b>URL</b> and save.<br><b>No bookmark yet?</b> Click <b>⋮</b> at the top right, choose <b>Add new bookmark</b>, name it <i>FC 27 objective squads</i>, paste the code into <b>URL</b> and save.</li>
+    <li>On the FC 27 Web App, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> if you can't see the bookmarks bar, then click the bookmark. You'll see <b>Export my club</b> and <b>Send a squad</b>.</li>
+  </ol>
+  <div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn alt" id="dlgClose">Close</button></div>
+</dialog>
+
+<script type="text/plain" id="bmsrc">
+(async()=>{
+const W=window,S=W.services,D=document;
+const box=h=>{let d=D.getElementById('fc27x');if(!d){d=D.createElement('div');d.id='fc27x';d.style.cssText='position:fixed;z-index:2147483647;top:20px;right:20px;width:360px;max-width:92vw;background:#fff;color:#111;font:15px/1.45 Arial,sans-serif;padding:18px;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.45)';D.body.appendChild(d);}d.innerHTML='<b style="font-size:17px">FC 27 objective squads</b>'+h+'<p style="margin:10px 0 0"><a href="#" id="fc27close" style="color:#555">Close</a></p>';D.getElementById('fc27close').onclick=e=>{e.preventDefault();d.remove();};return d;};
+if(!S||!S.Club||!S.Squad||!W.repositories||typeof W.UTSearchCriteriaDTO!=='function'){box('<p>Open the FC 27 Web App, log in and wait for the home screen. Then click the bookmark again.</p>');return;}
+const L=k=>{try{const s=S.Localization.localize(k);return s&&s!==k&&s.charAt(0)!=='*'?s:'';}catch(e){return '';}};
+const POS={0:'GK',1:'SW',2:'RWB',3:'RB',4:'CB',5:'CB',6:'CB',7:'LB',8:'LWB',9:'CDM',10:'CDM',11:'CDM',12:'RM',13:'CM',14:'CM',15:'CM',16:'LM',17:'CAM',18:'CAM',19:'CAM',20:'CF',21:'CF',22:'CF',23:'RW',24:'ST',25:'ST',26:'ST',27:'LW'};
+const pc=x=>typeof x==='number'?POS[x]:(typeof x==='string'?x.toUpperCase():(x&&x.typeName)||'');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const obs=(o,ms)=>new Promise((res,rej)=>{if(!o||typeof o.observe!=='function'){res(null);return;}const t=setTimeout(()=>rej(new Error('timeout')),ms||20000);o.observe(W,(x,r)=>{clearTimeout(t);try{x.unobserve(W);}catch(e){}res(r);});});
+const page=async off=>{const c=new W.UTSearchCriteriaDTO();c.type=(W.SearchType&&W.SearchType.PLAYER)||'player';c.offset=off;c.count=90;const r=await obs(S.Club.search(c));if(!r||!r.success)throw new Error('status '+(r&&r.status));return r.response;};
+const readClub=async prog=>{const items=[],ids=new Set();try{for(let off=0;off<6000;off+=90){const r=await page(off);const its=(r&&r.items)||[];let fresh=0;for(const i of its)if(i&&!ids.has(i.id)){ids.add(i.id);items.push(i);fresh++;}prog(items.length);if(!fresh||its.length<90||r.retrievedAll)break;await sleep(700);}}catch(e){if(!items.length)throw e;}return items;};
+const sdOf=it=>{try{return (it.getStaticData&&it.getStaticData())||it._staticData||{};}catch(e){return {};}};
+const nameOf=it=>{const sd=sdOf(it);const ka=sd.knownAs&&sd.knownAs!=='---'?sd.knownAs:'';return ka||[sd.firstName,sd.lastName].filter(Boolean).join(' ')||sd.name||(''+it.definitionId);};
+const BTN='font:inherit;font-weight:bold;background:#1f7041;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer';
+const menu=()=>{box('<p style="margin:8px 0 10px">Export your club, or send a squad from your squad page into FC 27.</p><button id="fc27exp" style="'+BTN+'">Export my club</button><hr style="border:0;border-top:1px solid #ddd;margin:16px 0"><p style="margin:0 0 6px"><b>Send a squad.</b> Paste the squad code from your squad page:</p><textarea id="fc27sq" style="width:100%;height:56px;font:11px monospace"></textarea><button id="fc27send" style="'+BTN+';margin-top:8px">Put it in my "Objectives" squad</button><p id="fc27m" style="margin:8px 0 0;color:#333"></p><p style="margin:8px 0 0;color:#777;font-size:13px">Only a squad named Objectives is ever changed. Nothing is bought, sold or listed.</p>');
+D.getElementById('fc27exp').onclick=()=>exportClub().catch(e=>box('<p>Could not read the club ('+esc(e.message)+'). Make sure the Web App is fully loaded, then try again.</p>'));
+D.getElementById('fc27send').onclick=()=>{const b=D.getElementById('fc27send');b.disabled=true;sendSquad(D.getElementById('fc27sq').value).catch(e=>say('Something went wrong ('+esc(e.message)+'). Nothing else was changed.')).finally(()=>{b.disabled=false;});};};
+const say=h=>{const e=D.getElementById('fc27m');if(e)e.innerHTML=h;};
+const sendSquad=async code=>{
+let d=null;try{d=JSON.parse(String(code).trim().replace(/^FC27SQ1:/,''));}catch(e){}
+if(!d||!Array.isArray(d.s)||d.s.length!==11){say('That isn\'t a squad code. On your squad page press <b>Send to FC 27</b>, then paste it here.');return;}
+const key=a=>a.map(Number).sort((x,y)=>x-y).join(',');
+const F=W.repositories.Squad.getFormations().find(f=>key(f.uniquePositions)===key(d.s.map(x=>x[0])));
+if(!F){say('That formation doesn\'t exist in FC 27.');return;}
+say('Finding your Objectives squad…');
+const lr=await obs(S.Squad.requestSquadList());
+const tg=((lr&&lr.data&&lr.data.squads)||[]).find(s=>String(s.getName()).trim().toLowerCase()==='objectives'&&!(s.isDream&&s.isDream()));
+if(!tg){say('You don\'t have a squad named <b>Objectives</b> yet. In the Web App go to <b>Squads → My Squads</b>, create a new squad, name it <b>Objectives</b>, then click the bookmark again.');return;}
+const sr=await obs(S.Squad.requestSquadById(tg.getId()));
+const sq=sr&&sr.data&&sr.data.squad;if(!sq){say('Could not open your Objectives squad. Try again in a moment.');return;}
+const items=await readClub(n=>say('Finding the players in your club… '+n));
+const byId=new Map(items.map(i=>[String(i.id),i]));
+const pick=F.uniquePositions.map(u=>d.s.find(x=>+x[0]===+u));
+const order=pick.map(e=>e&&byId.get(String(e[1])));
+const miss=pick.filter((e,i)=>!order[i]).map(e=>e&&e[2]||'a player');
+if(miss.length){say('Not in your club: '+esc(miss.join(', '))+'. Import your club again on the squad page and rebuild.');return;}
+const base=i=>{try{return +i.databaseId||i.definitionId;}catch(e){return i.definitionId;}};
+const slots=sq.getSlots(),cur=slots.map(s=>s.getItem()),used=new Set(order.map(base));
+const pl=slots.map((s,i)=>i<11?order[i]:null);
+for(let i=11;i<slots.length;i++){const it=cur[i];if(it&&it.id&&!used.has(base(it))){pl[i]=it;used.add(base(it));}}
+sq.setFormation(F);sq.setPlayers(pl,true);
+say('Saving…');
+const r=await obs(sq.save());
+if(r&&r.success===false){say('EA didn\'t accept the squad (status '+esc(r.status)+'). Nothing else was changed.');return;}
+say('<b>Done!</b> Your <b>Objectives</b> squad is now a '+esc(F.displayName||F.name)+' with '+esc(order.map(nameOf).join(', '))+'. In FC 27, pick it as your active squad.');
+};
+const exportClub=async()=>{
+box('<p id="fc27p">Reading your club…</p>');
+const items=await readClub(n=>{const e=D.getElementById('fc27p');if(e)e.textContent='Reading your club… '+n+' players';});
+const names={l:{},n:{},t:{},r:{}},p=[],seen=new Set();
+const nm=(o,id,keys)=>{if(id==null||o[id]!==undefined)return;for(const k of keys){const s=L(k);if(s){o[id]=s;return;}}o[id]=''+id;};
+for(const it of items){if(!it||seen.has(it.id))continue;seen.add(it.id);
+const name=nameOf(it);
+const pos=[...new Set([it.preferredPosition,...(it.possiblePositions||[])].map(pc).filter(Boolean))].join(',');
+const rare=it.rareflag!=null?it.rareflag:(it.rareType||0);
+nm(names.l,it.leagueId,['global.leagueFull.2027.league'+it.leagueId,'global.leagueFull.2026.league'+it.leagueId,'global.leagueabbr15.2027.league'+it.leagueId]);
+nm(names.n,it.nationId,['search.nationName.nation'+it.nationId,'global.nation.'+it.nationId]);
+nm(names.t,it.teamId,['global.teamFull.2027.team'+it.teamId,'global.teamabbr15.2027.team'+it.teamId,'global.teamFull.2026.team'+it.teamId]);
+if(names.r[rare]===undefined)names.r[rare]=L('item.raretype'+rare)||('Rarity '+rare);
+const call=f=>{try{return typeof it[f]==='function'?!!it[f]():!!it[f];}catch(e){return false;}};
+const up=it.upgrades||{};
+let f='';if(it.leagueId===2118||call('isIcon'))f+='I';if(call('isLeagueHeroItem')||call('isHero'))f+='H';if(it.loans>0||it.limitedUseType>0)f+='L';if(it.tradable===false||it.untradeable)f+='U';if(call('isSpecial'))f+='S';if(up.enrolled||up.hasStatUpgrade)f+='E';if(it.gender===1)f+='W';
+let base=0;try{base=+it.databaseId||0;}catch(e){}
+p.push([it.id,base||(it.definitionId%16777216),name,it.rating||0,pos,it.leagueId,it.nationId,it.teamId,rare,f]);}
+const out=JSON.stringify({v:1,game:'fc27',at:Date.now(),p,names});
+box('<p>Found <b>'+p.length+'</b> players.</p><button id="fc27copy" style="font:inherit;font-weight:bold;background:#1f7041;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer">Copy club</button><p id="fc27m" style="margin:8px 0 0;color:#555">Then paste it into your FC 27 objective squads page.</p><textarea id="fc27t" readonly style="width:100%;height:60px;margin-top:8px;font:11px monospace"></textarea>');
+const ta=D.getElementById('fc27t');ta.value=out;
+D.getElementById('fc27copy').onclick=async()=>{try{await navigator.clipboard.writeText(out);}catch(e){ta.select();D.execCommand('copy');}D.getElementById('fc27m').textContent='Copied! Paste it into your squad page.';};
+};
+menu();
+})();
+</script>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const ALIAS={'pl':'premier league','epl':'premier league','barclays premier league':'premier league','la liga':'laliga','laliga ea sports':'laliga','laliga hypermotion':'laliga 2','serie a enilive':'serie a','ligue 1 mcdonald s':'ligue 1','ligue 1 mcdonalds':'ligue 1','roshn saudi league':'saudi pro league','liga bbva mx':'liga mx','liga portugal betclic':'liga portugal','major league soccer':'mls','sky bet championship':'efl championship','championship':'efl championship','totw':'team of the week','in form':'team of the week','inform':'team of the week','if':'team of the week','usa':'united states','holland':'netherlands','south korea':'korea republic','ivory coast':'cote d ivoire',
+'manchester united':'man utd','manchester utd':'man utd','man united':'man utd','tottenham':'spurs','tottenham hotspur':'spurs','newcastle united':'newcastle utd','wolverhampton wanderers':'wolves','olympique de marseille':'om','marseille':'om','olympique lyonnais':'ol','lyon':'ol','paris saint germain':'psg','paris sg':'psg','bayern munich':'fc bayern munchen','bayern':'fc bayern munchen','fc bayern munich':'fc bayern munchen','inter':'lombardia fc','inter milan':'lombardia fc','internazionale':'lombardia fc','ac milan':'milano fc','milan':'milano fc','atletico madrid':'atletico de madrid','bayer leverkusen':'leverkusen','eintracht frankfurt':'frankfurt','juventus':'juventus fc','lazio':'ss lazio','roma':'as roma','barcelona':'fc barcelona','sevilla':'sevilla fc','betis':'real betis','dortmund':'borussia dortmund'};
+const canon=s=>{const n=norm(s);return ALIAS[n]||n;};
+
+/* ---------- formations: [slot, x%, y%] ---------- */
+const FORMS={
+'4-3-3':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CM',26,49],['CM',50,53],['CM',74,49],['LW',16,23],['ST',50,16],['RW',84,23]],
+'4-3-3 (holding)':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CM',28,46],['CDM',50,57],['CM',72,46],['LW',16,23],['ST',50,16],['RW',84,23]],
+'4-2-3-1':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CDM',36,56],['CDM',64,56],['CAM',18,36],['CAM',50,36],['CAM',82,36],['ST',50,15]],
+'4-4-2':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['LM',14,44],['CM',38,49],['CM',62,49],['RM',86,44],['ST',36,18],['ST',64,18]],
+'4-4-2 (holding)':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['LM',14,42],['CDM',38,54],['CDM',62,54],['RM',86,42],['ST',36,18],['ST',64,18]],
+'4-1-2-1-2':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CDM',50,58],['CM',28,46],['CM',72,46],['CAM',50,34],['ST',36,16],['ST',64,16]],
+'4-2-2-2':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CDM',36,56],['CDM',64,56],['CAM',20,34],['CAM',80,34],['ST',36,16],['ST',64,16]],
+'4-1-4-1':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CDM',50,57],['LM',14,40],['CM',37,42],['CM',63,42],['RM',86,40],['ST',50,16]],
+'4-2-1-3':[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70],['CDM',36,56],['CDM',64,56],['CAM',50,38],['LW',16,22],['ST',50,15],['RW',84,22]],
+'3-5-2':[['GK',50,90],['CB',27,73],['CB',50,76],['CB',73,73],['LM',12,46],['CDM',37,56],['CDM',63,56],['RM',88,46],['CAM',50,36],['ST',36,16],['ST',64,16]],
+'3-4-3':[['GK',50,90],['CB',27,73],['CB',50,76],['CB',73,73],['LM',12,46],['CM',37,50],['CM',63,50],['RM',88,46],['LW',18,22],['ST',50,15],['RW',82,22]],
+'5-3-2':[['GK',50,90],['LB',10,62],['CB',30,74],['CB',50,76],['CB',70,74],['RB',90,62],['CM',27,46],['CDM',50,56],['CM',73,46],['ST',36,16],['ST',64,16]],
+'5-2-1-2':[['GK',50,90],['LB',10,60],['CB',30,74],['CB',50,76],['CB',70,74],['RB',90,60],['CM',36,48],['CM',64,48],['CAM',50,34],['ST',36,16],['ST',64,16]]
+};
+/* FC 27 slot ids (left/right by x) so a squad can be sent to the Web App */
+function eaPos(slot){
+  const [p,x]=slot,side=(l,c,r)=>x<50?l:x>50?r:c;
+  return {GK:0,RB:3,LB:7,LM:16,RM:12,LW:27,RW:23}[p]??(p==='CB'?side(6,5,4):p==='CDM'?side(11,10,9):p==='CM'?side(15,14,13):p==='CAM'?side(19,18,17):p==='ST'?side(26,25,24):-1);
+}
+function squadCode(s){return 'FC27SQ1:'+JSON.stringify({f:s.form,s:s.sq.map((p,i)=>[eaPos(s.slots[i]),p.id,p.n])});}
+const AREA={attack:new Set(['ST','CF','LW','RW','CAM','LM','RM','LF','RF']),mid:new Set(['CDM','CM','CAM','LM','RM']),defence:new Set(['CB','LB','RB','LWB','RWB','GK']),gk:new Set(['GK'])};
+
+/* ---------- state ---------- */
+const st={club:null,players:[],names:{l:{},n:{},t:{},r:{}},groups:[],meta:null,sel:new Set(),done:new Set(),cat:'all',form:'auto',noLoans:true,sample:false,result:null,tab:0,objState:'loading'};
+let db=null,uid=null;
+
+/* ---------- rewards ---------- */
+const ICO={
+ sp:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>',
+ tok:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l8.7 5v10L12 22l-8.7-5V7z"/><path fill="rgba(0,0,0,.25)" d="M12 7l4.3 2.5v5L12 17l-4.3-2.5v-5z"/></svg>',
+ coin:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><circle cx="12" cy="12" r="6" fill="none" stroke="rgba(0,0,0,.3)" stroke-width="2"/></svg>',
+ pack:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" fill="currentColor"/><path d="M8 8h8M8 12h8" stroke="rgba(0,0,0,.3)" stroke-width="2"/></svg>',
+ player:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4.5" fill="currentColor"/><path fill="currentColor" d="M3 22c0-5 4-8.5 9-8.5s9 3.5 9 8.5z"/></svg>',
+ evo:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l8 9h-5v11H9V11H4z"/></svg>',
+ item:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l9 10-9 10-9-10z"/></svg>'};
+function rwKind(x){
+  if(/\bSP\b/.test(x))return 'sp';
+  if(/token/i.test(x))return 'tok';
+  if(/coins?$/i.test(x)&&!/boost/i.test(x))return 'coin';
+  if(/evo\b|badge/i.test(x))return 'evo';
+  if(/pack|pick/i.test(x))return 'pack';
+  if(/\(loan\)/i.test(x)||/^[A-ZÀ-Ý][\p{L}'.-]+(\s[A-ZÀ-Ý][\p{L}'.-]+)+$/u.test(x)&&!/kit|boost|item|tifo|theme|manager|award/i.test(x))return 'player';
+  return 'item';
+}
+const splitRw=s=>String(s||'').split(/,|·|\s\+\s/).map(x=>x.trim()).filter(Boolean);
+const rwChip=x=>'<span class="rw">'+ICO[rwKind(x)]+esc(x)+'</span>';
+const rwChips=s=>splitRw(s).map(rwChip).join('');
+function sumRewards(list){
+  const o={sp:0,tok:0,coins:0,items:{}};
+  for(const s of list)for(const x of splitRw(s)){let m;
+    if(m=x.match(/^([\d,]+)\s*SP$/i))o.sp+=+m[1].replace(/,/g,'');
+    else if(m=x.match(/^([\d,]+)\s*(?:[\w' ]+\s)?tokens?$/i))o.tok+=+m[1].replace(/,/g,'');
+    else if((m=x.match(/^([\d,]+)\s*coins?$/i)))o.coins+=+m[1].replace(/,/g,'');
+    else o.items[x]=(o.items[x]||0)+1;}
+  return o;
+}
+const fmt=n=>n.toLocaleString('en-US');
+function totHtml(o){
+  const f=[];if(o.sp)f.push('<div><b>'+fmt(o.sp)+'</b><span>SP</span></div>');if(o.tok)f.push('<div><b>'+fmt(o.tok)+'</b><span>tokens</span></div>');if(o.coins)f.push('<div><b>'+fmt(o.coins)+'</b><span>coins</span></div>');
+  const n=Object.values(o.items).reduce((a,b)=>a+b,0);if(n)f.push('<div><b>'+n+'</b><span>packs, players & items</span></div>');
+  return f.length?'<div class="tot">'+f.join('')+'</div>':'';
+}
+const itemChips=o=>Object.entries(o.items).map(([x,c])=>rwChip((c>1?c+'× ':'')+x)).join('');
+
+/* ---------- player helpers ---------- */
+function toPlayers(club){
+  return (club.p||[]).map(a=>({id:a[0],b:a[1],n:String(a[2]??''),r:+a[3]||0,pos:String(a[4]||'').split(',').filter(Boolean),l:a[5],na:a[6],t:a[7],ra:a[8],f:String(a[9]||'')}))
+    .filter(p=>p.pos.length&&p.r>0)
+    .map(p=>(p.ps=new Set(p.pos),p.icon=p.f.includes('I'),p.hero=p.f.includes('H'),p.ck=canon(st.names.t[p.t])||String(p.t),p));
+}
+const lname=id=>st.names.l[id]??String(id), nname=id=>st.names.n[id]??String(id), tname=id=>st.names.t[id]??String(id), rname=id=>st.names.r[id]??'';
+function cardClass(p){
+  if(p.icon)return 'ic'; if(p.hero)return 'he';
+  if(p.f.includes('S')||(+p.ra>=3))return 'sp';
+  return p.r>=75?'':p.r>=65?'si':'br';
+}
+
+/* ---------- objective rules ---------- */
+function nameIds(map,v,id){
+  const want=canon(v), ids=new Set();
+  if(id!=null&&id!==''){ids.add(String(id));return ids;}
+  if(!want)return ids;
+  const exact=[],loose=[];
+  for(const k in map){const c=canon(map[k]); if(!c)continue; if(c===want)exact.push(k); else if(want.length>=3&&(c.includes(want)||want.includes(c)&&c.length>=4))loose.push(k);}
+  (exact.length?exact:loose).forEach(k=>ids.add(String(k)));
+  return ids;
+}
+function compileRule(r){
+  const k=String(r.k||'').toLowerCase(), n=Math.max(1,+r.n||1), max=r.max!=null?+r.max:null, area=AREA[r.area]||null;
+  let test=null;
+  const idSet=Array.isArray(r.ids)&&r.ids.length?new Set(r.ids.map(String)):null;
+  if(idSet&&(k==='league'||k==='nation'||k==='club'||k==='rarity')){
+    const f={league:'l',nation:'na',club:'t',rarity:'ra'}[k];test=p=>idSet.has(String(p[f]));
+  }
+  else if(k==='league'){const s=nameIds(st.names.l,r.v,r.id);test=p=>s.has(String(p.l));}
+  else if(k==='nation'){const s=nameIds(st.names.n,r.v,r.id);test=p=>s.has(String(p.na));}
+  else if(k==='club'){const s=nameIds(st.names.t,r.v,r.id);test=p=>s.has(String(p.t));}
+  else if(k==='rarity'){const w=canon(r.v);
+    if(w==='rare')test=p=>+p.ra===1; else if(w==='common')test=p=>+p.ra===0; else if(w==='special')test=p=>p.f.includes('S')||+p.ra>=3;
+    else if(w==='gold')test=p=>p.r>=75; else if(w==='silver')test=p=>p.r>=65&&p.r<75; else if(w==='bronze')test=p=>p.r<65;
+    else if(w==='evolution'||w==='evo')test=p=>p.f.includes('E');
+    else {const s=nameIds(st.names.r,r.v,r.id);test=p=>s.has(String(p.ra));}}
+  else if(k==='player'){const w=canon(r.v);test=p=>{const c=canon(p.n);return c===w||(w.length>3&&(c.includes(w)||w.includes(c)&&c.length>3));};}
+  else if(k==='icon')test=p=>p.icon;
+  else if(k==='hero')test=p=>p.hero;
+  else if(k==='rating'){const v=+r.v||0;test=p=>p.r>=v;}
+  else if(k==='squadrating'||k==='chem')return {k:k==='chem'?'chem':'sr',v:+r.v||0,label:ruleLabel(r)};
+  else return null;
+  if(r.g==='m'){const t0=test;test=p=>!p.f.includes('W')&&t0(p);}
+  else if(r.g==='w'){const t0=test;test=p=>p.f.includes('W')&&t0(p);}
+  return {k:'count',test,n,max,area,label:ruleLabel(r),src:r};
+}
+function ruleLabel(r){
+  const k=String(r.k||'').toLowerCase(), n=+r.n||1, a=r.area==='attack'?' up front':r.area==='defence'?' at the back':r.area==='mid'?' in midfield':r.area==='gk'?' in goal':'';
+  if(k==='squadrating')return 'Squad rating '+r.v+'+';
+  if(k==='chem')return 'Chemistry '+r.v+'+';
+  if(k==='icon')return n+'+ ICON'+a;
+  if(k==='hero')return n+'+ Hero'+a;
+  if(k==='rating')return n+'+ rated '+r.v+'+'+a;
+  if(k==='player')return 'Start '+r.v;
+  const mx=r.max!=null?(r.n?n+'–'+r.max+' ':'max '+r.max+' '):n+'+ ';
+  return mx+(r.g==='m'?"men's ":r.g==='w'?"women's ":'')+(r.v||'')+a;
+}
+function allTasks(){const out=[];for(const g of st.groups)for(const t of g.tasks||[])out.push(Object.assign({group:g},t));return out;}
+function taskById(id){for(const g of st.groups)for(const t of g.tasks||[])if(t.id===id)return Object.assign({group:g},t);return null;}
+function compileTask(t){
+  const rules=(t.rules||[]).map(compileRule).filter(Boolean);
+  return {id:t.id,t,rules,squad:!!t.squad&&rules.length>0};
+}
+
+/* ---------- chemistry & rating (FC 27 rules) ---------- */
+const tier=(c,a,b,d)=>c>=d?3:c>=b?2:c>=a?1:0;
+function chem(sq){
+  const cl={},lg={},na={};let icons=0;
+  for(const p of sq){
+    na[p.na]=(na[p.na]||0)+1;
+    if(p.icon){icons++;continue;}
+    lg[p.l]=(lg[p.l]||0)+1;
+    if(!p.hero)cl[p.ck]=(cl[p.ck]||0)+1;
+  }
+  let tot=0;const per=[];
+  for(const p of sq){
+    let c=3;
+    if(!p.icon&&!p.hero)c=Math.min(3,tier(cl[p.ck]||0,2,4,7)+tier((lg[p.l]||0)+icons,3,5,8)+tier(na[p.na]||0,2,5,8));
+    per.push(c);tot+=c;
+  }
+  return {tot,per};
+}
+function squadRating(sq){
+  let s=0;for(const p of sq)s+=p.r;const avg=s/sq.length;let ex=0;for(const p of sq)if(p.r>avg)ex+=p.r-avg;
+  return Math.floor((s+ex)/sq.length+1e-9);
+}
+
+/* ---------- evaluation ---------- */
+function evaluate(sq,slots,tasks){
+  const c=chem(sq),sr=squadRating(sq);let sum=0;for(const p of sq)sum+=p.r;
+  let sat=0,prog=0;const ok=[],detail={};
+  for(const t of tasks){
+    let all=true,pr=0;const d=[];
+    for(const r of t.rules){
+      let good,pp,txt;
+      if(r.k==='chem'){good=c.tot>=r.v;pp=good?1:Math.max(0,1-(r.v-c.tot)/12);txt=c.tot+'/'+r.v+' chemistry';}
+      else if(r.k==='sr'){good=sr>=r.v;pp=good?1:Math.max(0,1-(r.v-sr)/8);txt='rating '+sr+'/'+r.v;}
+      else{let cnt=0;for(let i=0;i<sq.length;i++){if(r.area&&!r.area.has(slots[i][0]))continue;if(r.test(sq[i]))cnt++;}
+        good=cnt>=r.n&&(r.max==null||cnt<=r.max);pp=Math.min(cnt/r.n,1)-(r.max!=null&&cnt>r.max?(cnt-r.max)*.3:0);txt=cnt+'/'+r.n+' '+r.label.replace(/^\d+\+ /,'');}
+      if(!good)all=false;pr+=pp;d.push({good,txt,label:r.label});
+    }
+    detail[t.id]=d;
+    if(all){sat++;ok.push(t.id);}else prog+=pr/t.rules.length;
+  }
+  return {score:1000*sat+150*prog+6*c.tot+4*(sum/sq.length),sat,ok,chem:c,sr,detail,avg:sum/sq.length};
+}
+
+/* ---------- solver (simulated annealing, seeded) ---------- */
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function candidates(players,tasks){
+  const byPos={};for(const p of players)for(const c of p.pos)(byPos[c]||(byPos[c]=[])).push(p);
+  const tests=[];for(const t of tasks)for(const r of t.rules)if(r.k==='count')tests.push(r.test);
+  const leagueCount={};for(const p of players)leagueCount[p.l]=(leagueCount[p.l]||0)+1;
+  const topLeagues=Object.keys(leagueCount).sort((a,b)=>leagueCount[b]-leagueCount[a]).slice(0,6);
+  const out={};
+  for(const pos in byPos){
+    const arr=byPos[pos].slice().sort((a,b)=>b.r-a.r);const set=new Set(arr.slice(0,30));
+    if(tests.length){let k=0;for(const p of arr){if(k>=60)break;if(tests.some(f=>f(p))){set.add(p);k++;}}}
+    for(const lg of topLeagues){let k=0;for(const p of arr){if(k>=6)break;if(String(p.l)===lg){set.add(p);k++;}}}
+    for(const p of arr)if(p.icon||p.hero)set.add(p);
+    out[pos]=[...set];
+  }
+  return out;
+}
+async function solve(tasks,players,forms,iters,onTick){
+  const cand=candidates(players,tasks);let best=null;
+  for(const fn of forms){
+    const slots=FORMS[fn];const cs=slots.map(s=>cand[s[0]]||[]);
+    if(cs.some(c=>!c.length))continue;
+    const rand=rng(fn.length*7919+tasks.length*31+players.length);
+    for(let rs=0;rs<2;rs++){
+      const used=new Set(),cur=[];
+      for(let i=0;i<11;i++){const c=cs[i];let pick=null;const start=rs?Math.floor(rand()*Math.min(c.length,8)):0;
+        for(let j=0;j<c.length;j++){const p=c[(start+j)%c.length];if(!used.has(p.b)){pick=p;break;}}
+        if(!pick)break;used.add(pick.b);cur.push(pick);}
+      if(cur.length<11)break;
+      let curE=evaluate(cur,slots,tasks),bSq=cur.slice(),bE=curE,sq=cur;
+      for(let i=0;i<iters;i++){
+        const T=60*Math.pow(.004,i/iters);const s=Math.floor(rand()*11);const nx=sq.slice();
+        if(rand()<.15){const s2=Math.floor(rand()*11);const a=sq[s],b=sq[s2];if(s===s2||!a.ps.has(slots[s2][0])||!b.ps.has(slots[s][0]))continue;nx[s]=b;nx[s2]=a;}
+        else{const c=cs[s];const p=rand()<.25?c[Math.floor(rand()*Math.min(c.length,10))]:c[Math.floor(rand()*c.length)];
+          if(p===sq[s]||sq.some((q,j)=>j!==s&&q.b===p.b))continue;nx[s]=p;}
+        const e=evaluate(nx,slots,tasks);
+        if(e.score>=curE.score||rand()<Math.exp((e.score-curE.score)/T)){sq=nx;curE=e;if(e.score>bE.score){bSq=nx;bE=e;}}
+      }
+      if(!best||bE.score>best.e.score)best={form:fn,slots,sq:bSq,e:bE};
+    }
+    if(onTick)await onTick();
+  }
+  return best;
+}
+
+/* quick count check: can the club supply enough players for this rule at all? */
+function hardCheck(t,players){
+  for(const r of t.rules){
+    if(r.k!=='count')continue;
+    const bases=new Set();for(const p of players){if(r.area&&!p.pos.some(c=>r.area.has(c)))continue;if(r.test(p))bases.add(p.b);}
+    if(bases.size<r.n)return 'You have '+(bases.size||'no')+' player'+(bases.size===1?'':'s')+' for "'+r.label+'"'+(bases.size?' (need '+r.n+')':'')+'.';
+  }
+  return null;
+}
+
+let runId=0;
+async function build(){
+  const my=++runId;
+  const sel=[...st.sel].map(taskById).filter(Boolean);
+  if(!sel.length){st.result=null;renderResult();return;}
+  const comp=sel.map(compileTask);
+  const squadT=comp.filter(t=>t.squad),anyT=comp.filter(t=>!t.squad);
+  const players=st.players.filter(p=>!(st.noLoans&&p.f.includes('L')));
+  if(!players.length){st.result={none:true,anyT,all:comp};renderResult();return;}
+  const forms=st.form==='auto'?Object.keys(FORMS):[st.form];
+  const total=Math.max(1,forms.length*(1+Math.min(squadT.length,4)));let ticks=0;
+  showProgress(0);
+  const tick=async()=>{ticks++;showProgress(Math.min(.97,ticks/total));await new Promise(r=>setTimeout(r));if(my!==runId)throw 'stale';};
+  try{
+    const cant=[];let pool=[];
+    for(const t of squadT){const why=hardCheck(t,players);if(why)cant.push({t,why});else pool.push(t);}
+    const squads=[];const iters=pool.length>6?3500:2500;
+    let left=pool.slice();
+    while(left.length&&squads.length<6){
+      const s=await solve(left,players,forms,iters,tick);
+      if(!s)break;
+      const got=left.filter(t=>s.e.ok.includes(t.id));
+      if(!got.length){
+        const t=left[0];const solo=await solve([t],players,forms,1500,tick);
+        if(solo&&solo.e.ok.includes(t.id)){squads.push(Object.assign(solo,{covers:[t]}));}
+        else cant.push({t,why:'No XI from your club can meet it with players in their real positions.'});
+        left=left.filter(x=>x!==t);continue;
+      }
+      squads.push(Object.assign(s,{covers:got}));
+      left=left.filter(t=>!got.includes(t));
+    }
+    for(const t of left)cant.push({t,why:'Too many objectives ticked to place this one. Untick some and it will be rebuilt.'});
+    if(!squads.length&&squadT.length===0){const s=await solve([],players,forms,2000,tick);if(s)squads.push(Object.assign(s,{covers:[]}));}
+    for(const s of squads){s.full=evaluate(s.sq,s.slots,squadT);}
+    st.result={squads,cant,anyT,squadT,all:comp};st.tab=0;
+  }catch(e){if(e==='stale')return;console.error(e);st.result={error:String(e)};}
+  showProgress(1);renderResult();
+}
+
+/* ---------- rendering ---------- */
+function showProgress(f){const b=$('#progBar');if(b)b.style.width=Math.round(f*100)+'%';else if(f<1){renderBuilding();}}
+function renderBuilding(){$('#result').innerHTML='<div class="block"><h3>Building squads…</h3><p class="note">Trying every formation with your club.</p><div class="prog"><i id="progBar"></i></div></div>';}
+
+const LINES='<svg class="lines" viewBox="0 0 68 96" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.5)" stroke-width=".35"><rect x="2" y="2" width="64" height="92" rx="1"/><line x1="2" y1="48" x2="66" y2="48"/><circle cx="34" cy="48" r="8"/><circle cx="34" cy="48" r=".6" fill="rgba(255,255,255,.6)"/><rect x="15" y="2" width="38" height="15"/><rect x="25" y="2" width="18" height="6"/><path d="M27 17a8 8 0 0 0 14 0"/><rect x="15" y="79" width="38" height="15"/><rect x="25" y="88" width="18" height="6"/><path d="M27 79a8 8 0 0 1 14 0"/></g></svg>';
+const CHECK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function cardHtml(p,slot,ch,hit){
+  const sub=[lname(p.l),nname(p.na)].map(s=>esc(String(s).split(' ').slice(0,2).join(' '))).join(' · ');
+  const last=p.n.split(' ').slice(-1)[0]||p.n;
+  return '<div class="slot" style="left:'+slot[1]+'%;top:'+(8+(slot[2]-15)/75*84).toFixed(1)+'%" title="'+esc(p.n+' · '+tname(p.t)+' · '+lname(p.l)+' · '+nname(p.na)+(rname(p.ra)?' · '+rname(p.ra):''))+'">'
+   +'<div class="card '+cardClass(p)+'"><div class="top"><span>'+p.r+'</span><small>'+esc(slot[0])+'</small></div>'
+   +'<div class="nm">'+esc(last)+'</div><div class="meta">'+sub+'</div>'
+   +'<div class="dots">'+[0,1,2].map(i=>'<i class="'+(i<ch?'on':'')+'"></i>').join('')+'</div></div>'
+   +(hit?'<span class="hit" aria-label="counts for an objective">'+CHECK+'</span>':'')+'</div>';
+}
+function taskLine(t,state,extra){
+  const tt=t.t||t;
+  return '<div class="ci '+state+'"><span class="mk">'+(state==='y'?'✓':state==='x'?'✕':'–')+'</span><div><div class="t">'+esc(tt.title)+'<small>'+esc(tt.group.name)+'</small></div>'
+    +'<div class="todo">'+esc(tt.text||'')+'</div>'+(extra||'')+(tt.reward?'<div class="chips">'+rwChips(tt.reward)+'</div>':'')+'</div></div>';
+}
+function bonusLines(tasks){
+  // groups where every task is ticked: show their completion bonus
+  const by={};for(const t of tasks){const g=t.t.group;(by[g.id]||(by[g.id]={g,n:0})).n++;}
+  return Object.values(by).filter(x=>x.g.rewards&&x.n===(x.g.tasks||[]).length).map(x=>'<div class="ci y"><span class="mk">★</span><div><div class="t">Group bonus<small>'+esc(x.g.name)+'</small></div><div class="todo">Finish every objective in this group.</div><div class="chips">'+rwChips(x.g.rewards)+'</div></div></div>').join('');
+}
+function worthHtml(all){
+  const sum=sumRewards(all.map(t=>t.t.reward));
+  const bonus=sumRewards([]);
+  return '<div class="worth"><h2>Your '+all.length+' ticked objective'+(all.length===1?'':'s')+' pay out<small>Rewards for the objectives themselves. Group bonuses are listed under each squad.</small></h2>'+totHtml(sum)+'</div>';
+}
+
+function onboardHtml(){
+  return '<div class="block onb"><h2>Step 1: get your club in</h2><p class="note" style="margin:6px 0 0">Do this once. After that you just click the bookmark and paste when you get new players.</p>'
+   +'<ol class="steps">'
+   +'<li><b>Copy the bookmark code.</b><br><button class="btn" data-act="copybm">Copy bookmark code</button><textarea class="bmcode" readonly aria-label="Bookmark code">'+esc(bmCode)+'</textarea></li>'
+   +'<li><b>Make the bookmark in Chrome.</b> Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> to open Bookmarks, click the <b>⋮</b> menu at the top right and choose <b>Add new bookmark</b>. Name it <i>FC 27 objective squads</i>, paste the code into <b>URL</b> and save. (Already made one before? Edit it and paste the new code over the old URL.)</li>'
+   +'<li><b>Run it on the Web App.</b> Open the <a href="https://www.ea.com/ea-sports-fc/ultimate-team/web-app/">FC 27 Web App</a>, log in and wait for the home screen. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> if the bookmarks bar is hidden, then click <i>FC 27 objective squads</i> and press <b>Export my club</b>. A white box shows how many players it found.</li>'
+   +'<li><b>Paste it here.</b> Press <b>Copy club</b> in that box, then paste below and import.<textarea id="paste2" placeholder="Paste your club here" aria-label="Paste club export"></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn" data-act="import2">Import club</button><button class="btn alt" data-act="sample">Try with a sample club</button></div><div class="msg" id="impMsg2"></div></li>'
+   +'</ol><p class="note">EA\'s terms don\'t allow third-party tools on the Web App. Exporting only reads your club. Sending a squad changes only your squad named Objectives and never buys, sells or lists anything, but there\'s still a small risk to your Web App access.</p></div>';
+}
+function renderResult(){
+  const R=st.result,el=$('#result');
+  if(!st.players.length){el.innerHTML=onboardHtml()+(R&&R.all&&R.all.length?worthHtml(R.all)+anyBlock(R.anyT):'');return;}
+  if(!R){el.innerHTML='<div class="block empty"><h3 style="color:var(--ink);margin-bottom:8px">Tick objectives on the left</h3>Each one shows what to do and what it pays. Squads are built from your club as you tick: one squad if everything fits, alternatives if not, and a list of what can\'t be done yet.</div>';return;}
+  if(R.error){el.innerHTML='<div class="block cant"><h3>Something went wrong</h3><p class="note">'+esc(R.error)+'</p></div>';return;}
+  let h=worthHtml(R.all||[]);
+  if(R.none){el.innerHTML=h+'<div class="block empty"><b>Import your club first.</b> Scroll down to "Your club", or try the sample club.</div>'+anyBlock(R.anyT);return;}
+  if(st.sample)h+='<p class="sample">Using the sample club. Import yours below for real squads.</p>';
+  const S=R.squads;
+  if(S.length){
+    const allOk=!R.cant.length&&S.length===1;
+    h+='<div><h2>'+(allOk?'One squad does it all':S.length>1?S.length+' squads cover your objectives':'Best squad')+'</h2>'
+      +(R.cant.length?'<p class="note" style="margin:6px 0 0">'+R.cant.length+' objective'+(R.cant.length>1?'s':'')+' can\'t be done right now (see the bottom).</p>':'')+'</div>';
+    if(S.length>1)h+='<div class="tabs" role="tablist">'+S.map((s,i)=>'<button role="tab" id="tab'+i+'" aria-selected="'+(i===st.tab)+'" data-tab="'+i+'">Squad '+(i+1)+'<small>'+s.full.ok.length+' objective'+(s.full.ok.length===1?'':'s')+' · '+esc(s.form)+'</small></button>').join('')+'</div>';
+    const s=S[Math.min(st.tab,S.length-1)];
+    const hitIdx=new Set();for(const t of R.squadT)if(s.full.ok.includes(t.id))for(const r of t.rules)if(r.k==='count')s.sq.forEach((p,i)=>{if((!r.area||r.area.has(s.slots[i][0]))&&r.test(p))hitIdx.add(i);});
+    const okT=R.squadT.filter(t=>s.full.ok.includes(t.id)),noT=R.squadT.filter(t=>!s.full.ok.includes(t.id));
+    const earn=sumRewards([...okT,...R.anyT].map(t=>t.t.reward));
+    h+='<div class="squad"><div class="pitch" role="img" aria-label="'+esc(s.form+' squad: '+s.sq.map(p=>p.n).join(', '))+'">'+LINES+s.sq.map((p,i)=>cardHtml(p,s.slots[i],s.e.chem.per[i],hitIdx.has(i))).join('')+'</div>'
+      +'<div style="display:grid;gap:14px"><div class="stats"><div class="stat"><b>'+s.e.chem.tot+'<small>/33</small></b><span>Chemistry</span></div><div class="stat"><b>'+s.e.sr+'</b><span>Squad rating</span></div><div class="stat"><b class="fm">'+esc(s.form)+'</b><span>Formation</span></div></div>'
+      +'<div class="block send"><h3>Put it in FC 27</h3><p class="note" style="margin:0 0 10px">Copies this squad. Then click your <i>FC 27 objective squads</i> bookmark on the Web App, paste, and it fills your squad named <b>Objectives</b>.</p><button class="btn" data-act="send">Send to FC 27</button><span class="note" id="sendMsg" style="margin-left:10px"></span>'+(st.sample?'<p class="note" style="margin:8px 0 0">The sample club is made up, so this only works with your imported club.</p>':'')+'</div>'
+      +'<div class="block earn"><h3>This squad earns</h3>'+(totHtml(earn)||'<p class="note">No listed rewards.</p>')+'<div class="chips">'+itemChips(earn)+'</div></div>'
+      +'<div class="block"><h3>Play these objectives with it</h3><div class="cov">'+okT.map(t=>taskLine(t,'y','<div class="why">'+esc((s.full.detail[t.id]||[]).map(x=>x.txt).join(', '))+'</div>')).join('')+R.anyT.map(t=>taskLine(t,'y','<div class="why">Any squad works</div>')).join('')+bonusLines([...okT,...R.anyT])+'</div>'
+      +'<p class="note" style="margin:12px 0 0">Cards with a red tick are the players that count for an objective. Hover a card for club, league and nation.</p></div>'
+      +(noT.length?'<div class="block"><h3>Not in this squad</h3><div class="cov">'+noT.map(t=>taskLine(t,'n','<div class="why">'+esc((s.full.detail[t.id]||[]).map(x=>x.txt).join(', '))+(S.length>1?' · see the other squad tab':'')+'</div>')).join('')+'</div></div>':'')
+      +'</div></div>';
+    h+='<div class="block"><h3>Starting XI</h3><div class="scroll"><table class="stack"><thead><tr><th>Pos</th><th>Player</th><th>Club</th><th>League</th><th>Nation</th><th>Chem</th></tr></thead><tbody>'
+      +s.sq.map((p,i)=>'<tr><td>'+esc(s.slots[i][0])+'</td><td><b>'+p.r+'</b> '+esc(p.n)+'</td><td>'+esc(tname(p.t))+'</td><td>'+esc(lname(p.l))+'</td><td>'+esc(nname(p.na))+'</td><td>'+s.e.chem.per[i]+'</td></tr>').join('')+'</tbody></table></div></div>';
+  } else if(!R.cant.length){h+=anyBlock(R.anyT);}
+  if(R.cant.length)h+='<div class="block cant"><h3>Can\'t be done right now</h3><div class="cov">'+R.cant.map(c=>taskLine(c.t,'x','<div class="why">'+esc(c.why)+'</div>')).join('')+'</div></div>';
+  if(!S.length&&R.cant.length)h+=anyBlock(R.anyT);
+  el.innerHTML=h;
+}
+function anyBlock(a){return a&&a.length?'<div class="block"><h3>Any squad works</h3><div class="cov">'+a.map(t=>taskLine(t,'y')).join('')+bonusLines(a)+'</div></div>':'';}
+
+const CATS=[['all','All'],['campaigns','Campaigns'],['live-events','Live events'],['seasonal','Daily & weekly'],['milestones','Milestones']];
+const CATNAME={campaigns:'Campaign','live-events':'Live event',seasonal:'Daily & weekly',milestones:'Milestone'};
+function renderFilters(){$('#filters').innerHTML=CATS.map(([k,l])=>'<button data-cat="'+k+'" aria-pressed="'+(st.cat===k)+'">'+l+'</button>').join('');}
+function renderObjectives(){
+  const box=$('#objList');
+  if(st.objState==='nodb'){box.innerHTML='<div class="empty"><b>Couldn\'t load the objectives.</b> Check your connection and reload the page. They update every day at 19:15 CET.</div>';return;}
+  if(!st.groups.length){box.innerHTML='<div class="empty">'+(st.objState==='loading'?'Loading objectives…':'<b>No objectives yet.</b> New ones are fetched from FUT.GG every day at 19:15 CET.')+'</div>';return;}
+  const q=norm($('#q').value),only=$('#onlySquad').checked,hide=$('#hideDone').checked;
+  let h='';
+  for(const g of st.groups){
+    if(st.cat!=='all'&&g.cat!==st.cat)continue;
+    const ts=(g.tasks||[]).filter(t=>{
+      if(only&&!(t.squad&&(t.rules||[]).length))return false;
+      if(hide&&st.done.has(t.id)&&!st.sel.has(t.id))return false;
+      if(q&&!norm(g.name+' '+t.title+' '+t.text+' '+t.reward+' '+(g.rewards||'')+' '+(t.rules||[]).map(r=>r.v).join(' ')).includes(q))return false;
+      return true;});
+    if(!ts.length)continue;
+    h+='<div class="grp"><div class="gh"><div><span class="cat">'+esc(CATNAME[g.cat]||'Objective')+'</span><h3>'+esc(g.name)+'</h3></div>'+(g.ends?'<span class="ends">Ends '+esc(g.ends)+'</span>':'')+'</div>'
+      +(g.desc?'<p class="gdesc">'+esc(g.desc)+'</p>':'')
+      +(g.rewards?'<div class="bonus"><span>Finish all for</span>'+rwChips(g.rewards)+'</div>':'')
+      +ts.map(t=>{const id='t_'+String(t.id).replace(/[^a-zA-Z0-9_-]/g,'_');const dn=st.done.has(t.id);
+        const rq=t.squad&&(t.rules||[]).length?(t.rules||[]).map(r=>'<span class="rq">'+esc(ruleLabel(r))+'</span>').join(''):'<span class="rq any">Any squad</span>';
+        return '<div class="task'+(dn?' is-done':'')+'"><input type="checkbox" id="'+esc(id)+'" data-id="'+esc(t.id)+'"'+(st.sel.has(t.id)?' checked':'')+'><label for="'+esc(id)+'"><div class="tt">'+esc(t.title)+'</div><div class="todo">'+esc(t.text||'')+'</div>'+(t.tip?'<div class="note" style="margin-top:4px">'+esc(t.tip)+'</div>':'')+'<div class="chips">'+rq+(t.reward?rwChips(t.reward):'')+'</div></label><button class="done-btn" data-done="'+esc(t.id)+'" aria-pressed="'+dn+'">'+(dn?'Undo':'Done')+'</button></div>';}).join('')+'</div>';
+  }
+  box.innerHTML=h||'<div class="empty">No objectives match.</div>';
+  const n=st.sel.size;$('#selCount').textContent=n?n+' ticked':'Nothing ticked';
+}
+function ago(ts){if(!ts)return '';const d=new Date(ts),now=new Date();const days=Math.floor((new Date(now.toDateString())-new Date(d.toDateString()))/864e5);const hm=d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});return days===0?'today '+hm:days===1?'yesterday '+hm:d.toLocaleDateString([], {day:'numeric',month:'short'})+' '+hm;}
+function renderStatus(){
+  const c=st.players.length,all=allTasks(),sq=all.filter(t=>t.squad&&(t.rules||[]).length).length;
+  const f=[];
+  f.push(c?'<div class="fig"><b>'+c+'</b><span>players in '+(st.sample?'the sample club':'your club')+'</span></div>':'<a class="fig warn" href="#club" style="text-decoration:none;color:inherit"><b>No club</b><span>import it below</span></a>');
+  if(all.length)f.push('<div class="fig"><b>'+all.length+'</b><span>objectives, '+sq+' need a squad</span></div>');
+  f.push('<div class="fig"><b>'+(st.meta&&st.meta.fetchedAt?esc(ago(st.meta.fetchedAt)):'—')+'</b><span>objectives updated</span></div>');
+  $('#status').innerHTML=f.join('');
+  $('#clubTitle').textContent=c?(st.sample?'Sample club':'Your club')+' · '+c+' players':'No club yet';
+  $('#clubNote').textContent=c?(st.sample?'Made-up players to show how it works.':'Imported '+ago(st.club&&st.club.at)+'. Re-import after opening packs.'):'Import your club to build real squads.';
+  const lc={};for(const p of st.players)lc[p.l]=(lc[p.l]||0)+1;const top=Object.entries(lc).sort((a,b)=>b[1]-a[1]).slice(0,8),mx=top.length?top[0][1]:1;
+  $('#leagueBars').innerHTML=top.map(([l,n])=>'<div class="bar"><span>'+esc(lname(l))+'</span><i style="width:'+Math.max(3,n/mx*100)+'%"></i><b>'+n+'</b></div>').join('');
+}
+
+/* ---------- sample club (made up) ---------- */
+function sampleClub(){
+  const r=rng(27);const pick=a=>a[Math.floor(r()*a.length)];
+  const L={13:'Premier League',53:'LALIGA EA SPORTS',19:'Bundesliga',31:'Serie A Enilive',16:"Ligue 1 McDonald's",10:'Eredivisie',308:'Liga Portugal',2118:'Icons'};
+  const N={14:'England',45:'Spain',21:'Germany',27:'Italy',18:'France',34:'Netherlands',38:'Portugal',54:'Brazil',52:'Argentina',7:'Belgium'};
+  const T={1:[13,'North Bank FC'],2:[13,'Riverside United'],3:[13,'Harbour City'],4:[53,'Real Costa'],5:[53,'Atletico Sierra'],6:[19,'FC Rheinberg'],7:[19,'Borussia Talheim'],8:[31,'AC Lago'],9:[31,'Juventus Nord'],10:[16,'Olympique Baie'],11:[10,'AFC Polder'],12:[308,'SC Ribeira']};
+  const first=['Leo','Marco','Jonas','Theo','Rafa','Luca','Nico','Sam','Hugo','Mats','Diego','Ivo','Tom','Kai','Enzo','Ruben','Alex','Milan','Oscar','Bruno'];
+  const last=['Hartley','Moreno','Weber','Rossi','Dubois','Visser','Costa','Silva','Bauer','Fontana','Navarro','Kane','Lindqvist','Varga','Okafor','Mertens','Ramos','Keller','Bianchi','Laurent'];
+  const POSS=[['GK'],['GK'],['CB'],['CB'],['CB'],['LB'],['RB'],['CDM','CM'],['CM','CAM'],['CM','CDM'],['CAM','CM'],['LM','LW'],['RM','RW'],['LW','LM','ST'],['RW','RM'],['ST'],['ST','CAM']];
+  const p=[];let id=1;
+  for(let i=0;i<150;i++){const tk=pick(Object.keys(T));const [lg]=T[tk];const nat=r()<.55?{13:14,53:45,19:21,31:27,16:18,10:34,308:38}[lg]:+pick(Object.keys(N));
+    const pos=pick(POSS);const rt=Math.round(68+r()*20+(r()<.12?6:0));const rare=rt>=86&&r()<.5?3:(r()<.7?1:0);
+    p.push([id,1000+id,pick(first)+' '+pick(last),Math.min(94,rt),pos.join(','),lg,nat,+tk,rare,(rare===3?'S':'')+(r()<.3?'U':'')+(r()<.04?'L':'')]);id++;}
+  p.push([id,1000+id,'Sample Icon Midfielder',91,'CM,CAM',2118,34,112658,12,'I'],[id+1,1001+id,'Sample Icon Striker',90,'ST',2118,54,112658,12,'I'],[id+2,1002+id,'Sample Hero Defender',88,'CB',13,18,114605,72,'H']);
+  const Tn={};for(const k in T)Tn[k]=T[k][1];Tn[112658]='ICON';Tn[114605]='HERO';
+  return {v:1,game:'fc27',at:Date.now(),sample:true,p,names:{l:L,n:N,t:Tn,r:{0:'Common',1:'Rare',3:'Team of the Week',12:'Base Icon',72:'Base Hero'}}};
+}
+
+/* ---------- storage ---------- */
+const CHUNK=250;
+const clubBase=()=>'data/users/'+uid+'/lists/club';
+function lsGet(k){try{const s=localStorage.getItem(k);return s?JSON.parse(s):null;}catch(e){return null;}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+async function saveClub(club){
+  lsSet('fc27club',club);
+  if(!db||!uid)return 'browser';
+  const chunks=Math.ceil(club.p.length/CHUNK);
+  for(let i=0;i<chunks;i++)await db.doc(clubBase()+'/c'+i).set({p:JSON.stringify(club.p.slice(i*CHUNK,(i+1)*CHUNK))});
+  await db.doc(clubBase()+'/meta').set({at:club.at,count:club.p.length,chunks,names:JSON.stringify(club.names)});
+  return 'account';
+}
+async function loadClub(){
+  if(db&&uid){try{const m=await db.doc(clubBase()+'/meta').get();
+    if(m.exists){const md=m.data();const p=[];for(let i=0;i<md.chunks;i++){const s=await db.doc(clubBase()+'/c'+i).get();if(s.exists)p.push(...JSON.parse(s.data().p||'[]'));}
+      return {at:md.at,p,names:JSON.parse(md.names||'{}')};}}catch(e){console.warn(e);}}
+  return lsGet('fc27club');
+}
+let prefTimer=null;
+function savePrefs(){
+  const pr={sel:[...st.sel],done:[...st.done],form:st.form,noLoans:st.noLoans,cat:st.cat};
+  lsSet('fc27prefs',pr);
+  clearTimeout(prefTimer);
+  if(db&&uid)prefTimer=setTimeout(()=>db.doc('data/users/'+uid+'/prefs').set(pr).catch(()=>{}),800);
+}
+function applyPrefs(pr){if(!pr)return;st.sel=new Set(pr.sel||[]);st.done=new Set(pr.done||[]);st.form=pr.form||'auto';st.noLoans=pr.noLoans!==false;st.cat=pr.cat||'all';
+  $('#form').value=FORMS[st.form]?st.form:'auto';$('#noLoans').checked=st.noLoans;}
+function setClub(club,sample){
+  st.club=club;st.sample=!!sample;st.names=Object.assign({l:{},n:{},t:{},r:{}},club&&club.names||{});st.players=club?toPlayers(club):[];document.body.classList.toggle('noclub',!st.players.length);renderStatus();
+}
+function setGroups(docs){
+  const meta=docs.find(d=>d.id==='meta');st.meta=meta?meta.data:null;
+  const active=st.meta&&Array.isArray(st.meta.active)?new Set(st.meta.active):null;
+  st.groups=docs.filter(d=>d.id!=='meta'&&(!active||active.has(d.id))).map(d=>Object.assign({id:d.id},d.data))
+    .sort((a,b)=>(a.order??99)-(b.order??99)||String(a.name).localeCompare(String(b.name)));
+  st.objState='ready';
+  const valid=new Set(allTasks().map(t=>t.id));st.sel=new Set([...st.sel].filter(id=>valid.has(id)));
+  renderObjectives();renderStatus();queueBuild();
+}
+
+/* ---------- events ---------- */
+let bt=null;function queueBuild(){clearTimeout(bt);bt=setTimeout(build,350);}
+$('#objList').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;e.target.checked?st.sel.add(id):st.sel.delete(id);$('#selCount').textContent=st.sel.size?st.sel.size+' ticked':'Nothing ticked';savePrefs();queueBuild();});
+$('#objList').addEventListener('click',e=>{const id=e.target.dataset&&e.target.dataset.done;if(!id)return;st.done.has(id)?st.done.delete(id):(st.done.add(id),st.sel.delete(id));savePrefs();renderObjectives();queueBuild();});
+$('#filters').addEventListener('click',e=>{const c=e.target.dataset.cat;if(!c)return;st.cat=c;renderFilters();renderObjectives();savePrefs();});
+['#q','#onlySquad','#hideDone'].forEach(s=>$(s).addEventListener('input',renderObjectives));
+$('#clearSel').addEventListener('click',()=>{st.sel.clear();renderObjectives();savePrefs();queueBuild();});
+$('#result').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-tab]');if(b){st.tab=+b.dataset.tab;renderResult();return;}
+  const a=e.target.closest('[data-act]');if(!a)return;const act=a.dataset.act,m=$('#impMsg2');
+  if(act==='send'){const s=st.result&&st.result.squads[Math.min(st.tab,st.result.squads.length-1)];if(!s)return;const code=squadCode(s);const sm=$('#sendMsg');
+    try{await navigator.clipboard.writeText(code);a.textContent='Copied ✓';sm.textContent='Now click the bookmark on the Web App and paste.';}
+    catch(err){sm.innerHTML='Copy this code: <textarea readonly style="min-height:60px">'+esc(code)+'</textarea>';}
+    return;}
+  if(act==='copybm'){const ta=document.querySelector('.bmcode');try{await navigator.clipboard.writeText(bmCode);a.textContent='Copied ✓';}catch(err){ta.focus();ta.select();a.textContent='Selected: press Ctrl+C';}}
+  else if(act==='import2')importClub($('#paste2').value,m);
+  else if(act==='sample'){setClub(sampleClub(),true);queueBuild();renderResult();}
+});
+$('#result').addEventListener('focusin',e=>{if(e.target.classList.contains('bmcode'))e.target.select();});
+$('#form').innerHTML='<option value="auto">Best fit</option>'+Object.keys(FORMS).map(f=>'<option>'+f+'</option>').join('');
+$('#form').addEventListener('change',e=>{st.form=e.target.value;savePrefs();queueBuild();});
+$('#noLoans').addEventListener('change',e=>{st.noLoans=e.target.checked;savePrefs();queueBuild();});
+const bmCode='javascript:'+encodeURIComponent($('#bmsrc').textContent.trim());
+$('#bm').href=bmCode;
+$('#dlgCode').value=bmCode;
+$('#openBm').addEventListener('click',()=>{$('#dlgCopy').textContent='Copy bookmark code';$('#bmDlg').showModal();});
+$('#dlgClose').addEventListener('click',()=>$('#bmDlg').close());
+$('#dlgCode').addEventListener('focus',e=>e.target.select());
+$('#dlgCopy').addEventListener('click',async()=>{const b=$('#dlgCopy');try{await navigator.clipboard.writeText(bmCode);b.textContent='Copied ✓';}catch(e){$('#dlgCode').focus();$('#dlgCode').select();b.textContent='Selected: press Ctrl+C';}});
+$('#bm').addEventListener('click',e=>{e.preventDefault();$('#impMsg').className='msg';$('#impMsg').textContent='Drag the gold button to your bookmarks bar (don\'t click it here).';});
+$('#copyBm').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(bmCode);$('#impMsg').className='msg';$('#impMsg').textContent='Bookmark code copied. Create a new bookmark and paste it as the URL.';}catch(e){$('#paste').value=bmCode;$('#impMsg').textContent='Copy the code from the box above and paste it as a bookmark URL.';}});
+async function importClub(text,m){
+  m.className='msg';
+  let club;try{club=JSON.parse(String(text||'').trim());}catch(e){m.className='msg err';m.textContent='That doesn\'t look like a club export. Click the bookmark in the Web App, press Copy club, then paste here.';return;}
+  if(!club||club.v!==1||!Array.isArray(club.p)||!club.p.length){m.className='msg err';m.textContent='The export is empty or from another version.';return;}
+  m.textContent='Saving '+club.p.length+' players…';
+  try{const where=await saveClub(club);setClub(club,false);$('#paste').value='';$('#impMsg').className='msg';$('#impMsg').textContent='Imported '+st.players.length+' players'+(where==='account'?', saved to your account.':', saved in this browser.');m.textContent=$('#impMsg').textContent;queueBuild();renderResult();}
+  catch(e){m.className='msg err';m.textContent='Could not save: '+e.message;}
+}
+$('#doImport').addEventListener('click',()=>importClub($('#paste').value,$('#impMsg')));
+$('#useSample').addEventListener('click',()=>{setClub(sampleClub(),true);$('#impMsg').className='msg';$('#impMsg').textContent='Sample club loaded (not saved).';queueBuild();});
+$('#wipe').addEventListener('click',async()=>{
+  const m=$('#impMsg');
+  if($('#wipe').dataset.arm!=='1'){$('#wipe').dataset.arm='1';$('#wipe').textContent='Click again to remove';setTimeout(()=>{$('#wipe').dataset.arm='';$('#wipe').textContent='Remove saved club';},4000);return;}
+  try{localStorage.removeItem('fc27club');}catch(e){}
+  if(db&&uid){try{await db.doc(clubBase()+'/meta').delete();}catch(e){}}
+  setClub(null,false);m.className='msg';m.textContent='Saved club removed.';$('#wipe').dataset.arm='';$('#wipe').textContent='Remove saved club';queueBuild();
+});
+
+/* ---------- boot ---------- */
+if(!window.claude)window.fc27test={st,setGroups,setClub,sampleClub,build,FORMS,eaPos,squadCode};
+document.body.classList.add('noclub');
+applyPrefs(lsGet('fc27prefs'));renderFilters();renderStatus();renderObjectives();renderResult();
+(async()=>{
+  const lc=lsGet('fc27club');if(lc)setClub(lc,false);
+  const timer=setTimeout(()=>{if(st.objState==='loading'){st.objState='nodb';renderObjectives();}},10000);
+  try{
+    db=window.claude&&window.claude.use?await window.claude.use('db'):null;
+    const user=window.claude&&window.claude.use?await window.claude.use('user'):null;
+    if(user)uid=await user.id();
+  }catch(e){db=null;}
+  if(!db){
+    // Standalone version (e.g. GitHub Pages): objectives come from objectives.json next to this page,
+    // written daily by the GitHub job. Club and settings stay in this browser.
+    try{
+      const r=await fetch('objectives.json',{cache:'no-store'});
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      const j=await r.json();const gs=Array.isArray(j.groups)?j.groups:[];
+      clearTimeout(timer);
+      setGroups([{id:'meta',data:{fetchedAt:j.fetchedAt,source:j.source,active:gs.map(g=>g.id)}},...gs.map(g=>({id:g.id,data:g}))]);
+    }catch(e){clearTimeout(timer);console.warn(e);st.objState='nodb';renderObjectives();}
+    return;
+  }
+  if(uid){
+    try{const s=await db.doc('data/users/'+uid+'/prefs').get();if(s.exists){applyPrefs(s.data());renderFilters();}}catch(e){}
+    const c=await loadClub();if(c&&!st.sample)setClub(c,false);
+  }
+  db.collection('objectives').onSnapshot(snap=>{clearTimeout(timer);setGroups(snap.docs.map(d=>({id:d.id,data:d.data()})));},err=>{clearTimeout(timer);console.warn(err);st.objState='empty';renderObjectives();});
+})();
+}
+</script>
+</body>
+</html>
