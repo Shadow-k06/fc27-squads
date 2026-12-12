@@ -152,7 +152,13 @@ function toRule(r, task) {
   const rule = {};
   if (kind === 'league' || kind === 'nation' || kind === 'club') {
     if (!ids.length) return null;
-    Object.assign(rule, { k: kind, v: r.label || '', ids });
+    let label = String(r.label || '');
+    // Men's and women's teams share a club id, so keep FUT.GG's "Men's"/"Women's" as a filter.
+    if (kind === 'club') {
+      const g = /^(wo)?men'?s\s+/i.exec(label);
+      if (g) { rule.g = g[1] ? 'w' : 'm'; label = label.slice(g[0].length); }
+    }
+    Object.assign(rule, { k: kind, v: label, ids });
   } else if (kind === 'rarity' && ids.length) Object.assign(rule, { k: 'rarity', v: r.label || '', ids });
   else if (kind === 'icon') Object.assign(rule, { k: 'icon' });
   else if (kind === 'hero') Object.assign(rule, { k: 'hero' });
