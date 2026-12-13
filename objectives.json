@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797077750207,
+ "fetchedAt": 1797144884858,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "271-festive-knockout",
@@ -116,7 +116,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "279-festive-knockout-bonus-obj",
@@ -162,7 +162,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "297-liga-bbva-mx-global-stage",
@@ -269,7 +269,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "295-liga-bbva-mx-homegrown",
@@ -342,7 +342,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "273-play-3",
@@ -364,7 +364,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -396,109 +396,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
-  },
-  {
-   "id": "267-premier-league-showcase",
-   "name": "Premier League Showcase",
-   "desc": "Become a fearless finisher and find the back of the net using Premier League players! All rewards are untradeable.",
-   "cat": "campaigns",
-   "ends": "Dec 12",
-   "endsAt": "2026-12-12T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/267-premier-league-showcase/",
-   "order": 2,
-   "rewards": "PL Barclaysmen Premium Badge evo, 150 PL Barclaysmen Tokens",
-   "tasks": [
-    {
-     "id": "267:4605",
-     "title": "Win 8",
-     "text": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-     "reward": "50 SP, 100 PL Barclaysmen Tokens, Positional Excellence evo",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "PL",
-       "ids": [
-        13
-       ],
-       "n": 7
-      }
-     ]
-    },
-    {
-     "id": "267:4604",
-     "title": "Play 15",
-     "text": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11.",
-     "reward": "50 SP, 80 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "PL",
-       "ids": [
-        13
-       ],
-       "n": 7
-      }
-     ]
-    },
-    {
-     "id": "267:4603",
-     "title": "Premier 10",
-     "text": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode.",
-     "reward": "50 SP, 60 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "PL",
-       "ids": [
-        13
-       ],
-       "n": 2,
-       "area": "attack"
-      }
-     ]
-    },
-    {
-     "id": "267:4602",
-     "title": "Score 25",
-     "text": "Score 25 goals using PL players in any Football Ultimate Team game mode.",
-     "reward": "50 SP, 40 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "PL",
-       "ids": [
-        13
-       ],
-       "n": 2,
-       "area": "attack"
-      }
-     ]
-    },
-    {
-     "id": "267:4601",
-     "title": "Score 5",
-     "text": "Score 5 goals using PL players in any Football Ultimate Team game mode.",
-     "reward": "50 SP, 20 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "PL",
-       "ids": [
-        13
-       ],
-       "n": 2,
-       "area": "attack"
-      }
-     ]
-    }
-   ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "283-rivals-across-europe-objective",
@@ -712,7 +610,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -766,7 +664,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "112-claim-the-armband",
@@ -788,7 +686,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "221-daily-objectives",
@@ -818,7 +716,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "264-london-blues",
@@ -886,7 +784,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "272-red-devils-resurgence",
@@ -954,7 +852,7 @@
      ]
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "228-weekly-objectives",
@@ -1018,7 +916,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "213-weekly-rush-points",
@@ -1072,7 +970,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1110,7 +1008,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "44-champions-milestone",
@@ -1148,7 +1046,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "46-co-op-milestone",
@@ -1186,7 +1084,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "45-draft-milestone",
@@ -1224,7 +1122,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "123-gallery-foundations",
@@ -1278,7 +1176,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "81-gallery-milestone",
@@ -1332,7 +1230,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "48-live-events-milestone",
@@ -1370,7 +1268,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1408,7 +1306,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "43-rivals-milestone",
@@ -1446,7 +1344,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "50-rush-milestone",
@@ -1508,7 +1406,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1546,7 +1444,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "49-squad-building-milestone",
@@ -1584,7 +1482,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1677,7 +1575,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1723,7 +1621,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797077750207
+   "updatedAt": 1797144884858
   }
  ]
 }
