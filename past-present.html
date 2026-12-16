@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FC 27 Past &amp; Present squads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08140f;--panel:#10241a;--panel2:#152e22;--line:#22402f;--ink:#eef6f0;--mut:#9cb5a5;
+--gold:#f2cb57;--acc:#ff5a3c;--ok:#4fdc8a;--g1:#1f7546;--g2:#1a6a3e;--req:#a6f0c6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;letter-spacing:.2px}
+h1{font-size:clamp(36px,5vw,56px);font-weight:800}h2{font-size:clamp(26px,3vw,32px)}h3{font-size:20px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--gold)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding-inline:max(4vw,16px)}
+header{padding-block:16px 26px;background:radial-gradient(90% 160% at 92% -30%,rgba(79,220,138,.28),transparent 55%),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 70px,transparent 70px 140px),linear-gradient(180deg,#123222,#08140f)}
+nav.site{max-width:1320px;margin:0 auto 24px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+nav.site b{font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--gold);margin-right:14px}
+nav.site a{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--mut);text-decoration:none;font-weight:600}
+nav.site a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+nav.site a[aria-current]{background:var(--ink);color:var(--bg)}
+header .row{max-width:1320px;margin:auto;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:end;justify-content:space-between}
+header p.sub{margin:8px 0 0;color:var(--mut);font-size:17px}
+.hact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ink);text-decoration:none;font-weight:600}
+.pill select{background:transparent;border:0;font-weight:600;min-height:32px;padding:0 4px}
+.pill select option{background:#10241a}
+main{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px;overflow:hidden}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}#clubs{max-height:300px}}
+.ahead{padding:18px;display:grid;gap:12px;border-bottom:1px solid var(--line);background:var(--panel2)}
+input[type=search],textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 14px;font-size:16px;min-height:44px}
+textarea{min-height:90px;font:13px/1.4 ui-monospace,Consolas,monospace}
+.sw{display:grid;gap:2px}
+.sw label{display:flex;gap:10px;align-items:center;min-height:34px;cursor:pointer;font-size:15px}
+.sw input,.chk input{width:18px;height:18px;accent-color:var(--acc);flex:none}
+#clubs{overflow:auto;flex:1;padding:8px}
+#clubs button{display:flex;width:100%;justify-content:space-between;gap:10px;text-align:left;border:0;background:none;border-radius:10px;padding:10px 12px;min-height:44px;font-weight:600}
+#clubs button:hover{background:rgba(255,255,255,.05)}
+#clubs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#clubs button b{font-variant-numeric:tabular-nums;color:var(--gold)}
+#clubs button[aria-pressed=true] b{color:inherit}
+#clubs .lbl{font-size:13px;color:var(--mut);padding:10px 12px 4px;margin:0}
+#out{display:grid;gap:18px;align-content:start}
+.block{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.block h3{margin-bottom:12px}
+.note{font-size:14px;color:var(--mut)}
+.msg{font-size:14px;min-height:1.4em;margin:8px 0 0}
+.btn{border:0;border-radius:12px;background:var(--acc);color:#fff;font-weight:700;padding:10px 18px;min-height:44px}
+.btn.alt{background:none;border:1px solid var(--line);color:var(--ink)}
+.btn.sm{min-height:34px;padding:3px 12px;font-size:14px;font-weight:600;border-radius:9px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.squad{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:1150px){.squad{grid-template-columns:minmax(0,1fr)}}
+.side{display:grid;gap:14px}
+.pitch{position:relative;aspect-ratio:68/96;width:100%;max-width:620px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.1),transparent 60%),repeating-linear-gradient(180deg,var(--g1) 0 8.33%,var(--g2) 8.33% 16.66%);box-shadow:inset 0 0 90px rgba(0,0,0,.45)}
+.pitch svg{position:absolute;inset:0;width:100%;height:100%}
+.slot{position:absolute;transform:translate(-50%,-50%);width:clamp(54px,15.5%,92px);filter:drop-shadow(0 6px 6px rgba(0,0,0,.35));border:0;background:none;padding:0;color:inherit}
+.slot:hover{filter:drop-shadow(0 0 8px rgba(242,203,87,.8))}
+.card{aspect-ratio:4/5.2;clip-path:polygon(0 7%,7% 0,93% 0,100% 7%,100% 84%,50% 100%,0 84%);background:linear-gradient(160deg,#f8e7a2,#d7b04c 55%,#b8902e);color:#2a1f05;padding:6px 6px 12%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.card.sp{background:linear-gradient(160deg,#2e7f8f,#123a44 60%,#0b2229);color:#f7e3a0}
+.card.ic{background:linear-gradient(160deg,#fff8e4,#e2cd91 60%,#c7aa5c);color:#3b2d07}
+.card.he{background:linear-gradient(160deg,#c23c49,#6a1424 60%,#420b16);color:#ffe2c0}
+.card.si{background:linear-gradient(160deg,#eef1f4,#b4bcc5 60%,#8d96a0);color:#20262c}
+.card.br{background:linear-gradient(160deg,#ecc19a,#b37748 60%,#8a5530);color:#2b1606}
+.card.empty{background:rgba(4,20,12,.62);color:#d9e8de;justify-content:center;gap:4px}
+.card.empty b{font:800 26px/1 "Barlow Condensed",sans-serif}
+.card.empty small{font-size:12px}
+.card .top{display:flex;justify-content:space-between;width:100%;font:800 clamp(16px,2.3vw,24px)/1 "Barlow Condensed",sans-serif}
+.card .top small{font-size:.58em;align-self:start;opacity:.85}
+.card .nm{font:700 clamp(11px,1.4vw,15px)/1.05 "Barlow Condensed",sans-serif;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:uppercase}
+.card .meta{font-size:clamp(9px,1.05vw,11px);line-height:1.1;opacity:.85;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dots{display:flex;gap:3px;justify-content:center}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(0,0,0,.22)}
+.card.sp .dots i,.card.he .dots i{background:rgba(255,255,255,.25)}
+.dots i.on{background:#12a454}
+.out{position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;border-radius:999px;padding:0 8px;font-size:11px;font-weight:700;white-space:nowrap;line-height:18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif}
+.stat b small{font-size:18px;color:var(--mut)}
+.stat span{font-size:13px;color:var(--mut)}
+.stat b.fm{font-size:clamp(18px,1.8vw,24px);line-height:34px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:rgba(79,220,138,.12);color:var(--req)}
+.chip.y,.chip.r{background:rgba(242,203,87,.12);color:var(--gold)}
+.chip.l{background:rgba(255,90,60,.14);color:#ffab9a}
+a.chip{text-decoration:none;background:rgba(242,203,87,.12);color:var(--gold);padding-block:5px}
+.pl{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.pl:first-child{border-top:0}
+.pl>b{font:800 26px/1 "Barlow Condensed",sans-serif}
+.pl .n{font-weight:700}
+.pl .n small{font-weight:500;color:var(--mut);margin-left:6px}
+.pl .chips{margin-top:4px}
+.buy{border-color:rgba(255,90,60,.45)}
+.prog{height:6px;border-radius:6px;background:var(--line);margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gold);width:0}
+summary{cursor:pointer;font-weight:700;min-height:32px}
+dialog{width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+#swapList button.opt{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 4px;min-height:52px}
+#swapList button.opt:hover{background:rgba(255,255,255,.05)}
+#swapList .opt>b{font:800 24px/1 "Barlow Condensed",sans-serif}
+#swapList .opt small{display:block;color:var(--mut);font-size:13px}
+#swapList .opt i{font-style:normal;font-size:13px;color:var(--mut)}
+.chk{display:flex;gap:10px;align-items:center;min-height:36px;font-size:15px}
+</style>
+</head>
+<body>
+<header class="band">
+  <nav class="site" aria-label="Pages"><b>FC 27 squads</b><a href="./">Objectives</a><a href="past-present.html" aria-current="page">Past &amp; Present</a></nav>
+  <div class="row">
+    <div>
+      <h1>Past &amp; Present squads</h1>
+      <p class="sub">Pick a club and see which of your players have been there, from the academy to the first team.</p>
+    </div>
+    <div class="hact">
+      <a class="pill" href="./#club">Update your club</a>
+      <label class="pill" for="form">Formation <select id="form"></select></label>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <aside aria-label="Clubs">
+    <div class="ahead">
+      <h2>Club</h2>
+      <input type="search" id="q" placeholder="Search any club" aria-label="Search any club">
+      <div class="sw" id="sw" role="group" aria-label="What counts">
+        <label><input type="checkbox" data-sw="first"> First team</label>
+        <label><input type="checkbox" data-sw="youth"> Academy and reserves</label>
+        <label><input type="checkbox" data-sw="loan"> Loan spells</label>
+        <label><input type="checkbox" data-sw="women"> Women's team</label>
+      </div>
+    </div>
+    <div id="clubs"></div>
+  </aside>
+  <section id="out" aria-live="polite"></section>
+</main>
+
+<dialog id="swap" aria-labelledby="swapT">
+  <div class="dh"><h2 id="swapT"></h2><button class="btn alt sm" id="swapClose">Close</button></div>
+  <label class="chk"><input type="checkbox" id="swapAll"> Also show my players who haven't been at the club</label>
+  <div id="swapList"></div>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const norm=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/ø/g,'o').replace(/ß/g,'ss').replace(/ł/g,'l').replace(/đ/g,'d').replace(/æ/g,'ae').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,' ').trim();
+function lsGet(k){try{const s=localStorage.getItem(k);return s?JSON.parse(s):null;}catch(e){return null;}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+
+/* ---------- formations (same as the objectives page): [slot, x%, y%] ---------- */
+const B4=[['GK',50,90],['LB',14,70],['CB',37,74],['CB',63,74],['RB',86,70]];
+const B3=[['GK',50,90],['CB',27,73],['CB',50,76],['CB',73,73]];
+const B5=[['GK',50,90],['LB',10,61],['CB',30,74],['CB',50,76],['CB',70,74],['RB',90,61]];
+const F3=[['LW',16,23],['ST',50,16],['RW',84,23]], F2=[['ST',36,17],['ST',64,17]];
+const FORMS={
+'4-3-3':[...B4,['CM',26,49],['CM',50,53],['CM',74,49],...F3],
+'4-3-3 (holding)':[...B4,['CM',28,46],['CDM',50,57],['CM',72,46],...F3],
+'4-2-3-1':[...B4,['CDM',36,56],['CDM',64,56],['CAM',18,36],['CAM',50,36],['CAM',82,36],['ST',50,15]],
+'4-4-2':[...B4,['LM',14,44],['CM',38,49],['CM',62,49],['RM',86,44],...F2],
+'4-4-2 (holding)':[...B4,['LM',14,42],['CDM',38,54],['CDM',62,54],['RM',86,42],...F2],
+'4-1-2-1-2':[...B4,['CDM',50,58],['CM',28,46],['CM',72,46],['CAM',50,34],...F2],
+'4-2-2-2':[...B4,['CDM',36,56],['CDM',64,56],['CAM',20,34],['CAM',80,34],...F2],
+'4-1-4-1':[...B4,['CDM',50,57],['LM',14,40],['CM',37,42],['CM',63,42],['RM',86,40],['ST',50,16]],
+'4-2-1-3':[...B4,['CDM',36,56],['CDM',64,56],['CAM',50,38],...F3],
+'3-5-2':[...B3,['LM',12,46],['CDM',37,56],['CDM',63,56],['RM',88,46],['CAM',50,36],...F2],
+'3-4-3':[...B3,['LM',12,46],['CM',37,50],['CM',63,50],['RM',88,46],...F3],
+'5-3-2':[...B5,['CM',27,46],['CDM',50,56],['CM',73,46],...F2],
+'5-2-1-2':[...B5,['CM',36,48],['CM',64,48],['CAM',50,34],...F2]
+};
+function eaPos(slot){
+  const [p,x]=slot,side=(l,c,r)=>x<50?l:x>50?r:c;
+  return {GK:0,RB:3,LB:7,LM:16,RM:12,LW:27,RW:23}[p]??(p==='CB'?side(6,5,4):p==='CDM'?side(11,10,9):p==='CM'?side(15,14,13):p==='CAM'?side(19,18,17):p==='ST'?side(26,25,24):-1);
+}
+const GG_POS={GK:0,RB:3,CB:5,LB:7,CDM:10,RM:12,CM:14,LM:16,CAM:18,RW:23,ST:25,LW:27};
+
+/* ---------- club names ----------
+   Wikipedia and EA name clubs differently. clubKey() boils a name down; ALIAS maps Wikipedia's to EA's. */
+const RES=/\s+(?:II|III|B|C|U-?\d\d|Under-\d\ds?|Reserves?|Youth|Academy|Atlètic)$/;
+const ALIAS={'bayern munich':'bayern munchen','manchester united':'man united','tottenham hotspur':'spurs','west ham united':'west ham','west bromwich albion':'west brom','brighton hove albion':'brighton','borussia monchengladbach':'mgladbach','copenhagen':'kobenhavn','celta vigo':'celta','athletic bilbao':'athletic club','djurgarden':'djurgardens','wolverhampton wanderers':'wolves','marseille':'om','olympique marseille':'om','lyon':'ol','olympique lyonnais':'ol','paris saint germain':'psg','inter milan':'lombardia','internazionale':'lombardia','milan':'milano','ac milan':'milano','atletico madrid':'atletico de madrid','bayer leverkusen':'leverkusen','eintracht frankfurt':'frankfurt','roma':'as roma','lazio':'ss lazio','real madrid castilla':'real madrid','barcelona atletic':'barcelona','la masia':'barcelona','betis':'real betis','koln':'1 koln','1 fc koln':'1 koln'};
+const DROP=new Set(['fc','cf','afc','if']);
+const SOFT=new Set('sv il sl sc ssc as ss ac us ud cd ca rc rcd sk ff bk fk ik kv krc vfb vfl tsg tsv ogc aj 04 05 1899'.split(' '));
+const softKey=k=>k.split(' ').filter(x=>!SOFT.has(x)).join(' ')||k;
+function clubKey(name){
+  let s=String(name||'').replace(/\([^)]*\)/g,' ').replace(/\bF\.C\./g,'FC').replace(/\bA\.F\.C\./g,'AFC').replace(/\s+/g,' ').trim();
+  if(!/^Willem II/.test(s)){s=s.replace(/^Jong\s+/,'');let t;while((t=s.replace(RES,''))!==s&&t)s=t;}
+  const w=norm(s).split(' ').filter(x=>!DROP.has(x)).map(x=>x==='utd'?'united':x).join(' ')||norm(s);
+  return ALIAS[w]||w;
+}
+let EA=new Map(),EASOFT=new Map(),EANAME=new Map();  // key -> EA club id, looser key -> id (or null when two clubs share it), id -> name
+function setEaClubs(list){
+  for(const x of list){const m=/^(\d+)-(.+)$/.exec(x);if(!m)continue;
+    const nm=m[2].replace(/-/g,' ');const k=clubKey(nm);
+    EANAME.set(m[1],nm.replace(/\b[a-z]/g,c=>c.toUpperCase()).replace(/\b(Fc|If|Psg|Om|Ol|Cf|Sc|Aik|Bk|Ff|Sk|Vfb|Vfl|Afc|Il|Fk)\b/g,c=>c.toUpperCase()));
+    if(!EA.has(k))EA.set(k,m[1]);const sk=softKey(k);EASOFT.set(sk,EASOFT.has(sk)?null:m[1]);}
+}
+const idCache=new Map();
+const clubId=name=>{let v=idCache.get(name);if(v===undefined){const k=clubKey(name),id=EA.get(k)||EASOFT.get(softKey(k));v=id?'ea'+id:'w:'+k;idCache.set(name,v);}return v;};
+
+/* ---------- careers from Wikipedia ---------- */
+const clean=s=>String(s).replace(/<ref[^>]*\/>/gi,'').replace(/<ref[\s\S]*?<\/ref>/gi,'').replace(/<!--[\s\S]*?-->/g,'');
+const plain=s=>s.replace(/\{\{\s*(?:ill|interlanguage link)\s*\|([^|}]*)[^}]*\}\}/gi,'$1').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g,'$1').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/'{2,}/g,'').replace(/→/g,'').replace(/\s+/g,' ').trim();
+function boxFields(w,re){ // top-level "| name = value" fields of the infobox
+  const i=w.search(re);if(i<0)return null;
+  let d=0,l=0,cur='';const parts=[];
+  for(let j=i;j<w.length;j++){const two=w.substr(j,2);
+    if(two==='{{'){d++;cur+=two;j++;continue;}
+    if(two==='}}'){d--;if(!d)break;cur+=two;j++;continue;}
+    if(two==='[['){l++;cur+=two;j++;continue;}
+    if(two===']]'){l--;cur+=two;j++;continue;}
+    if(w[j]==='|'&&d===1&&l<=0){parts.push(cur);cur='';continue;}
+    cur+=w[j];}
+  parts.push(cur);
+  const f={};for(const p of parts){const e=p.indexOf('=');if(e>0)f[p.slice(0,e).trim().toLowerCase()]=p.slice(e+1).trim();}
+  return f;
+}
+function spell(youth,raw,years){
+  const name=plain(raw).replace(/\((?:[^)]*\b(?:loan|lån|youth)\b[^)]*)\)/gi,'').trim();if(!name)return null;
+  const loan=/\bloan\b|\blån\b|→/i.test(raw)?1:0;
+  const target=(/\[\[([^\]|]*)/.exec(raw)||[])[1]||'';
+  const res=!/^Willem II/.test(name)&&(RES.test(name)||/^Jong /.test(name)||/Reserves|Under-\d\d|Castilla|\bII$|Atlètic$/.test(target));
+  return [youth?'y':res?'r':'f',name,plain(years||''),loan];
+}
+function parseEn(w){
+  const f=boxFields(clean(w),/\{\{\s*Infobox football biography/i);if(!f)return null;
+  const out=[];
+  for(const y of [1,0])for(let i=1;i<40;i++){
+    const c=y?(f['youth_clubs'+i]??f['youthclubs'+i]):f['clubs'+i];if(!c)continue;
+    const s=spell(y,c,y?(f['youth_years'+i]??f['youthyears'+i]):f['years'+i]);if(s)out.push(s);}
+  return out;
+}
+function parseSv(w){
+  const f=boxFields(clean(w),/\{\{\s*Infobox fotbollsspelare/i);if(!f)return null;
+  const br=s=>String(s||'').split(/<br\s*\/?>|\n\*?/i).map(x=>x.trim()).filter(Boolean);
+  const out=[];
+  for(const [y,a,b] of [[1,'juniorklubbar','juniorår'],[0,'seniorklubbar','seniorår']]){const c=br(f[a]),t=br(f[b]);c.forEach((x,i)=>{const s=spell(y,x,t[i]);if(s)out.push(s);});}
+  return out;
+}
+async function wiki(host,params){
+  for(let a=0;;a++){
+    let wait=0;
+    try{const r=await fetch('https://'+host+'.wikipedia.org/w/api.php?origin=*&format=json&formatversion=2&'+params);
+      if(r.ok)return await r.json();
+      wait=(+r.headers.get('retry-after')||20)*1000;
+    }catch(e){wait=15000;}
+    if(a>=3)throw new Error('Wikipedia isn\'t answering right now');
+    phase('Wikipedia asked for a short pause…');await sleep(Math.min(wait,60000));
+  }
+}
+const RV='prop=revisions&rvprop=content&rvslots=main&rvsection=0';
+const textOf=p=>p.revisions&&p.revisions[0].slots.main.content||'';
+async function byTitle(host,players,parse,hit){
+  for(let i=0;i<players.length;i+=25){
+    const part=players.slice(i,i+25);
+    const j=await wiki(host,'action=query&redirects=1&'+RV+'&titles='+encodeURIComponent(part.map(p=>p.n).join('|')));
+    const q=j.query||{},fwd={},pg={};
+    for(const a of [...(q.normalized||[]),...(q.redirects||[])])fwd[a.from]=a.to;
+    for(const x of q.pages||[])pg[x.title]=textOf(x);
+    for(const p of part){let k=p.n,n=0;while(fwd[k]&&n++<4)k=fwd[k];const s=pg[k]?parse(pg[k]):null;hit(p,s&&s.length?{t:k,s}:null);}
+    tickDone(part.length);await sleep(300);
+  }
+}
+const atClub=(p,s)=>s.some(x=>clubId(x[1])==='ea'+p.t);
+/* A famous namesake can own the plain title, so a career only counts as sure when it contains the player's EA club. */
+async function lookup(players,got){
+  phase('Reading careers on Wikipedia…');progress.total=players.length*2;progress.n=0;
+  await byTitle('en',players,parseEn,(p,c)=>{if(c)got.set(p.b,Object.assign(c,{ok:p.legend||atClub(p,c.s)?1:0}));});
+  const unsure=players.filter(p=>!(got.get(p.b)||{}).ok);
+  progress.n=players.length*2-unsure.length;
+  for(const p of unsure){
+    phase('Searching for '+p.n+'…');
+    const j=await wiki('en','action=query&generator=search&gsrnamespace=0&gsrlimit=4&'+RV+'&gsrsearch='+encodeURIComponent(p.n+' footballer '+(p.legend?'':st.names.t[p.t]||'')));
+    const last=norm(p.n).split(' ').pop();
+    const c=((j.query||{}).pages||[]).sort((a,b)=>a.index-b.index).filter(x=>norm(x.title).includes(last)).map(x=>({t:x.title,s:parseEn(textOf(x))||[]})).filter(x=>x.s.length);
+    const sure=c.find(x=>atClub(p,x.s));
+    if(sure)got.set(p.b,Object.assign(sure,{ok:1}));
+    else if(!got.has(p.b)&&c.length===1&&norm(c[0].t.replace(/\(.*/,''))===norm(p.n))got.set(p.b,Object.assign(c[0],{ok:0}));
+    tickDone(1);await sleep(250);
+  }
+  // Young Swedes often only have a page on Swedish Wikipedia.
+  const sv=players.filter(p=>+p.na===46&&!(got.get(p.b)||{}).ok);
+  if(sv.length)await byTitle('sv',sv,parseSv,(p,c)=>{if(c&&(atClub(p,c.s)||!got.has(p.b)))got.set(p.b,Object.assign(c,{ok:atClub(p,c.s)?1:0,sv:1}));});
+}
+
+/* ---------- state ---------- */
+const PINS=['FC Bayern Munich','IF Elfsborg'];
+const st={players:[],byB:new Map(),names:{l:{},n:{},t:{},r:{}},car:{},club:null,clubName:'',sw:{first:true,youth:true,loan:true,women:false},form:'auto',usedForm:'4-3-3',xi:null,fix:{},loading:true,err:''};
+const progress={n:0,total:1,text:''};
+function phase(t){progress.text=t;drawProg();}
+function tickDone(n){progress.n+=n;drawProg();}
+function drawProg(){const b=$('#progBar');if(b)b.style.width=Math.min(100,progress.n/progress.total*100)+'%';const t=$('#progT');if(t)t.textContent=progress.text;}
+function savePrefs(){lsSet('fc27pp',{club:st.club,clubName:st.clubName,sw:st.sw,form:st.form,fix:st.fix});}
+
+function loadPlayers(club){
+  const noLoans=(lsGet('fc27prefs')||{}).noLoans!==false;
+  st.names=Object.assign({l:{},n:{},t:{},r:{}},club.names||{});
+  st.players=(club.p||[]).map(a=>({id:a[0],b:a[1],n:String(a[2]??''),r:+a[3]||0,pos:String(a[4]||'').split(',').filter(Boolean),l:a[5],na:a[6],t:a[7],ra:a[8],f:String(a[9]||'')}))
+    .filter(p=>p.pos.length&&p.r>0&&!(noLoans&&p.f.includes('L')));
+  for(const p of st.players){p.ps=new Set(p.pos);p.icon=p.f.includes('I');p.hero=p.f.includes('H');p.legend=p.icon||p.hero;p.w=p.f.includes('W');}
+  st.byB=new Map();for(const p of st.players)if(!st.byB.has(p.b))st.byB.set(p.b,p);
+}
+const DAY=864e5;
+async function loadCareers(force){
+  const store=lsGet('fc27careers');st.car=store&&store.v===1?store.p:{};
+  const need=[...st.byB.values()].filter(p=>{const c=st.car[p.b];return force||!c||Date.now()-c.at>(c.s?30:7)*DAY;});
+  if(!need.length){st.loading=false;return;}
+  st.loading=true;render();
+  const got=new Map();let done=false;
+  try{await lookup(need,got);done=true;st.err='';}
+  catch(e){console.error(e);st.err=e.message+'. Reload the page in a few minutes to try again.';}
+  // After a failure, keep what was read and only mark players as "not found" on a full run.
+  for(const p of need){const c=got.get(p.b);if(c)st.car[p.b]={t:c.t,s:c.s,ok:c.ok,sv:c.sv,at:Date.now()};else if(done)st.car[p.b]={at:Date.now()};}
+  lsSet('fc27careers',{v:1,p:st.car});
+  st.loading=false;
+}
+
+/* ---------- who has been at a club ---------- */
+const kindOn=(p,s)=>(s[3]?st.sw.loan:s[0]==='f'?st.sw.first:st.sw.youth);
+function spellsAt(p,id){
+  const c=st.car[p.b]||{},out=(c.s||[]).filter(s=>clubId(s[1])===id);
+  if('ea'+p.t===id&&!p.legend&&!out.some(s=>!s[3]&&s[0]==='f'&&/[–-]\s*$/.test(s[2])))if(!out.length)out.push(['f',st.names.t[p.t]||'','now',0]);
+  return out;
+}
+function belongs(p,id){
+  const fx=(st.fix[id]||{})[p.b];if(fx===1)return true;if(fx===-1)return false;
+  if(p.w&&!st.sw.women)return false;
+  return spellsAt(p,id).some(s=>kindOn(p,s));
+}
+function clubList(){
+  const m=new Map();const add=(id,name,b)=>{let e=m.get(id);if(!e)m.set(id,e={id,names:{},set:new Set()});if(name)e.names[name]=(e.names[name]||0)+1;if(b!=null)e.set.add(b);};
+  for(const p of st.byB.values()){
+    if(p.w&&!st.sw.women)continue;
+    for(const s of (st.car[p.b]||{}).s||[])if(kindOn(p,s))add(clubId(s[1]),s[0]==='r'?'':s[1],p.b);
+    if(!p.legend&&st.sw.first)add('ea'+p.t,'',p.b);
+  }
+  for(const id in st.fix)for(const b in st.fix[id])if(st.byB.has(+b)){if(st.fix[id][b]===1)add(id,'',+b);else if(m.has(id))m.get(id).set.delete(+b);}
+  return [...m.values()].map(e=>({id:e.id,name:Object.entries(e.names).sort((a,b)=>b[1]-a[1]).map(x=>x[0])[0]||st.names.t[e.id.slice(2)]||EANAME.get(e.id.slice(2))||e.id.slice(2),n:e.set.size})).filter(e=>e.n);
+}
+
+/* ---------- chemistry, rating and building ---------- */
+const tier=(c,a,b,d)=>c>=d?3:c>=b?2:c>=a?1:0;
+function chem(sq){
+  const cl={},lg={},na={};let icons=0;
+  for(const p of sq){if(!p)continue;na[p.na]=(na[p.na]||0)+1;if(p.icon){icons++;continue;}lg[p.l]=(lg[p.l]||0)+1;if(!p.hero)cl[p.t]=(cl[p.t]||0)+1;}
+  let tot=0;const per=sq.map(p=>{if(!p)return 0;const c=p.legend?3:Math.min(3,tier(cl[p.t]||0,2,4,7)+tier((lg[p.l]||0)+icons,3,5,8)+tier(na[p.na]||0,2,5,8));tot+=c;return c;});
+  return {tot,per};
+}
+function squadRating(sq){
+  const a=sq.filter(Boolean);if(!a.length)return 0;
+  const s=a.reduce((x,p)=>x+p.r,0),avg=s/a.length;let ex=0;for(const p of a)if(p.r>avg)ex+=p.r-avg;
+  return Math.floor((s+ex)/a.length+1e-9);
+}
+// Fill as many positions as possible first, then strength and chemistry.
+const score=sq=>{let n=0,r=0;for(const p of sq)if(p){n++;r+=p.r;}return n*1000+r*1.2+chem(sq).tot*6;};
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function place(sq,slots,s,p){ // put p in slot s; whoever was there takes p's old slot if they can play it
+  const nx=sq.slice(),j=nx.findIndex(q=>q&&q.b===p.b),old=nx[s];
+  if(j>=0&&j!==s)nx[j]=old&&old.b!==p.b&&old.ps.has(slots[j][0])?old:null;
+  nx[s]=p;return nx;
+}
+async function buildXI(pool,forms){
+  let best=null;
+  for(const fn of forms){
+    const slots=FORMS[fn],cs=slots.map(s=>pool.filter(p=>p.ps.has(s[0])));
+    const open=cs.map((c,i)=>c.length?i:-1).filter(i=>i>=0);
+    let sq=Array(11).fill(null);
+    if(open.length){
+      const rand=rng(fn.length*7919+pool.length);let e=score(sq),b=sq,bE=e;const N=2600;
+      for(let i=0;i<N;i++){
+        const T=60*Math.pow(.004,i/N),s=open[Math.floor(rand()*open.length)],p=cs[s][Math.floor(rand()*cs[s].length)];
+        if(sq[s]===p)continue;
+        const nx=place(sq,slots,s,p),ne=score(nx);
+        if(ne>=e||rand()<Math.exp((ne-e)/T)){sq=nx;e=ne;if(ne>bE){b=nx;bE=ne;}}
+      }
+      sq=b;
+    }
+    const v=score(sq);if(!best||v>best.v)best={form:fn,sq,v};
+    await sleep(0);
+  }
+  return best;
+}
+const pool=()=>st.players.filter(p=>belongs(p,st.club));
+let run=0;
+async function rebuild(){
+  const my=++run;if(!st.club||st.loading)return;
+  const r=await buildXI(pool(),st.form==='auto'?Object.keys(FORMS):[st.form]);
+  if(my!==run)return;
+  st.xi=r.sq;st.usedForm=r.form;render();
+}
+function fillRest(){ // best own players for the open positions, judged on chemistry and strength
+  const slots=FORMS[st.usedForm];let sq=st.xi.slice();const open=sq.map((p,i)=>p?-1:i).filter(i=>i>=0);
+  for(let pass=0;pass<4;pass++)for(const s of open){
+    let b=sq[s],bE=b?score(sq):-1;
+    for(const p of st.players){if(!p.ps.has(slots[s][0])||sq.some((q,j)=>q&&j!==s&&q.b===p.b))continue;const nx=sq.slice();nx[s]=p;const e=score(nx);if(e>bE){b=p;bE=e;}}
+    sq[s]=b;}
+  st.xi=sq;render();
+}
+
+/* ---------- drawing ---------- */
+const LINES='<svg viewBox="0 0 68 96" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.5)" stroke-width=".35"><rect x="2" y="2" width="64" height="92" rx="1"/><line x1="2" y1="48" x2="66" y2="48"/><circle cx="34" cy="48" r="8"/><rect x="15" y="2" width="38" height="15"/><rect x="25" y="2" width="18" height="6"/><path d="M27 17a8 8 0 0 0 14 0"/><rect x="15" y="79" width="38" height="15"/><rect x="25" y="88" width="18" height="6"/><path d="M27 79a8 8 0 0 1 14 0"/></g></svg>';
+const cardClass=p=>p.icon?'ic':p.hero?'he':p.f.includes('S')||+p.ra>=3?'sp':p.r>=75?'':p.r>=65?'si':'br';
+const kindName=s=>(s[3]?'Loan':s[0]==='y'?'Academy':s[0]==='r'?'Reserves':'First team');
+const chip=s=>'<span class="chip '+(s[3]?'l':s[0])+'">'+kindName(s)+(s[2]?' '+esc(s[2]):'')+'</span>';
+function brief(p){const s=spellsAt(p,st.club);const x=s.find(a=>a[0]==='f'&&!a[3])||s.find(a=>a[3])||s[0];return x?kindName(x)+(x[2]?' '+x[2]:''):'Added by you';}
+const cardNote=p=>{const s=spellsAt(p,st.club),x=s.find(a=>a[0]==='f'&&!a[3])||s.find(a=>a[3])||s[0];return !x?'':x[0]==='f'&&!x[3]?x[2]:kindName(x);};
+const wikiUrl=c=>'https://'+(c.sv?'sv':'en')+'.wikipedia.org/wiki/'+encodeURIComponent(c.t.replace(/ /g,'_'));
+const ggUrl=pos=>st.club.startsWith('ea')?'https://www.fut.gg/players/?past_and_present_id=%5B'+st.club.slice(2)+'%5D'+(pos?'&positions=%5B'+GG_POS[pos]+'%5D&sorts=current_price':''):null;
+function renderClubs(){
+  const q=norm($('#q').value),all=clubList().sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name));
+  const btn=(id,name,n)=>'<button data-club="'+esc(id)+'" data-name="'+esc(name)+'" aria-pressed="'+(st.club===id)+'"><span>'+esc(name)+'</span><b>'+n+'</b></button>';
+  let h='';
+  if(!q){
+    const pin=PINS.map(n=>({id:clubId(n),name:n}));const ids=new Set(pin.map(p=>p.id));
+    h+='<p class="lbl">Your clubs</p>'+pin.map(p=>btn(p.id,p.name,(all.find(c=>c.id===p.id)||{n:0}).n)).join('');
+    if(st.club&&!ids.has(st.club)&&!all.slice(0,60).some(c=>c.id===st.club))h+=btn(st.club,st.clubName,(all.find(c=>c.id===st.club)||{n:0}).n);
+    const rest=all.filter(c=>!ids.has(c.id)).slice(0,60);
+    if(rest.length)h+='<p class="lbl">Most of your players</p>'+rest.map(c=>btn(c.id,c.name,c.n)).join('');
+  }else{
+    const key=clubKey($('#q').value),has=s=>norm(s).includes(q)||(key.length>2&&clubKey(s).includes(key));
+    const a=all.filter(c=>has(c.name)),ids=new Set(a.map(c=>c.id));
+    const b=[...EANAME].filter(([id,n])=>!ids.has('ea'+id)&&has(n)).slice(0,20);
+    h+=a.slice(0,40).map(c=>btn(c.id,c.name,c.n)).join('')+b.map(([id,n])=>btn('ea'+id,n,0)).join('');
+    if(!h)h='<p class="lbl">No club with that name.</p>';
+  }
+  $('#clubs').innerHTML=h;
+}
+function render(){
+  document.querySelectorAll('[data-sw]').forEach(i=>{i.checked=st.sw[i.dataset.sw];});
+  const el=$('#out');
+  if(!st.players.length){
+    $('#clubs').innerHTML='<p class="lbl">Import your club to see its clubs here.</p>';
+    el.innerHTML='<div class="block"><h2>Import your club first</h2><p class="note">This page uses the same club as the <a href="./">objectives page</a>. Import it there, or click your bookmark on the Web App, press <b>Export my club</b> and paste it here.</p><textarea id="paste" aria-label="Paste club export" placeholder="Paste your club here"></textarea><div class="acts" style="margin-top:10px"><button class="btn" data-act="import">Import club</button></div><p class="msg" id="impMsg"></p></div>';
+    return;}
+  if(st.loading){
+    $('#clubs').innerHTML='<p class="lbl">Clubs appear when the careers are read.</p>';
+    el.innerHTML='<div class="block"><h2>Looking up your players</h2><p class="note">Reading the career of every player in your club. This takes about a minute the first time. After that only new players are looked up.</p><div class="prog"><i id="progBar"></i></div><p class="note" id="progT"></p></div>';drawProg();return;}
+  renderClubs();
+  let h=st.err?'<div class="block buy"><b>Some careers couldn\'t be read.</b> <span class="note">'+esc(st.err)+'</span></div>':'';
+  if(!st.club||!st.xi){el.innerHTML=h+'<div class="block"><h2>Pick a club</h2><p class="note">The number shows how many of your players have been there.</p></div>';return;}
+  const E=pool(),inClub=new Set(E.map(p=>p.b)),slots=FORMS[st.usedForm],sq=st.xi,c=chem(sq),n=sq.filter(Boolean).length,gaps=sq.map((p,i)=>p?null:slots[i][0]).filter(Boolean);
+  const guests=sq.filter(p=>p&&!inClub.has(p.b)).length,uniq=inClub.size;
+  h+='<div><h2>'+esc(st.clubName)+'</h2><p class="note" style="margin:6px 0 0">'+(uniq?uniq+' of your players '+(uniq===1?'has':'have')+' been there.':'None of your players have been there with these settings.')+(guests?' '+guests+' in this squad '+(guests===1?'hasn\'t':'haven\'t')+' and '+(guests===1?'is':'are')+' marked.':'')+'</p></div>';
+  h+='<div class="squad"><div class="pitch">'+LINES+sq.map((p,i)=>{
+    const s=slots[i],pos='style="left:'+s[1]+'%;top:'+(8+(s[2]-15)/75*84).toFixed(1)+'%"';
+    if(!p)return '<button class="slot" data-slot="'+i+'" '+pos+' aria-label="Empty '+s[0]+', choose a player"><div class="card empty"><b>'+s[0]+'</b><small>Empty</small></div></button>';
+    return '<button class="slot" data-slot="'+i+'" '+pos+' title="'+esc(p.n+' · '+(st.names.t[p.t]||''))+'" aria-label="'+esc(s[0]+' '+p.n+', swap')+'"><div class="card '+cardClass(p)+'"><div class="top"><span>'+p.r+'</span><small>'+s[0]+'</small></div><div class="nm">'+esc(p.n.split(' ').pop())+'</div><div class="meta">'+esc(inClub.has(p.b)?cardNote(p):st.names.t[p.t]||'')+'</div><div class="dots">'+[0,1,2].map(k=>'<i class="'+(k<c.per[i]?'on':'')+'"></i>').join('')+'</div></div>'+(inClub.has(p.b)?'':'<span class="out">Not P&amp;P</span>')+'</button>';
+  }).join('')+'</div><div class="side"><div class="stats"><div class="stat"><b>'+c.tot+'<small>/33</small></b><span>Chemistry</span></div><div class="stat"><b>'+(squadRating(sq)||'–')+'</b><span>Squad rating</span></div><div class="stat"><b class="fm">'+esc(st.usedForm)+'</b><span>Formation</span></div></div>';
+  if(gaps.length){
+    const u=[...new Set(gaps)],gg=ggUrl();
+    h+='<div class="block buy"><h3>'+gaps.length+' open position'+(gaps.length>1?'s':'')+'</h3><p class="note" style="margin:0 0 10px">'+(gg?'Cards with a past or present at '+esc(st.clubName)+' on FUT.GG, cheapest first. Women and loan spells are included in their lists.':'This club isn\'t in FC 27, so FUT.GG has no list of its players.')+'</p>'
+      +(gg?'<div class="chips">'+u.map(p=>'<a class="chip" target="_blank" rel="noopener" href="'+esc(ggUrl(p))+'">Buy '+p+(gaps.filter(x=>x===p).length>1?' ×'+gaps.filter(x=>x===p).length:'')+' ↗</a>').join('')+'<a class="chip" target="_blank" rel="noopener" href="'+esc(gg)+'">All their cards ↗</a></div>':'')
+      +'<div class="acts" style="margin-top:14px"><button class="btn alt sm" data-act="fill">Fill with my best-fitting players</button></div></div>';
+  }
+  h+='<div class="block"><h3>Change the squad</h3><p class="note" style="margin:0 0 10px">Click any card on the pitch to swap that player.</p><button class="btn alt sm" data-act="rebuild">Build the best squad again</button></div>'
+    +'<div class="block"><h3>Put it in FC 27</h3>'+(n===11?'<p class="note" style="margin:0 0 10px">Copies this squad. Then click your bookmark on the Web App and paste it under <b>Send a squad</b>. It replaces the players in your squad named <b>Objectives</b>.</p><button class="btn" data-act="send">Send to FC 27</button><p class="msg" id="sendMsg"></p>':'<p class="note" style="margin:0">Ready to send when all 11 positions are filled.</p>')+'</div></div></div>';
+  const rows=[...new Map(E.slice().sort((a,b)=>b.r-a.r).map(p=>[p.id,p])).values()];
+  if(rows.length)h+='<div class="block"><h3>Your Past &amp; Present players</h3><div>'+rows.map(p=>{const k=st.car[p.b]||{},s=spellsAt(p,st.club);
+    return '<div class="pl"><b>'+p.r+'</b><div><div class="n">'+esc(p.n)+'<small>'+esc(p.pos.join(', '))+' · '+esc(st.names.t[p.t]||'')+'</small></div><div class="chips">'+(s.length?s.map(chip).join(''):'<span class="chip">Added by you</span>')+(k.t?' <a class="note" target="_blank" rel="noopener" href="'+esc(wikiUrl(k))+'">Wikipedia</a>':'')+(k.s&&!k.ok&&!p.legend?'<span class="note">Could be a namesake, worth a check</span>':'')+'</div></div><button class="btn alt sm" data-fix="-1" data-b="'+p.b+'">Remove</button></div>';}).join('')+'</div></div>';
+  const miss=[...st.byB.values()].filter(p=>!(st.car[p.b]||{}).s).sort((a,b)=>b.r-a.r),hid=Object.entries(st.fix[st.club]||{}).filter(([b,v])=>v===-1&&st.byB.has(+b)).map(([b])=>st.byB.get(+b));
+  if(hid.length)h+='<div class="block"><h3>Removed by you</h3>'+hid.map(p=>'<div class="pl"><b>'+p.r+'</b><div class="n">'+esc(p.n)+'</div><button class="btn alt sm" data-fix="0" data-b="'+p.b+'">Put back</button></div>').join('')+'</div>';
+  h+='<div class="block"><details><summary>'+(miss.length?miss.length+' player'+(miss.length>1?'s':'')+' with no career found':'Every player\'s career was found')+'</summary>'+(miss.length?'<p class="note">They have no Wikipedia page that matches. If you know one of them has been at '+esc(st.clubName)+', add them.</p>'+miss.map(p=>'<div class="pl"><b>'+p.r+'</b><div class="n">'+esc(p.n)+'<small>'+esc(st.names.t[p.t]||'')+'</small></div>'+(inClub.has(p.b)?'<span class="note">Included</span>':'<button class="btn alt sm" data-fix="1" data-b="'+p.b+'">Add</button>')+'</div>').join(''):'')+'</details><div class="acts" style="margin-top:12px"><button class="btn alt sm" data-act="refresh">Look up all careers again</button></div><p class="note" style="margin:10px 0 0">Careers come from Wikipedia and are checked again every 30 days.</p></div>';
+  el.innerHTML=h;
+}
+let swapAt=-1;
+function openSwap(i){swapAt=i;$('#swapAll').checked=false;drawSwap();$('#swap').showModal();}
+function drawSwap(){
+  const slots=FORMS[st.usedForm],pos=slots[swapAt][0],cur=st.xi[swapAt],all=$('#swapAll').checked,E=new Set(pool().map(p=>p.b));
+  $('#swapT').textContent=(cur?'Swap '+cur.n.split(' ').pop():'Choose a player')+' ('+pos+')';
+  const list=st.players.filter(p=>p.ps.has(pos)&&p!==cur&&(all||E.has(p.b))).sort((a,b)=>E.has(b.b)-E.has(a.b)||b.r-a.r).slice(0,120);
+  $('#swapList').innerHTML=(list.map(p=>{const j=st.xi.findIndex(q=>q&&q.b===p.b);const nx=place(st.xi,slots,swapAt,p);
+    return '<button class="opt" data-pick="'+esc(p.id)+'"><b>'+p.r+'</b><span>'+esc(p.n)+'<small>'+esc(E.has(p.b)?brief(p):'Not been there · '+(st.names.t[p.t]||''))+(j>=0&&j!==swapAt?' · now at '+slots[j][0]:'')+'</small></span><i>Chem '+chem(nx).tot+'</i></button>';}).join('')||'<p class="note">'+(all?'You have nobody else who plays '+pos+'.':'None of your other Past &amp; Present players can play '+pos+'.')+'</p>')
+    +(cur?'<button class="opt" data-pick=""><b>–</b><span>Leave this position empty</span><i></i></button>':'');
+}
+
+/* ---------- events ---------- */
+$('#form').innerHTML='<option value="auto">Best fit</option>'+Object.keys(FORMS).map(f=>'<option>'+f+'</option>').join('');
+$('#form').addEventListener('change',e=>{st.form=e.target.value;savePrefs();rebuild();});
+$('#q').addEventListener('input',()=>{if(!st.loading&&st.players.length)renderClubs();});
+$('#sw').addEventListener('change',e=>{st.sw[e.target.dataset.sw]=e.target.checked;savePrefs();if(!st.loading&&st.players.length){renderClubs();rebuild();}});
+$('#clubs').addEventListener('click',e=>{const b=e.target.closest('[data-club]');if(!b)return;st.club=b.dataset.club;st.clubName=b.dataset.name;savePrefs();rebuild();});
+$('#swapClose').addEventListener('click',()=>$('#swap').close());
+$('#swapAll').addEventListener('change',drawSwap);
+$('#swapList').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;
+  if(b.dataset.pick===''){st.xi=st.xi.slice();st.xi[swapAt]=null;}
+  else{const p=st.players.find(x=>String(x.id)===b.dataset.pick);if(p)st.xi=place(st.xi,FORMS[st.usedForm],swapAt,p);}
+  $('#swap').close();render();});
+$('#out').addEventListener('click',async e=>{
+  const s=e.target.closest('[data-slot]');if(s){openSwap(+s.dataset.slot);return;}
+  const f=e.target.closest('[data-fix]');
+  if(f){const m=st.fix[st.club]||(st.fix[st.club]={});if(f.dataset.fix==='0')delete m[f.dataset.b];else m[f.dataset.b]=+f.dataset.fix;savePrefs();rebuild();return;}
+  const a=e.target.closest('[data-act]');if(!a)return;const act=a.dataset.act;
+  if(act==='fill')fillRest();
+  else if(act==='rebuild')rebuild();
+  else if(act==='refresh'){await loadCareers(true);render();rebuild();}
+  else if(act==='send'){
+    const slots=FORMS[st.usedForm],code='FC27SQ1:'+JSON.stringify({f:st.usedForm,s:st.xi.map((p,i)=>[eaPos(slots[i]),p.id,p.n])}),m=$('#sendMsg');
+    try{await navigator.clipboard.writeText(code);a.textContent='Copied ✓';m.textContent='Now click the bookmark on the Web App and paste.';}
+    catch(err){m.innerHTML='Copy this code: <textarea readonly>'+esc(code)+'</textarea>';}
+  }else if(act==='import'){
+    const m=$('#impMsg');let c=null;try{c=JSON.parse($('#paste').value.trim());}catch(err){}
+    if(!c||c.v!==1||!Array.isArray(c.p)||!c.p.length){m.textContent='That doesn\'t look like a club export. Press Copy club in the Web App box, then paste here.';return;}
+    lsSet('fc27club',c);start(c);
+  }
+});
+
+/* ---------- boot ---------- */
+async function start(club){
+  if(club)loadPlayers(club);
+  if(!st.players.length){st.loading=false;render();return;}
+  await loadCareers(false);
+  if(!st.club){st.club=clubId(PINS[0]);st.clubName=PINS[0];}
+  render();await rebuild();
+}
+(async()=>{
+  const pr=lsGet('fc27pp');
+  if(pr){Object.assign(st.sw,pr.sw||{});st.form=FORMS[pr.form]?pr.form:'auto';st.fix=pr.fix||{};st.club=pr.club||null;st.clubName=pr.clubName||'';}
+  $('#form').value=st.form;
+  try{const r=await fetch('clubs.json');if(r.ok)setEaClubs(await r.json());}catch(e){console.warn('clubs.json',e);}
+  window.fc27pp={st,start,clubId,clubKey,parseEn,parseSv,rebuild,clubList,pool,EA,fillRest,render};
+  start(lsGet('fc27club'));
+})();
+}
+</script>
+</body>
+</html>

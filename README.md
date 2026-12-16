@@ -22,3 +22,10 @@ Actions tab → "Update objectives and publish page" → **Run workflow**.
 
 If a run fails (for example because fut.gg changed its pages or blocked the request),
 the page keeps showing the last objectives that were read successfully.
+
+## Past & Present page
+
+`past-present.html` shows which of your players have been at a club (first team, academy and reserves, loans, women's team) and builds a squad from them.
+
+- Careers are read live from Wikipedia in your browser and remembered there for 30 days. Only player names and their club are sent, as search terms.
+- `clubs.json` is the list of EA club ids (from fut.gg's public sitemap), used to match club names and to link to fut.gg's Past & Present lists.

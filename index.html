@@ -28,7 +28,7 @@ a{color:var(--gold)}
 .moved a{color:#1d1606;font-weight:700}
 .moved[hidden]{display:none}
 /* header */
-header{position:relative;overflow:hidden;padding-block:30px 26px;
+header{position:relative;overflow:hidden;padding-block:16px 26px;
  background:radial-gradient(90% 160% at 92% -30%,rgba(79,220,138,.28),transparent 55%),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 70px,transparent 70px 140px),linear-gradient(180deg,#123222,#08140f)}
 header .row{max-width:1320px;margin:auto;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:end;justify-content:space-between}
 header p.sub{margin:8px 0 0;color:var(--mut);font-size:17px}
@@ -42,6 +42,11 @@ header p.sub{margin:8px 0 0;color:var(--mut);font-size:17px}
 .pill select option{background:#10241a}
 .pill.gold{background:var(--gold);color:#1d1606;border-color:var(--gold)}
 
+nav.site{max-width:1320px;margin:0 auto 24px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+nav.site b{font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--gold);margin-right:14px}
+nav.site a{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--mut);text-decoration:none;font-weight:600}
+nav.site a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+nav.site a[aria-current]{background:var(--ink);color:var(--bg)}
 /* layout */
 main{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
 @media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.noclub #result{order:-1}}
@@ -194,9 +199,10 @@ kbd{font:600 13px Barlow,sans-serif;border:1px solid var(--line);border-bottom-w
   <p><b>This page has moved.</b> Its objectives no longer update. Use <a href="https://shadow-k06.github.io/fc27-squads/">shadow-k06.github.io/fc27-squads</a>: it updates by itself every evening, and your bookmark works there too. Import your club there once.</p>
 </div>
 <header class="band">
+  <nav class="site" aria-label="Pages"><b>FC 27 squads</b><a href="./" aria-current="page">Objectives</a><a href="past-present.html">Past &amp; Present</a></nav>
   <div class="row">
     <div>
-      <h1>FC 27 objective squads</h1>
+      <h1>Objective squads</h1>
       <p class="sub">Tick objectives, see what they pay, and get squads built from your own club.</p>
       <div class="figs" id="status"></div>
     </div>
@@ -607,7 +613,7 @@ function buyables(tasks,players){
   }
   return out;
 }
-const futggUrl=p=>'https://www.fut.gg/players/?'+({club:'clubId',league:'leagueId',nation:'nationId'}[p.vk])+'='+encodeURIComponent(p.vid)+'&sorts=current_price';
+const futggUrl=p=>'https://www.fut.gg/players/?'+({club:'clubId',league:'leagueId',nation:'nationId'}[p.vk])+'='+encodeURIComponent(p.vid)+'&positions=%5B'+{GK:0,RB:3,CB:5,LB:7,CDM:10,RM:12,CM:14,LM:16,CAM:18,RW:23,ST:25,LW:27}[p.vpos]+'%5D&sorts=current_price';
 function buyDesc(p){
   const who=p.vk==='club'?(p.vg==='m'?"men's ":p.vg==='w'?"women's ":'')+p.vlabel+' player':p.vk==='league'?p.vlabel+' player':'player from '+p.vlabel;
   return 'a '+who+' who can play '+p.vpos;
@@ -933,7 +939,7 @@ if(!window.claude)window.fc27test={st,setGroups,setClub,sampleClub,build,FORMS,e
 document.body.classList.add('noclub');
 applyPrefs(lsGet('fc27prefs'));renderFilters();renderStatus();renderObjectives();renderResult();
 (async()=>{
-  const lc=lsGet('fc27club');if(lc)setClub(lc,false);
+  const lc=lsGet('fc27club');if(lc){setClub(lc,false);renderResult();}
   const timer=setTimeout(()=>{if(st.objState==='loading'){st.objState='nodb';renderObjectives();}},10000);
   try{
     db=window.claude&&window.claude.use?await window.claude.use('db'):null;
