@@ -7,7 +7,7 @@ This copy runs for free without Claude:
 
 - **The page** (`index.html`) is hosted on GitHub Pages.
 - **Objectives** (`objectives.json`) are read from [FUT.GG](https://www.fut.gg/objectives/)
-  every evening by a GitHub Actions job (`.github/workflows/update-objectives.yml`,
+  every 3 hours by a GitHub Actions job (`.github/workflows/update-objectives.yml`,
   script in `scripts/`). It reads only the public objective pages, one at a time, and
   runs none of fut.gg's code.
 - **Your club and settings** stay in your own browser (localStorage). Nothing about
@@ -29,3 +29,4 @@ the page keeps showing the last objectives that were read successfully.
 
 - Careers are read live from Wikipedia in your browser and remembered there for 30 days. Only player names and their club are sent, as search terms.
 - `clubs.json` is the list of EA club ids (from fut.gg's public sitemap), used to match club names and to link to fut.gg's Past & Present lists.
+- GitHub often starts scheduled jobs hours late, which is why the objectives job runs many times a day.

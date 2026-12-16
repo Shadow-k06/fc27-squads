@@ -33,7 +33,7 @@ header p.sub{margin:8px 0 0;color:var(--mut);font-size:17px}
 .pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ink);text-decoration:none;font-weight:600}
 .pill select{background:transparent;border:0;font-weight:600;min-height:32px;padding:0 4px}
 .pill select option{background:#10241a}
-main{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
+main{max-width:calc(1320px + 2*max(4vw,16px));margin:auto;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
 aside{background:var(--panel);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px;overflow:hidden}
 @media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}#clubs{max-height:300px}}
 .ahead{padding:18px;display:grid;gap:12px;border-bottom:1px solid var(--line);background:var(--panel2)}
@@ -193,7 +193,7 @@ const GG_POS={GK:0,RB:3,CB:5,LB:7,CDM:10,RM:12,CM:14,LM:16,CAM:18,RW:23,ST:25,LW
 const RES=/\s+(?:II|III|B|C|U-?\d\d|Under-\d\ds?|Reserves?|Youth|Academy|Atlètic)$/;
 const ALIAS={'bayern munich':'bayern munchen','manchester united':'man united','tottenham hotspur':'spurs','west ham united':'west ham','west bromwich albion':'west brom','brighton hove albion':'brighton','borussia monchengladbach':'mgladbach','copenhagen':'kobenhavn','celta vigo':'celta','athletic bilbao':'athletic club','djurgarden':'djurgardens','wolverhampton wanderers':'wolves','marseille':'om','olympique marseille':'om','lyon':'ol','olympique lyonnais':'ol','paris saint germain':'psg','inter milan':'lombardia','internazionale':'lombardia','milan':'milano','ac milan':'milano','atletico madrid':'atletico de madrid','bayer leverkusen':'leverkusen','eintracht frankfurt':'frankfurt','roma':'as roma','lazio':'ss lazio','real madrid castilla':'real madrid','barcelona atletic':'barcelona','la masia':'barcelona','betis':'real betis','koln':'1 koln','1 fc koln':'1 koln'};
 const DROP=new Set(['fc','cf','afc','if']);
-const SOFT=new Set('sv il sl sc ssc as ss ac us ud cd ca rc rcd sk ff bk fk ik kv krc vfb vfl tsg tsv ogc aj 04 05 1899'.split(' '));
+const SOFT=new Set('sv il calcio sl sc ssc as ss ac us ud cd ca rc rcd sk ff bk fk ik kv krc vfb vfl tsg tsv ogc aj 04 05 1899'.split(' '));
 const softKey=k=>k.split(' ').filter(x=>!SOFT.has(x)).join(' ')||k;
 function clubKey(name){
   let s=String(name||'').replace(/\([^)]*\)/g,' ').replace(/\bF\.C\./g,'FC').replace(/\bA\.F\.C\./g,'AFC').replace(/\s+/g,' ').trim();
@@ -274,7 +274,10 @@ async function byTitle(host,players,parse,hit){
     tickDone(part.length);await sleep(300);
   }
 }
-const atClub=(p,s)=>s.some(x=>clubId(x[1])==='ea'+p.t);
+const GENERIC=new Set('real club united city athletic atletico sporting stade racing olympique borussia inter town rovers dynamo union sport football'.split(' '));
+const words=s=>norm(s).split(' ').filter(w=>w.length>=4&&!GENERIC.has(w));
+// Is the player's EA club in this career? Same club id, or a shared distinctive word ("Stade Brestois 29" / "Brest").
+const atClub=(p,s)=>{const w=words(st.names.t[p.t]||'');return s.some(x=>clubId(x[1])===p.own||words(x[1]).some(a=>w.some(b=>a===b||a.startsWith(b)||b.startsWith(a))));};
 /* A famous namesake can own the plain title, so a career only counts as sure when it contains the player's EA club. */
 async function lookup(players,got){
   phase('Reading careers on Wikipedia…');progress.total=players.length*2;progress.n=0;
@@ -283,12 +286,12 @@ async function lookup(players,got){
   progress.n=players.length*2-unsure.length;
   for(const p of unsure){
     phase('Searching for '+p.n+'…');
-    const j=await wiki('en','action=query&generator=search&gsrnamespace=0&gsrlimit=4&'+RV+'&gsrsearch='+encodeURIComponent(p.n+' footballer '+(p.legend?'':st.names.t[p.t]||'')));
+    const j=await wiki('en','action=query&generator=search&gsrnamespace=0&gsrlimit=10&'+RV+'&gsrsearch='+encodeURIComponent('intitle:"'+p.n.replace(/"/g,'')+'" footballer'));
     const last=norm(p.n).split(' ').pop();
     const c=((j.query||{}).pages||[]).sort((a,b)=>a.index-b.index).filter(x=>norm(x.title).includes(last)).map(x=>({t:x.title,s:parseEn(textOf(x))||[]})).filter(x=>x.s.length);
     const sure=c.find(x=>atClub(p,x.s));
     if(sure)got.set(p.b,Object.assign(sure,{ok:1}));
-    else if(!got.has(p.b)&&c.length===1&&norm(c[0].t.replace(/\(.*/,''))===norm(p.n))got.set(p.b,Object.assign(c[0],{ok:0}));
+    else if(!got.has(p.b)){const same=c.filter(x=>norm(x.t.replace(/\(.*/,''))===norm(p.n));if(same.length===1)got.set(p.b,Object.assign(same[0],{ok:0}));}
     tickDone(1);await sleep(250);
   }
   // Young Swedes often only have a page on Swedish Wikipedia.
@@ -310,12 +313,14 @@ function loadPlayers(club){
   st.names=Object.assign({l:{},n:{},t:{},r:{}},club.names||{});
   st.players=(club.p||[]).map(a=>({id:a[0],b:a[1],n:String(a[2]??''),r:+a[3]||0,pos:String(a[4]||'').split(',').filter(Boolean),l:a[5],na:a[6],t:a[7],ra:a[8],f:String(a[9]||'')}))
     .filter(p=>p.pos.length&&p.r>0&&!(noLoans&&p.f.includes('L')));
-  for(const p of st.players){p.ps=new Set(p.pos);p.icon=p.f.includes('I');p.hero=p.f.includes('H');p.legend=p.icon||p.hero;p.w=p.f.includes('W');}
+  for(const p of st.players){p.ps=new Set(p.pos);p.icon=p.f.includes('I');p.hero=p.f.includes('H');p.legend=p.icon||p.hero;p.w=p.f.includes('W');
+    // Women's teams have their own EA ids, so go by the club's name first.
+    const id=clubId(st.names.t[p.t]||'');p.own=p.legend?null:id.startsWith('ea')?id:'ea'+p.t;}
   st.byB=new Map();for(const p of st.players)if(!st.byB.has(p.b))st.byB.set(p.b,p);
 }
 const DAY=864e5;
 async function loadCareers(force){
-  const store=lsGet('fc27careers');st.car=store&&store.v===1?store.p:{};
+  const store=lsGet('fc27careers');st.car=store&&store.v===2?store.p:{};
   const need=[...st.byB.values()].filter(p=>{const c=st.car[p.b];return force||!c||Date.now()-c.at>(c.s?30:7)*DAY;});
   if(!need.length){st.loading=false;return;}
   st.loading=true;render();
@@ -324,7 +329,7 @@ async function loadCareers(force){
   catch(e){console.error(e);st.err=e.message+'. Reload the page in a few minutes to try again.';}
   // After a failure, keep what was read and only mark players as "not found" on a full run.
   for(const p of need){const c=got.get(p.b);if(c)st.car[p.b]={t:c.t,s:c.s,ok:c.ok,sv:c.sv,at:Date.now()};else if(done)st.car[p.b]={at:Date.now()};}
-  lsSet('fc27careers',{v:1,p:st.car});
+  lsSet('fc27careers',{v:2,p:st.car});
   st.loading=false;
 }
 
@@ -332,7 +337,7 @@ async function loadCareers(force){
 const kindOn=(p,s)=>(s[3]?st.sw.loan:s[0]==='f'?st.sw.first:st.sw.youth);
 function spellsAt(p,id){
   const c=st.car[p.b]||{},out=(c.s||[]).filter(s=>clubId(s[1])===id);
-  if('ea'+p.t===id&&!p.legend&&!out.some(s=>!s[3]&&s[0]==='f'&&/[–-]\s*$/.test(s[2])))if(!out.length)out.push(['f',st.names.t[p.t]||'','now',0]);
+  if(p.own===id&&!out.length)out.push(['f',st.names.t[p.t]||'','now',0]);
   return out;
 }
 function belongs(p,id){
@@ -345,7 +350,7 @@ function clubList(){
   for(const p of st.byB.values()){
     if(p.w&&!st.sw.women)continue;
     for(const s of (st.car[p.b]||{}).s||[])if(kindOn(p,s))add(clubId(s[1]),s[0]==='r'?'':s[1],p.b);
-    if(!p.legend&&st.sw.first)add('ea'+p.t,'',p.b);
+    if(!p.legend&&st.sw.first)add(p.own,'',p.b);
   }
   for(const id in st.fix)for(const b in st.fix[id])if(st.byB.has(+b)){if(st.fix[id][b]===1)add(id,'',+b);else if(m.has(id))m.get(id).set.delete(+b);}
   return [...m.values()].map(e=>({id:e.id,name:Object.entries(e.names).sort((a,b)=>b[1]-a[1]).map(x=>x[0])[0]||st.names.t[e.id.slice(2)]||EANAME.get(e.id.slice(2))||e.id.slice(2),n:e.set.size})).filter(e=>e.n);
@@ -355,8 +360,8 @@ function clubList(){
 const tier=(c,a,b,d)=>c>=d?3:c>=b?2:c>=a?1:0;
 function chem(sq){
   const cl={},lg={},na={};let icons=0;
-  for(const p of sq){if(!p)continue;na[p.na]=(na[p.na]||0)+1;if(p.icon){icons++;continue;}lg[p.l]=(lg[p.l]||0)+1;if(!p.hero)cl[p.t]=(cl[p.t]||0)+1;}
-  let tot=0;const per=sq.map(p=>{if(!p)return 0;const c=p.legend?3:Math.min(3,tier(cl[p.t]||0,2,4,7)+tier((lg[p.l]||0)+icons,3,5,8)+tier(na[p.na]||0,2,5,8));tot+=c;return c;});
+  for(const p of sq){if(!p)continue;na[p.na]=(na[p.na]||0)+1;if(p.icon){icons++;continue;}lg[p.l]=(lg[p.l]||0)+1;if(!p.hero)cl[p.own]=(cl[p.own]||0)+1;}
+  let tot=0;const per=sq.map(p=>{if(!p)return 0;const c=p.legend?3:Math.min(3,tier(cl[p.own]||0,2,4,7)+tier((lg[p.l]||0)+icons,3,5,8)+tier(na[p.na]||0,2,5,8));tot+=c;return c;});
   return {tot,per};
 }
 function squadRating(sq){
@@ -469,10 +474,10 @@ function render(){
     +'<div class="block"><h3>Put it in FC 27</h3>'+(n===11?'<p class="note" style="margin:0 0 10px">Copies this squad. Then click your bookmark on the Web App and paste it under <b>Send a squad</b>. It replaces the players in your squad named <b>Objectives</b>.</p><button class="btn" data-act="send">Send to FC 27</button><p class="msg" id="sendMsg"></p>':'<p class="note" style="margin:0">Ready to send when all 11 positions are filled.</p>')+'</div></div></div>';
   const rows=[...new Map(E.slice().sort((a,b)=>b.r-a.r).map(p=>[p.id,p])).values()];
   if(rows.length)h+='<div class="block"><h3>Your Past &amp; Present players</h3><div>'+rows.map(p=>{const k=st.car[p.b]||{},s=spellsAt(p,st.club);
-    return '<div class="pl"><b>'+p.r+'</b><div><div class="n">'+esc(p.n)+'<small>'+esc(p.pos.join(', '))+' · '+esc(st.names.t[p.t]||'')+'</small></div><div class="chips">'+(s.length?s.map(chip).join(''):'<span class="chip">Added by you</span>')+(k.t?' <a class="note" target="_blank" rel="noopener" href="'+esc(wikiUrl(k))+'">Wikipedia</a>':'')+(k.s&&!k.ok&&!p.legend?'<span class="note">Could be a namesake, worth a check</span>':'')+'</div></div><button class="btn alt sm" data-fix="-1" data-b="'+p.b+'">Remove</button></div>';}).join('')+'</div></div>';
+    return '<div class="pl"><b>'+p.r+'</b><div><div class="n">'+esc(p.n)+'<small>'+esc(p.pos.join(', '))+' · '+esc(st.names.t[p.t]||'')+'</small></div><div class="chips">'+(s.length?s.map(chip).join(''):'<span class="chip">Added by you</span>')+(k.t?' <a class="note" target="_blank" rel="noopener" href="'+esc(wikiUrl(k))+'">Wikipedia</a>':'')+(k.s&&!p.legend&&!atClub(p,k.s)?'<span class="note">The club on the card is missing from this career: a recent transfer, or a namesake</span>':'')+'</div></div><button class="btn alt sm" data-fix="-1" data-b="'+p.b+'">Remove</button></div>';}).join('')+'</div></div>';
   const miss=[...st.byB.values()].filter(p=>!(st.car[p.b]||{}).s).sort((a,b)=>b.r-a.r),hid=Object.entries(st.fix[st.club]||{}).filter(([b,v])=>v===-1&&st.byB.has(+b)).map(([b])=>st.byB.get(+b));
   if(hid.length)h+='<div class="block"><h3>Removed by you</h3>'+hid.map(p=>'<div class="pl"><b>'+p.r+'</b><div class="n">'+esc(p.n)+'</div><button class="btn alt sm" data-fix="0" data-b="'+p.b+'">Put back</button></div>').join('')+'</div>';
-  h+='<div class="block"><details><summary>'+(miss.length?miss.length+' player'+(miss.length>1?'s':'')+' with no career found':'Every player\'s career was found')+'</summary>'+(miss.length?'<p class="note">They have no Wikipedia page that matches. If you know one of them has been at '+esc(st.clubName)+', add them.</p>'+miss.map(p=>'<div class="pl"><b>'+p.r+'</b><div class="n">'+esc(p.n)+'<small>'+esc(st.names.t[p.t]||'')+'</small></div>'+(inClub.has(p.b)?'<span class="note">Included</span>':'<button class="btn alt sm" data-fix="1" data-b="'+p.b+'">Add</button>')+'</div>').join(''):'')+'</details><div class="acts" style="margin-top:12px"><button class="btn alt sm" data-act="refresh">Look up all careers again</button></div><p class="note" style="margin:10px 0 0">Careers come from Wikipedia and are checked again every 30 days.</p></div>';
+  h+='<div class="block"><details><summary>'+(miss.length?miss.length+' player'+(miss.length>1?'s':'')+' with no career found':'Every player\'s career was found')+'</summary>'+(miss.length?'<p class="note">They have no Wikipedia page that matches. If you know one of them has been at '+esc(st.clubName)+', add them.</p>'+miss.map(p=>'<div class="pl"><b>'+p.r+'</b><div class="n">'+esc(p.n)+'<small>'+esc(st.names.t[p.t]||'')+'</small></div>'+(inClub.has(p.b)?'<span class="note">Included</span>':'<button class="btn alt sm" data-fix="1" data-b="'+p.b+'">Add</button>')+'</div>').join(''):'')+'</details><div class="acts" style="margin-top:12px"><button class="btn alt sm" data-act="refresh">Look up all careers again</button></div><p class="note" style="margin:10px 0 0">Careers come from Wikipedia and are checked again every 30 days. Loan cards are left out, unless you untick <b>Leave out loan players</b> on the <a href="./#club">objectives page</a>.</p></div>';
   el.innerHTML=h;
 }
 let swapAt=-1;

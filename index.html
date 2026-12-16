@@ -48,7 +48,7 @@ nav.site a{display:inline-flex;align-items:center;min-height:44px;padding:6px 16
 nav.site a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
 nav.site a[aria-current]{background:var(--ink);color:var(--bg)}
 /* layout */
-main{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
+main{max-width:calc(1320px + 2*max(4vw,16px));margin:auto;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;padding-block:28px 56px}
 @media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.noclub #result{order:-1}}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px}
 aside.panel{display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px;overflow:hidden}
@@ -196,7 +196,7 @@ kbd{font:600 13px Barlow,sans-serif;border:1px solid var(--line);border-bottom-w
 </head>
 <body>
 <div class="moved band" id="moved" hidden>
-  <p><b>This page has moved.</b> Its objectives no longer update. Use <a href="https://shadow-k06.github.io/fc27-squads/">shadow-k06.github.io/fc27-squads</a>: it updates by itself every evening, and your bookmark works there too. Import your club there once.</p>
+  <p><b>This page has moved.</b> Its objectives no longer update. Use <a href="https://shadow-k06.github.io/fc27-squads/">shadow-k06.github.io/fc27-squads</a>: it updates by itself, and your bookmark works there too. Import your club there once.</p>
 </div>
 <header class="band">
   <nav class="site" aria-label="Pages"><b>FC 27 squads</b><a href="./" aria-current="page">Objectives</a><a href="past-present.html">Past &amp; Present</a></nav>
@@ -790,8 +790,8 @@ const CATNAME={campaigns:'Campaign','live-events':'Live event',seasonal:'Daily &
 function renderFilters(){$('#filters').innerHTML=CATS.map(([k,l])=>'<button data-cat="'+k+'" aria-pressed="'+(st.cat===k)+'">'+l+'</button>').join('');}
 function renderObjectives(){
   const box=$('#objList');
-  if(st.objState==='nodb'){box.innerHTML='<div class="empty"><b>Couldn\'t load the objectives.</b> Check your connection and reload the page. They update every day at 19:15 CET.</div>';return;}
-  if(!st.groups.length){box.innerHTML='<div class="empty">'+(st.objState==='loading'?'Loading objectives…':'<b>No objectives yet.</b> New ones are fetched from FUT.GG every day at 19:15 CET.')+'</div>';return;}
+  if(st.objState==='nodb'){box.innerHTML='<div class="empty"><b>Couldn\'t load the objectives.</b> Check your connection and reload the page. They update several times a day.</div>';return;}
+  if(!st.groups.length){box.innerHTML='<div class="empty">'+(st.objState==='loading'?'Loading objectives…':'<b>No objectives yet.</b> New ones are fetched from FUT.GG several times a day.')+'</div>';return;}
   const q=norm($('#q').value),only=$('#onlySquad').checked,hide=$('#hideDone').checked;
   let h='';
   for(const g of st.groups){
