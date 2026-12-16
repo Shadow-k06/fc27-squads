@@ -2,10 +2,9 @@ name: Update objectives and publish page
 
 on:
   schedule:
-    # New objectives drop at 19:00 Swedish time. GitHub runs these in UTC, so one
-    # of the two runs lands after the drop in both summer and winter time.
-    - cron: '20 17 * * *'
-    - cron: '20 18 * * *'
+    # New objectives drop at 19:00 Swedish time. GitHub often starts scheduled jobs
+    # many hours late, so this runs every 3 hours to pick the drop up sooner.
+    - cron: '11 */3 * * *'
   workflow_dispatch: {}   # "Run workflow" button on the Actions tab
   push:
     branches: [main]      # republish the page when you change it
