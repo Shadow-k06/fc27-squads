@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797530079061,
+ "fetchedAt": 1797544803767,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "271-festive-knockout",
@@ -116,7 +116,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "279-festive-knockout-bonus-obj",
@@ -162,7 +162,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "297-liga-bbva-mx-global-stage",
@@ -278,7 +278,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "295-liga-bbva-mx-homegrown",
@@ -351,7 +351,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "273-play-3",
@@ -373,7 +373,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -405,7 +405,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "283-rivals-across-europe-objective",
@@ -619,7 +619,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -673,7 +673,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "280-barclaysmen-underdogs",
@@ -740,7 +740,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "112-claim-the-armband",
@@ -762,21 +762,21 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
-   "id": "221-daily-objectives",
+   "id": "222-daily-objectives",
    "name": "Daily Objectives",
    "desc": "Play, complete and earn SP from daily objective every 24 hours!",
    "cat": "seasonal",
-   "ends": "Dec 17",
-   "endsAt": "2026-12-17T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/221-daily-objectives/",
+   "ends": "Dec 24",
+   "endsAt": "2026-12-24T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/222-daily-objectives/",
    "order": 3,
    "rewards": "10 SP",
    "tasks": [
     {
-     "id": "221:3395",
+     "id": "222:3397",
      "title": "Play 1",
      "text": "Play 1 match in any FUT game mode.",
      "reward": "10 SP",
@@ -784,7 +784,7 @@
      "rules": []
     },
     {
-     "id": "221:3394",
+     "id": "222:3396",
      "title": "Scoring Success",
      "text": "Score 2 goals in any FUT game mode.",
      "reward": "10 SP",
@@ -792,7 +792,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "264-london-blues",
@@ -860,7 +860,7 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "272-red-devils-resurgence",
@@ -928,31 +928,31 @@
      ]
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
-   "id": "228-weekly-objectives",
+   "id": "229-weekly-objectives",
    "name": "Weekly Objectives",
    "desc": "Complete Weekly Objectives to earn SP!",
    "cat": "seasonal",
-   "ends": "Dec 17",
-   "endsAt": "2026-12-17T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/228-weekly-objectives/",
+   "ends": "Dec 24",
+   "endsAt": "2026-12-24T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/229-weekly-objectives/",
    "order": 3,
-   "rewards": "250 SP",
+   "rewards": "750 SP",
    "tasks": [
     {
-     "id": "228:3418",
+     "id": "229:3423",
      "title": "Score 10",
-     "text": "Score 10 goals in any FUT game mode using a player from Manchester United (Premier League).",
-     "reward": "50 SP",
+     "text": "Score 10 goals in any FUT game mode using a player from Chelsea (Premier League).",
+     "reward": "250 SP",
      "squad": true,
      "rules": [
       {
        "k": "club",
-       "v": "Manchester United (Premier League)",
+       "v": "Chelsea (Premier League)",
        "ids": [
-        11
+        5
        ],
        "n": 1,
        "area": "attack"
@@ -960,53 +960,53 @@
      ]
     },
     {
-     "id": "228:3417",
+     "id": "229:3422",
      "title": "Win 10",
      "text": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
-     "reward": "50 SP",
+     "reward": "250 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "228:3416",
+     "id": "229:3421",
      "title": "Play 10",
      "text": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
-     "reward": "50 SP",
+     "reward": "250 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "228:3415",
+     "id": "229:3420",
      "title": "Buy 10",
      "text": "Buy 10 Player Items using Buy Now in the Transfer Market.",
-     "reward": "50 SP",
+     "reward": "250 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "228:3414",
+     "id": "229:3419",
      "title": "List 10",
      "text": "List 10 player items in the Transfer Market.",
-     "reward": "50 SP",
+     "reward": "250 SP",
      "squad": false,
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
-   "id": "213-weekly-rush-points",
+   "id": "214-weekly-rush-points",
    "name": "Weekly Rush Points",
    "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
    "cat": "seasonal",
-   "ends": "Dec 17",
-   "endsAt": "2026-12-17T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/213-weekly-rush-points/",
+   "ends": "Dec 24",
+   "endsAt": "2026-12-24T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/214-weekly-rush-points/",
    "order": 3,
    "rewards": "100 PL Barclaysmen Tokens",
    "tasks": [
     {
-     "id": "213:3293",
+     "id": "214:3298",
      "title": "35,000 Rush Points",
      "text": "Earn 35,000 points by completing bonuses in Rush.",
      "reward": "60 PL Barclaysmen Tokens",
@@ -1014,7 +1014,7 @@
      "rules": []
     },
     {
-     "id": "213:3292",
+     "id": "214:3297",
      "title": "25,000 Rush Points",
      "text": "Earn 25,000 points by completing bonuses in Rush.",
      "reward": "50 PL Barclaysmen Tokens",
@@ -1022,7 +1022,7 @@
      "rules": []
     },
     {
-     "id": "213:3291",
+     "id": "214:3296",
      "title": "20,000 Rush Points",
      "text": "Earn 20,000 points by completing bonuses in Rush.",
      "reward": "40 PL Barclaysmen Tokens",
@@ -1030,7 +1030,7 @@
      "rules": []
     },
     {
-     "id": "213:3290",
+     "id": "214:3295",
      "title": "10,000 Rush Points",
      "text": "Earn 10,000 points by completing bonuses in Rush.",
      "reward": "30 PL Barclaysmen Tokens",
@@ -1038,7 +1038,7 @@
      "rules": []
     },
     {
-     "id": "213:3289",
+     "id": "214:3294",
      "title": "2,500 Rush Points",
      "text": "Earn 2,500 points by completing bonuses in Rush.",
      "reward": "20 PL Barclaysmen Tokens",
@@ -1046,7 +1046,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1084,7 +1084,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "44-champions-milestone",
@@ -1122,7 +1122,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "46-co-op-milestone",
@@ -1160,7 +1160,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "45-draft-milestone",
@@ -1198,7 +1198,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "123-gallery-foundations",
@@ -1252,7 +1252,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "81-gallery-milestone",
@@ -1306,7 +1306,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "48-live-events-milestone",
@@ -1344,7 +1344,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1382,7 +1382,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "43-rivals-milestone",
@@ -1420,7 +1420,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "50-rush-milestone",
@@ -1482,7 +1482,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1520,7 +1520,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "49-squad-building-milestone",
@@ -1558,7 +1558,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1651,7 +1651,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1697,7 +1697,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797530079061
+   "updatedAt": 1797544803767
   }
  ]
 }
