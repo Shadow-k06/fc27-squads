@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797471985604,
+ "fetchedAt": 1797500562440,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "271-festive-knockout",
@@ -116,7 +116,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "279-festive-knockout-bonus-obj",
@@ -162,7 +162,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "297-liga-bbva-mx-global-stage",
@@ -214,8 +214,17 @@
      "title": "Squeaky Clean",
      "text": "Keep a clean sheet with min. 3 Liga BBVA MX players in your starting 11.",
      "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": false,
-     "rules": []
+     "squad": true,
+     "rules": [
+      {
+       "k": "league",
+       "v": "Liga BBVA MX",
+       "ids": [
+        341
+       ],
+       "n": 3
+      }
+     ]
     },
     {
      "id": "297:4871",
@@ -269,7 +278,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "295-liga-bbva-mx-homegrown",
@@ -342,7 +351,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "273-play-3",
@@ -364,7 +373,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -396,7 +405,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "283-rivals-across-europe-objective",
@@ -610,7 +619,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -664,7 +673,74 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
+  },
+  {
+   "id": "280-barclaysmen-underdogs",
+   "name": "Barclaysmen Underdogs",
+   "desc": "Celebrate the unforgettable underdog runs of the era and earn exclusive rewards! All rewards are untradeable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/280-barclaysmen-underdogs/",
+   "order": 3,
+   "rewards": "Jermain Defoe (loan), 300 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "280:4732",
+     "title": "Clinical Finish",
+     "text": "Score 5 goals in the PL Barclaysmen Live Event with a player from England.",
+     "reward": "Badge item, Portsmouth 2006, 100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "England",
+       "ids": [
+        14
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "280:4731",
+     "title": "Midfield Magic",
+     "text": "Assist 1 goal in the PL Barclaysmen Live Event with a player from Nigeria.",
+     "reward": "Badge item, Bolton Wanderers 2006, 100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "Nigeria",
+       "ids": [
+        133
+       ],
+       "n": 2,
+       "area": "attack"
+      }
+     ]
+    },
+    {
+     "id": "280:4730",
+     "title": "Giant Killers",
+     "text": "Play 10 matches in the PL Barclaysmen Live Event while having min. 1 player from Norway in your starting 11.",
+     "reward": "Badge item, Blackburn Rovers 2005, 100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "Norway",
+       "ids": [
+        36
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1797500562440
   },
   {
    "id": "112-claim-the-armband",
@@ -686,7 +762,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "221-daily-objectives",
@@ -716,7 +792,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "264-london-blues",
@@ -784,7 +860,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "272-red-devils-resurgence",
@@ -852,7 +928,7 @@
      ]
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "228-weekly-objectives",
@@ -916,7 +992,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "213-weekly-rush-points",
@@ -970,7 +1046,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1008,7 +1084,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "44-champions-milestone",
@@ -1046,7 +1122,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "46-co-op-milestone",
@@ -1084,7 +1160,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "45-draft-milestone",
@@ -1122,7 +1198,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "123-gallery-foundations",
@@ -1176,7 +1252,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "81-gallery-milestone",
@@ -1230,7 +1306,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "48-live-events-milestone",
@@ -1268,7 +1344,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1306,7 +1382,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "43-rivals-milestone",
@@ -1344,7 +1420,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "50-rush-milestone",
@@ -1406,7 +1482,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1444,7 +1520,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "49-squad-building-milestone",
@@ -1482,7 +1558,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1575,7 +1651,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1621,7 +1697,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797471985604
+   "updatedAt": 1797500562440
   }
  ]
 }
