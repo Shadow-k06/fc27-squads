@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797597409839,
+ "fetchedAt": 1797623060700,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,312 +46,77 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
-   "id": "271-festive-knockout",
-   "name": "Festive Knockout",
-   "desc": "Complete challenges in the Festive Knockout Tournament to earn packs and exclusive rewards! All rewards are untradeable.",
+   "id": "287-into-the-blizzard",
+   "name": "Into the Blizzard",
+   "desc": "Brave the elements. Thread icy passes, unleash shattering strikes, hold your ground to conquer the storm and earn a sleighful of rewards. All rewards are untradeable.",
    "cat": "campaigns",
-   "ends": "Dec 18",
-   "endsAt": "2026-12-18T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/271-festive-knockout/",
+   "ends": null,
+   "endsAt": "2027-01-01T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/287-into-the-blizzard/",
    "order": 2,
-   "rewards": "Justin Kluivert",
+   "rewards": "200 PL Barclaysmen Tokens, Winter Wildcards Premium Badge evo",
    "tasks": [
     {
-     "id": "271:4657",
-     "title": "Score in 10",
-     "text": "Score at least 1 goal in 10 separate matches in the Festive Knockout Tournament.",
-     "reward": "200 PL Barclaysmen Tokens, 5x 81+ Gold Players Pack",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "271:4656",
-     "title": "Score in 8",
-     "text": "Score at least 1 goal in 8 separate matches in the Festive Knockout Tournament.",
-     "reward": "350 SP, 150 PL Barclaysmen Tokens",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "271:4655",
-     "title": "Score in 6",
-     "text": "Score at least 1 goal in 6 separate matches in the Festive Knockout Tournament.",
-     "reward": "3x 84+ Gold Players Pack",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "271:4654",
-     "title": "Score in 4",
-     "text": "Score at least 1 goal in 4 separate matches in the Festive Knockout Tournament.",
-     "reward": "Patrik Schick",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "271:4653",
-     "title": "Score 2",
-     "text": "Score at least 2 goals in one match in the Festive Knockout Tournament.",
-     "reward": "150 SP, 100 PL Barclaysmen Tokens",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "271:4652",
-     "title": "Play 5",
-     "text": "Play 5 matches in the Festive Knockout Tournament.",
+     "id": "287:4792",
+     "title": "Shatter the Ice",
+     "text": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
      "reward": "80 PL Barclaysmen Tokens",
      "squad": false,
      "rules": []
     },
     {
-     "id": "271:4651",
-     "title": "Play 1",
-     "text": "Play 1 match in the Festive Knockout Tournament.",
-     "reward": "3x 82+ Gold Players Pack",
+     "id": "287:4791",
+     "title": "Snowed In",
+     "text": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "75 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "287:4790",
+     "title": "Crystal Finish",
+     "text": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events).",
+     "reward": "75 PL Barclaysmen Tokens, Prism Lights evo",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "287:4789",
+     "title": "Through the Crevasse",
+     "text": "Assist 25 goals with a ground through ball in any FUT game mode.",
+     "reward": "40 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "287:4788",
+     "title": "Snowball Roll",
+     "text": "Score 25 low-driven goals in any FUT game mode.",
+     "reward": "50 PL Barclaysmen Tokens, Magnetic Boot evo",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "287:4787",
+     "title": "Ice Cold Passing",
+     "text": "Assist at least 1 goal in 30 separate matches in any FUT game mode.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "287:4786",
+     "title": "Avalanche of Goals",
+     "text": "Score 60 goals in any FUT game mode.",
+     "reward": "25 PL Barclaysmen Tokens",
      "squad": false,
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
-  },
-  {
-   "id": "279-festive-knockout-bonus-obj",
-   "name": "Festive Knockout Bonus Obj",
-   "desc": "Compete in the Festive Knockout Tournament to earn rewards! All rewards are untradeable.",
-   "cat": "campaigns",
-   "ends": "Dec 18",
-   "endsAt": "2026-12-18T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/279-festive-knockout-bonus-obj/",
-   "order": 2,
-   "rewards": "3x 86+ Gold Players Pack",
-   "tasks": [
-    {
-     "id": "279:4715",
-     "title": "Win Tournament twice",
-     "text": "Win the Festive Knockout Tournament twice.",
-     "reward": "250 PL Barclaysmen Tokens, 5x 82+ Gold Players Pack",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "279:4714",
-     "title": "Win Tournament",
-     "text": "Win the Festive Knockout Tournament.",
-     "reward": "3x 85+ Gold Players Pack",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "279:4713",
-     "title": "Win the QF",
-     "text": "Win the QF in the Festive Knockout Tournament.",
-     "reward": "150 PL Barclaysmen Tokens",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "279:4712",
-     "title": "Win 3",
-     "text": "Win 3 matches in the Festive Knockout Tournament.",
-     "reward": "Artem Dovbyk",
-     "squad": false,
-     "rules": []
-    }
-   ],
-   "updatedAt": 1797597409839
-  },
-  {
-   "id": "297-liga-bbva-mx-global-stage",
-   "name": "Liga BBVA MX - Global Stage",
-   "desc": "Showcase the best of Liga BBVA MX in every match. Complete any 5 of the following challenges to earn all rewards. All rewards are untradeable.",
-   "cat": "campaigns",
-   "ends": "Dec 18",
-   "endsAt": "2026-12-18T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/297-liga-bbva-mx-global-stage/",
-   "order": 2,
-   "rewards": "Pentapichichi evo, 15000 Coins",
-   "tasks": [
-    {
-     "id": "297:4874",
-     "title": "Full Shift",
-     "text": "Play 7 matches with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    },
-    {
-     "id": "297:4873",
-     "title": "Victory Lap",
-     "text": "Win 3 matches with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    },
-    {
-     "id": "297:4872",
-     "title": "Squeaky Clean",
-     "text": "Keep a clean sheet with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    },
-    {
-     "id": "297:4871",
-     "title": "Perfect Timing",
-     "text": "Score a volley in any FUT game mode with a player from Mexico in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "nation",
-       "v": "Mexico",
-       "ids": [
-        83
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "297:4870",
-     "title": "Thread the Needle",
-     "text": "Assist 1 goal with a through ball in 3 separate matches with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    },
-    {
-     "id": "297:4869",
-     "title": "Top Scorer",
-     "text": "Score 15 goals in any FUT game mode with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    }
-   ],
-   "updatedAt": 1797597409839
-  },
-  {
-   "id": "295-liga-bbva-mx-homegrown",
-   "name": "Liga BBVA MX - Homegrown",
-   "desc": "Bring the energy of the stadium to the pitch with Liga BBVA MX's finest. Complete all challenges to earn rewards. All rewards are untradeable.",
-   "cat": "campaigns",
-   "ends": "Dec 18",
-   "endsAt": "2026-12-18T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/295-liga-bbva-mx-homegrown/",
-   "order": 2,
-   "rewards": "1 of 3 Liga BBVA MX Player Pick, Award item",
-   "tasks": [
-    {
-     "id": "295:4866",
-     "title": "Unstoppable",
-     "text": "Win 5 matches with min. 3 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 3
-      }
-     ]
-    },
-    {
-     "id": "295:4865",
-     "title": "Perfection",
-     "text": "Keep a clean sheet for 2 matches with a player from Mexico in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Stadium Theme, Stadium item",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "295:4864",
-     "title": "Playmaker",
-     "text": "Assist 10 goals with min. 5 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Stadium Background Tifo, Stadium Tifo",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 5
-      }
-     ]
-    },
-    {
-     "id": "295:4863",
-     "title": "Goal Machine",
-     "text": "Score 15 goals in any FUT game mode with min. 5 Liga BBVA MX players in your starting 11.",
-     "reward": "Liga BBVA MX Bronze & Silver Mixed Players Pack, Hugo Sánchez 2 Tifo",
-     "squad": true,
-     "rules": [
-      {
-       "k": "league",
-       "v": "Liga BBVA MX",
-       "ids": [
-        341
-       ],
-       "n": 5
-      }
-     ]
-    }
-   ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "273-play-3",
@@ -373,7 +138,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -405,221 +170,7 @@
      ]
     }
    ],
-   "updatedAt": 1797597409839
-  },
-  {
-   "id": "283-rivals-across-europe-objective",
-   "name": "Rivals Across Europe Objective",
-   "desc": "Complete these Rivals Across Europe objectives to earn rewards. All rewards are untradeable.",
-   "cat": "campaigns",
-   "ends": "Dec 18",
-   "endsAt": "2026-12-18T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/283-rivals-across-europe-objective/",
-   "order": 2,
-   "rewards": "Harry Wilson, 100 PL Barclaysmen Tokens",
-   "tasks": [
-    {
-     "id": "283:4752",
-     "title": "Le Classique",
-     "text": "Score 2 free kick goals while having min 1 player from both Ligue 1 PSG and OM in your starting 11 in any FUT game mode.",
-     "reward": "300 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "PSG",
-       "ids": [
-        73
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "OM",
-       "ids": [
-        219
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4751",
-     "title": "El Clásico",
-     "text": "Score a finesse goal in 5 separate matches while having min 1 player from both LALIGA Real Madrid and FC Barcelona in your starting 11 in any FUT game mode.",
-     "reward": "250 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "Real Madrid",
-       "ids": [
-        243
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "FC Barcelona",
-       "ids": [
-        241
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4750",
-     "title": "El Gran Derbi",
-     "text": "Score 3 chip shot goals while having min 1 player from both LALIGA Sevilla FC and Real Betis in your starting 11 in any FUT game mode.",
-     "reward": "120 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "Sevilla FC",
-       "ids": [
-        481
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "Real Betis",
-       "ids": [
-        449
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4749",
-     "title": "Der Klassiker",
-     "text": "Score 3 goals from outside the box while having min 1 player from both Bundesliga FC Bayern München and Borussia Dortmund in your starting 11 in any FUT game mode.",
-     "reward": "5x 82+ Gold Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "FC Bayern München",
-       "ids": [
-        21
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "Borussia Dortmund",
-       "ids": [
-        22
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4748",
-     "title": "North London Derby",
-     "text": "Assist with a cross in 4 separate matches while having min 1 player from both Premier League Arsenal and Spurs in your starting 11 in any FUT game mode.",
-     "reward": "100 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "Arsenal",
-       "ids": [
-        1
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "Spurs",
-       "ids": [
-        18
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4747",
-     "title": "Derby d'Italia",
-     "text": "Assist with a through ball in 3 separate matches while having min 1 player from both Serie A Juventus and Lombardia FC in your starting 11 in any FUT game mode.",
-     "reward": "3x 82+ Gold Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "Juventus",
-       "ids": [
-        45
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "Lombardia FC",
-       "ids": [
-        131682
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4746",
-     "title": "Derby della Capitale",
-     "text": "Concede less than 2 goals in 3 separate matches while having min 1 player from both Serie A AS Roma and SS Lazio in your starting 11 in any FUT game mode.",
-     "reward": "5x 81+ Gold Players Pack",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "AS Roma",
-       "ids": [
-        52
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "SS Lazio",
-       "ids": [
-        115841
-       ],
-       "n": 1
-      }
-     ]
-    },
-    {
-     "id": "283:4745",
-     "title": "North West Derby",
-     "text": "Score at least 1 low driven goal in 5 separate matches while having min 1 player from both Premier League Liverpool and Manchester United in your starting 11 in any FUT game mode.",
-     "reward": "100 PL Barclaysmen Tokens",
-     "squad": true,
-     "rules": [
-      {
-       "k": "club",
-       "v": "Liverpool",
-       "ids": [
-        9
-       ],
-       "n": 1
-      },
-      {
-       "k": "club",
-       "v": "Manchester United",
-       "ids": [
-        11
-       ],
-       "n": 1
-      }
-     ]
-    }
-   ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -673,7 +224,459 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "281-ultimate-gauntlet-6",
+   "name": "Ultimate Gauntlet 6",
+   "desc": "Complete 8 of 10 challenges in the Ultimate Gauntlet 6 and earn exclusive rewards! All rewards are untradable.",
+   "cat": "campaigns",
+   "ends": "Dec 25",
+   "endsAt": "2026-12-25T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/281-ultimate-gauntlet-6/",
+   "order": 2,
+   "rewards": "Éverton Ribeiro, 250 PL Barclaysmen Tokens, 4x 85+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "281:4742",
+     "title": "Score in 14",
+     "text": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 6.",
+     "reward": "4x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4741",
+     "title": "Score in 10",
+     "text": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 6.",
+     "reward": "4x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4740",
+     "title": "Double Perfect",
+     "text": "Win all 3 matches in a single Ultimate Gauntlet 6 round, twice.",
+     "reward": "4x 84+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4739",
+     "title": "Perfect Round",
+     "text": "Win all 3 matches in a single Ultimate Gauntlet 6 round.",
+     "reward": "4x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4738",
+     "title": "A Pair of Doubles",
+     "text": "Win at least 2 matches in a single Ultimate Gauntlet 6 round, twice.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4737",
+     "title": "Doubles",
+     "text": "Win at least 2 matches in a single Ultimate Gauntlet 6 round.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4736",
+     "title": "Win 3",
+     "text": "Win 3 matches in the Ultimate Gauntlet 6.",
+     "reward": "100 PL Barclaysmen Tokens, 2x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4735",
+     "title": "Win 1",
+     "text": "Win 1 match in the Ultimate Gauntlet 6.",
+     "reward": "10x 78+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4734",
+     "title": "Score in 4",
+     "text": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 6.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "281:4733",
+     "title": "Score 1",
+     "text": "Score 1 goal in the Ultimate Gauntlet 6.",
+     "reward": "80 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "294-winter-wildcards-crafting-upgrade-completionist",
+   "name": "Winter Wildcards Crafting Upgrade Completionist",
+   "desc": "Complete the Winter Wildcards Crafting Upgrade SBC up to 100 times to earn bonus rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": null,
+   "endsAt": "2027-01-29T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/294-winter-wildcards-crafting-upgrade-completionist/",
+   "order": 2,
+   "rewards": "2x 85+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "294:4861",
+     "title": "100 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 100 times.",
+     "reward": "1 of 4 84+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4860",
+     "title": "95 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 95 times.",
+     "reward": "1 of 4 84+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4859",
+     "title": "90 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 90 times.",
+     "reward": "3x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4858",
+     "title": "80 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 80 times.",
+     "reward": "3x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4857",
+     "title": "70 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 70 times.",
+     "reward": "2x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4856",
+     "title": "60 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 60 times.",
+     "reward": "2x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4855",
+     "title": "50 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 50 times.",
+     "reward": "1 of 4 82+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4854",
+     "title": "45 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 45 times.",
+     "reward": "1 of 4 82+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4853",
+     "title": "40 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 40 times.",
+     "reward": "3x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4852",
+     "title": "35 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 35 times.",
+     "reward": "3x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4851",
+     "title": "30 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 30 times.",
+     "reward": "3x 80+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4850",
+     "title": "25 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 25 times.",
+     "reward": "1 of 5 78+ Gold Player Pick",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4849",
+     "title": "20 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 20 times.",
+     "reward": "3x 75+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4848",
+     "title": "15 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 15 times.",
+     "reward": "2x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "294:4847",
+     "title": "10 Completions",
+     "text": "Complete the Winter Wildcards Crafting Upgrade SBC 10 times.",
+     "reward": "3x 78+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "290-winter-wildcards-daily-play",
+   "name": "Winter Wildcards Daily Play",
+   "desc": "Complete the Winter Wildcards Daily Play objectives to earn rewards! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 25",
+   "endsAt": "2026-12-25T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/290-winter-wildcards-daily-play/",
+   "order": 2,
+   "rewards": "25 PL Barclaysmen Tokens, 50 SP",
+   "tasks": [
+    {
+     "id": "290:4826",
+     "title": "Score 2",
+     "text": "Score 2 goals in any FUT game mode.",
+     "reward": "Hunter",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "290:4825",
+     "title": "Win 1",
+     "text": "Win 1 match in any FUT game mode.",
+     "reward": "Shadow",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "286-winter-wildcards-daily-play-completionist",
+   "name": "Winter Wildcards Daily Play Completionist",
+   "desc": "Complete the Winter Wildcards Daily Play Objective again and again to earn rewards! All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 25",
+   "endsAt": "2026-12-25T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/286-winter-wildcards-daily-play-completionist/",
+   "order": 2,
+   "rewards": "150 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "286:4785",
+     "title": "6 Completions",
+     "text": "Complete the Winter Wildcards Daily Play Objective 6 times.",
+     "reward": "Koni De Winter",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "286:4784",
+     "title": "5 Completions",
+     "text": "Complete the Winter Wildcards Daily Play Objective 5 times.",
+     "reward": "75 PL Barclaysmen Tokens, Winter Wildcards Premium Badge evo",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "286:4783",
+     "title": "4 Completions",
+     "text": "Complete the Winter Wildcards Daily Play Objective 4 times.",
+     "reward": "Joe Snowdon",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "286:4782",
+     "title": "3 Completions",
+     "text": "Complete the Winter Wildcards Daily Play Objective 3 times.",
+     "reward": "50 PL Barclaysmen Tokens, 200 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "286:4781",
+     "title": "2 Completions",
+     "text": "Complete the Winter Wildcards Daily Play Objective 2 times.",
+     "reward": "25 PL Barclaysmen Tokens, 50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "286:4780",
+     "title": "1 Completion",
+     "text": "Complete the Winter Wildcards Daily Play Objective 1 time.",
+     "reward": "25 PL Barclaysmen Tokens, Victor Osimhen (loan)",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "285-winter-wonderland-league-bonus-objective",
+   "name": "Winter Wonderland League Bonus Objective",
+   "desc": "Complete these Winter Wonderland League Bonus objectives to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 25",
+   "endsAt": "2026-12-25T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/285-winter-wonderland-league-bonus-objective/",
+   "order": 2,
+   "rewards": "Winter Wildcards Guarantee Pack",
+   "tasks": [
+    {
+     "id": "285:4774",
+     "title": "Score in 8",
+     "text": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+     "reward": "125 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "285:4773",
+     "title": "Score in 6",
+     "text": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "285:4772",
+     "title": "Score in 3",
+     "text": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI.",
+     "reward": "5x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "285:4771",
+     "title": "Score 1",
+     "text": "Score in 1 match in the Winter Wonderland League.",
+     "reward": "Ángel Di María (loan)",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
+  },
+  {
+   "id": "284-winter-wonderland-league-objective",
+   "name": "Winter Wonderland League Objective",
+   "desc": "Complete these Winter Wonderland League objectives to earn rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": "Dec 25",
+   "endsAt": "2026-12-25T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/284-winter-wonderland-league-objective/",
+   "order": 2,
+   "rewards": "Pablo Aimar, 250 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "284:4770",
+     "title": "Score in 14",
+     "text": "Score in 14 separate matches in the Winter Wonderland League.",
+     "reward": "4x 84+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4769",
+     "title": "Score in 12",
+     "text": "Score in 12 separate matches in the Winter Wonderland League.",
+     "reward": "4x 83+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4768",
+     "title": "Win 9",
+     "text": "Win 9 separate matches in the Winter Wonderland League.",
+     "reward": "4x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4767",
+     "title": "Score in 8",
+     "text": "Score in 8 separate matches in the Winter Wonderland League.",
+     "reward": "150 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4766",
+     "title": "Win 7",
+     "text": "Win 7 separate matches in the Winter Wonderland League.",
+     "reward": "5x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4765",
+     "title": "Score in 6",
+     "text": "Score in 6 separate matches in the Winter Wonderland League.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4764",
+     "title": "Win 5",
+     "text": "Win 5 separate matches in the Winter Wonderland League.",
+     "reward": "3x 82+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4763",
+     "title": "Score in 3",
+     "text": "Score in 3 separate matches in the Winter Wonderland League.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "284:4762",
+     "title": "Score 1",
+     "text": "Score in 1 match in the Winter Wonderland League.",
+     "reward": "5x 81+ Gold Players Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1797623060700
   },
   {
    "id": "280-barclaysmen-underdogs",
@@ -740,7 +743,7 @@
      ]
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "112-claim-the-armband",
@@ -762,7 +765,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "222-daily-objectives",
@@ -792,7 +795,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "264-london-blues",
@@ -860,7 +863,7 @@
      ]
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "272-red-devils-resurgence",
@@ -928,7 +931,7 @@
      ]
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "229-weekly-objectives",
@@ -992,7 +995,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "214-weekly-rush-points",
@@ -1046,7 +1049,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1084,7 +1087,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "44-champions-milestone",
@@ -1122,7 +1125,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "46-co-op-milestone",
@@ -1160,7 +1163,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "45-draft-milestone",
@@ -1198,7 +1201,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "123-gallery-foundations",
@@ -1252,7 +1255,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "81-gallery-milestone",
@@ -1306,7 +1309,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "48-live-events-milestone",
@@ -1344,7 +1347,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1382,7 +1385,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "43-rivals-milestone",
@@ -1420,7 +1423,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "50-rush-milestone",
@@ -1482,7 +1485,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1520,7 +1523,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "49-squad-building-milestone",
@@ -1558,7 +1561,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1651,7 +1654,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1697,7 +1700,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1797597409839
+   "updatedAt": 1797623060700
   }
  ]
 }
