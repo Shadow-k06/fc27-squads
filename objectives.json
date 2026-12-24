@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798075495714,
+ "fetchedAt": 1798107243480,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "287-into-the-blizzard",
@@ -116,7 +116,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "273-play-3",
@@ -138,7 +138,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -224,7 +224,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "291-snowy-spoils",
@@ -270,7 +270,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "281-ultimate-gauntlet-6",
@@ -364,7 +364,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "294-winter-wildcards-crafting-upgrade-completionist",
@@ -498,7 +498,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "290-winter-wildcards-daily-play",
@@ -528,7 +528,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "286-winter-wildcards-daily-play-completionist",
@@ -590,7 +590,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "285-winter-wonderland-league-bonus-objective",
@@ -614,7 +614,12 @@
        "k": "rarity",
        "v": "Winter Wildcards",
        "ids": [
-        117
+        117,
+        35,
+        53,
+        59,
+        67,
+        70
        ],
        "n": 1
       }
@@ -631,7 +636,12 @@
        "k": "rarity",
        "v": "Winter Wildcards",
        "ids": [
-        117
+        117,
+        35,
+        53,
+        59,
+        67,
+        70
        ],
        "n": 1
       }
@@ -648,7 +658,12 @@
        "k": "rarity",
        "v": "Winter Wildcards",
        "ids": [
-        117
+        117,
+        35,
+        53,
+        59,
+        67,
+        70
        ],
        "n": 1
       }
@@ -663,7 +678,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "284-winter-wonderland-league-objective",
@@ -749,7 +764,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "280-barclaysmen-underdogs",
@@ -816,7 +831,63 @@
      ]
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
+  },
+  {
+   "id": "298-by-a-whisker",
+   "name": "By a Whisker",
+   "desc": "Celebrate Chelsea's 1-point title victory from their record-scoring 2009/10 season and earn exclusive rewards! All rewards are untradeable.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/298-by-a-whisker/",
+   "order": 3,
+   "rewards": "Didier Drogba (loan), 300 PL Barclaysmen Tokens",
+   "tasks": [
+    {
+     "id": "298:4878",
+     "title": "Deliver like Drogba",
+     "text": "Score at least 3 goals in 1 match with a ST (Preferred Position) in the PL Barclaysmen Live Event.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "298:4877",
+     "title": "English Backbone",
+     "text": "Score 22 goals in the PL Barclaysmen Live Event while having min. 2 players from England in your starting 11.",
+     "reward": "100 PL Barclaysmen Tokens, Badge item",
+     "squad": true,
+     "rules": [
+      {
+       "k": "nation",
+       "v": "England",
+       "ids": [
+        14
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "298:4876",
+     "title": "London is Blue",
+     "text": "Play 10 matches in the PL Barclaysmen Live Event while having min. 1 player from Chelsea (Premier League) in your starting 11.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": true,
+     "rules": [
+      {
+       "k": "club",
+       "v": "Chelsea (Premier League)",
+       "ids": [
+        5
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1798107243480
   },
   {
    "id": "112-claim-the-armband",
@@ -838,7 +909,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "222-daily-objectives",
@@ -868,7 +939,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "264-london-blues",
@@ -936,7 +1007,7 @@
      ]
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "272-red-devils-resurgence",
@@ -1004,7 +1075,7 @@
      ]
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "229-weekly-objectives",
@@ -1068,7 +1139,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "214-weekly-rush-points",
@@ -1122,7 +1193,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1160,7 +1231,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "44-champions-milestone",
@@ -1198,7 +1269,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "46-co-op-milestone",
@@ -1236,7 +1307,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "45-draft-milestone",
@@ -1274,7 +1345,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "123-gallery-foundations",
@@ -1328,7 +1399,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "81-gallery-milestone",
@@ -1382,7 +1453,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "48-live-events-milestone",
@@ -1420,7 +1491,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1458,7 +1529,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "43-rivals-milestone",
@@ -1496,7 +1567,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "50-rush-milestone",
@@ -1558,7 +1629,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1596,7 +1667,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "49-squad-building-milestone",
@@ -1634,7 +1705,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1727,7 +1798,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1773,7 +1844,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798075495714
+   "updatedAt": 1798107243480
   }
  ]
 }
