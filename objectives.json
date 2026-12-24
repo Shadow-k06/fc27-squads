@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798107243480,
+ "fetchedAt": 1798137732562,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,53 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "289-frozen-frenzy",
+   "name": "Frozen Frenzy",
+   "desc": "Keep your cool from the penalty spot! Take on the Frozen Frenzy challenges and score some frosty rewards. All rewards are untradable.",
+   "cat": "campaigns",
+   "ends": "Dec 26",
+   "endsAt": "2026-12-26T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/289-frozen-frenzy/",
+   "order": 2,
+   "rewards": "2x 85+ Gold Players Pack",
+   "tasks": [
+    {
+     "id": "289:4824",
+     "title": "Score in 6",
+     "text": "Score at least 1 goal in 6 separate matches in the Winter Wildcards Frozen Frenzy Live Event.",
+     "reward": "100 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "289:4823",
+     "title": "Win 4",
+     "text": "Win 4 matches in the Winter Wildcards Frozen Frenzy Live Event.",
+     "reward": "75 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "289:4822",
+     "title": "Win 2",
+     "text": "Win 2 matches in the Winter Wildcards Frozen Frenzy Live Event.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "289:4821",
+     "title": "Score 1",
+     "text": "Score 1 goal in the Winter Wildcards Frozen Frenzy Live Event.",
+     "reward": "Large Silver Pack",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
   },
   {
    "id": "287-into-the-blizzard",
@@ -116,7 +162,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "273-play-3",
@@ -138,7 +184,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -170,7 +216,7 @@
      ]
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -224,7 +270,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "291-snowy-spoils",
@@ -270,7 +316,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "281-ultimate-gauntlet-6",
@@ -364,7 +410,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "294-winter-wildcards-crafting-upgrade-completionist",
@@ -498,7 +544,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "290-winter-wildcards-daily-play",
@@ -528,7 +574,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "286-winter-wildcards-daily-play-completionist",
@@ -590,7 +636,53 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "322-winter-wildcards-live-event-completionist",
+   "name": "Winter Wildcards Live Event Completionist",
+   "desc": "Complete all Winter Wildcards Live Event Objectives to earn your completionist rewards. All rewards are untradeable.",
+   "cat": "campaigns",
+   "ends": null,
+   "endsAt": "2027-01-01T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/campaigns/322-winter-wildcards-live-event-completionist/",
+   "order": 2,
+   "rewards": "Rodrigo De Paul, Positional Excellence evo",
+   "tasks": [
+    {
+     "id": "322:5245",
+     "title": "Complete Snowball Brawl",
+     "text": "Complete the Winter Wildcards Snowball Brawl Objective.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "322:5244",
+     "title": "Complete Snowy Showoff",
+     "text": "Complete the Winter Wildcards Snowy Showoff Objective.",
+     "reward": "50 PL Barclaysmen Tokens, Winter Wildcards Premium Badge evo",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "322:5243",
+     "title": "Complete Silver Stars",
+     "text": "Complete the Winter Wildcards Silver Stars Objective.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "322:5242",
+     "title": "Complete Frozen Frenzy",
+     "text": "Complete the Winter Wildcards Frozen Frenzy Objective.",
+     "reward": "50 PL Barclaysmen Tokens",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
   },
   {
    "id": "285-winter-wonderland-league-bonus-objective",
@@ -678,7 +770,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "284-winter-wonderland-league-objective",
@@ -764,7 +856,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "280-barclaysmen-underdogs",
@@ -831,7 +923,7 @@
      ]
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "298-by-a-whisker",
@@ -887,7 +979,7 @@
      ]
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "112-claim-the-armband",
@@ -909,21 +1001,21 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
-   "id": "222-daily-objectives",
+   "id": "223-daily-objectives",
    "name": "Daily Objectives",
    "desc": "Play, complete and earn SP from daily objective every 24 hours!",
    "cat": "seasonal",
-   "ends": "Dec 24",
-   "endsAt": "2026-12-24T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/222-daily-objectives/",
+   "ends": "Dec 31",
+   "endsAt": "2026-12-31T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/223-daily-objectives/",
    "order": 3,
    "rewards": "10 SP",
    "tasks": [
     {
-     "id": "222:3397",
+     "id": "223:3399",
      "title": "Play 1",
      "text": "Play 1 match in any FUT game mode.",
      "reward": "10 SP",
@@ -931,7 +1023,7 @@
      "rules": []
     },
     {
-     "id": "222:3396",
+     "id": "223:3398",
      "title": "Scoring Success",
      "text": "Score 2 goals in any FUT game mode.",
      "reward": "10 SP",
@@ -939,7 +1031,121 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "241-holiday-sweater-evolving-stage-1",
+   "name": "Holiday Sweater Evolving - Stage 1",
+   "desc": "Equip the Holiday Sweaters Evolving - Stage 1 Kit and complete the objectives to earn additional SP.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/241-holiday-sweater-evolving-stage-1/",
+   "order": 3,
+   "rewards": "Holiday Sweaters Kit 2, 100 SP",
+   "tasks": [
+    {
+     "id": "241:3538",
+     "title": "Win 3",
+     "text": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "241:3537",
+     "title": "Score 3",
+     "text": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "241:3536",
+     "title": "Play 3",
+     "text": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "242-holiday-sweater-evolving-stage-2",
+   "name": "Holiday Sweater Evolving - Stage 2",
+   "desc": "Equip the Holiday Sweaters Evolving - Stage 2 Kit and complete the objectives to earn additional SP.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/242-holiday-sweater-evolving-stage-2/",
+   "order": 3,
+   "rewards": "Holiday Sweaters Kit 3, 100 SP",
+   "tasks": [
+    {
+     "id": "242:3541",
+     "title": "Win 3",
+     "text": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "242:3540",
+     "title": "Score 3",
+     "text": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "242:3539",
+     "title": "Play 3",
+     "text": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "243-holiday-sweater-evolving-stage-3",
+   "name": "Holiday Sweater Evolving - Stage 3",
+   "desc": "Equip the Holiday Sweaters Evolving - Stage 3 Kit and complete the objectives to earn additional SP.",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/243-holiday-sweater-evolving-stage-3/",
+   "order": 3,
+   "rewards": "3x 84+ Gold Players Pack, 350 SP",
+   "tasks": [
+    {
+     "id": "243:3544",
+     "title": "Win 3",
+     "text": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "243:3543",
+     "title": "Score 3",
+     "text": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "243:3542",
+     "title": "Play 3",
+     "text": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped.",
+     "reward": "50 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
   },
   {
    "id": "264-london-blues",
@@ -1007,7 +1213,7 @@
      ]
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "272-red-devils-resurgence",
@@ -1075,31 +1281,85 @@
      ]
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
-   "id": "229-weekly-objectives",
+   "id": "226-seasonal-objective",
+   "name": "Seasonal Objective",
+   "desc": "Complete Seasonal Objectives to earn SP!",
+   "cat": "seasonal",
+   "ends": null,
+   "endsAt": "2027-01-14T07:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/226-seasonal-objective/",
+   "order": 3,
+   "rewards": "500 SP",
+   "tasks": [
+    {
+     "id": "226:3408",
+     "title": "Play 25",
+     "text": "Play 25 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+     "reward": "200 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "226:3407",
+     "title": "Play 20",
+     "text": "Play 20 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+     "reward": "200 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "226:3406",
+     "title": "Play 15",
+     "text": "Play 15 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+     "reward": "200 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "226:3405",
+     "title": "Play 10",
+     "text": "Play 10 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+     "reward": "200 SP",
+     "squad": false,
+     "rules": []
+    },
+    {
+     "id": "226:3404",
+     "title": "Play 5",
+     "text": "Play 5 matches in Squad Battles on any difficulty (or Rivals/Champions).",
+     "reward": "200 SP",
+     "squad": false,
+     "rules": []
+    }
+   ],
+   "updatedAt": 1798137732562
+  },
+  {
+   "id": "230-weekly-objectives",
    "name": "Weekly Objectives",
    "desc": "Complete Weekly Objectives to earn SP!",
    "cat": "seasonal",
-   "ends": "Dec 24",
-   "endsAt": "2026-12-24T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/229-weekly-objectives/",
+   "ends": "Dec 31",
+   "endsAt": "2026-12-31T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/230-weekly-objectives/",
    "order": 3,
-   "rewards": "750 SP",
+   "rewards": "1000 SP",
    "tasks": [
     {
-     "id": "229:3423",
+     "id": "230:3428",
      "title": "Score 10",
-     "text": "Score 10 goals in any FUT game mode using a player from Chelsea (Premier League).",
-     "reward": "250 SP",
+     "text": "Score 10 goals in any FUT game mode using a player from Arsenal (Premier League).",
+     "reward": "400 SP",
      "squad": true,
      "rules": [
       {
        "k": "club",
-       "v": "Chelsea (Premier League)",
+       "v": "Arsenal (Premier League)",
        "ids": [
-        5
+        1
        ],
        "n": 1,
        "area": "attack"
@@ -1107,53 +1367,53 @@
      ]
     },
     {
-     "id": "229:3422",
+     "id": "230:3427",
      "title": "Win 10",
      "text": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush).",
-     "reward": "250 SP",
+     "reward": "400 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "229:3421",
+     "id": "230:3426",
      "title": "Play 10",
      "text": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals).",
-     "reward": "250 SP",
+     "reward": "400 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "229:3420",
+     "id": "230:3425",
      "title": "Buy 10",
      "text": "Buy 10 Player Items using Buy Now in the Transfer Market.",
-     "reward": "250 SP",
+     "reward": "400 SP",
      "squad": false,
      "rules": []
     },
     {
-     "id": "229:3419",
+     "id": "230:3424",
      "title": "List 10",
      "text": "List 10 player items in the Transfer Market.",
-     "reward": "250 SP",
+     "reward": "400 SP",
      "squad": false,
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
-   "id": "214-weekly-rush-points",
+   "id": "215-weekly-rush-points",
    "name": "Weekly Rush Points",
    "desc": "Complete Rush Bonuses alongside your teammates to earn Rush Points and pack rewards! All rewards are untradeable.",
    "cat": "seasonal",
-   "ends": "Dec 24",
-   "endsAt": "2026-12-24T17:59:59Z",
-   "url": "https://www.fut.gg/objectives/seasonal/214-weekly-rush-points/",
+   "ends": "Dec 31",
+   "endsAt": "2026-12-31T17:59:59Z",
+   "url": "https://www.fut.gg/objectives/seasonal/215-weekly-rush-points/",
    "order": 3,
    "rewards": "100 PL Barclaysmen Tokens",
    "tasks": [
     {
-     "id": "214:3298",
+     "id": "215:3303",
      "title": "35,000 Rush Points",
      "text": "Earn 35,000 points by completing bonuses in Rush.",
      "reward": "60 PL Barclaysmen Tokens",
@@ -1161,7 +1421,7 @@
      "rules": []
     },
     {
-     "id": "214:3297",
+     "id": "215:3302",
      "title": "25,000 Rush Points",
      "text": "Earn 25,000 points by completing bonuses in Rush.",
      "reward": "50 PL Barclaysmen Tokens",
@@ -1169,7 +1429,7 @@
      "rules": []
     },
     {
-     "id": "214:3296",
+     "id": "215:3301",
      "title": "20,000 Rush Points",
      "text": "Earn 20,000 points by completing bonuses in Rush.",
      "reward": "40 PL Barclaysmen Tokens",
@@ -1177,7 +1437,7 @@
      "rules": []
     },
     {
-     "id": "214:3295",
+     "id": "215:3300",
      "title": "10,000 Rush Points",
      "text": "Earn 10,000 points by completing bonuses in Rush.",
      "reward": "30 PL Barclaysmen Tokens",
@@ -1185,7 +1445,7 @@
      "rules": []
     },
     {
-     "id": "214:3294",
+     "id": "215:3299",
      "title": "2,500 Rush Points",
      "text": "Earn 2,500 points by completing bonuses in Rush.",
      "reward": "20 PL Barclaysmen Tokens",
@@ -1193,7 +1453,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1231,7 +1491,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "44-champions-milestone",
@@ -1269,7 +1529,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "46-co-op-milestone",
@@ -1307,7 +1567,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "45-draft-milestone",
@@ -1345,7 +1605,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "123-gallery-foundations",
@@ -1399,7 +1659,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "81-gallery-milestone",
@@ -1453,7 +1713,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "48-live-events-milestone",
@@ -1491,7 +1751,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1529,7 +1789,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "43-rivals-milestone",
@@ -1567,7 +1827,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "50-rush-milestone",
@@ -1629,7 +1889,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1667,7 +1927,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "49-squad-building-milestone",
@@ -1705,7 +1965,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1798,7 +2058,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1844,7 +2104,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798107243480
+   "updatedAt": 1798137732562
   }
  ]
 }
