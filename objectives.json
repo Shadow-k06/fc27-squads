@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798527596497,
+ "fetchedAt": 1798564375839,
  "source": "fut.gg",
  "groups": [
   {
@@ -46,7 +46,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "305-festive-cheer",
@@ -92,37 +92,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
-  },
-  {
-   "id": "304-formation-champions-objective-ii",
-   "name": "Formation Champions Objective II",
-   "desc": "Complete the Formation Champions Objective II to earn Champions Tokens!",
-   "cat": "campaigns",
-   "ends": "Dec 29",
-   "endsAt": "2026-12-29T08:59:59Z",
-   "url": "https://www.fut.gg/objectives/campaigns/304-formation-champions-objective-ii/",
-   "order": 2,
-   "rewards": "50 Champions Tokens",
-   "tasks": [
-    {
-     "id": "304:4930",
-     "title": "Built on Two",
-     "text": "Score in 5 separate matches using the 4-2-3-1 or 4-2-2-2 (without changing) in FUT Champions.",
-     "reward": "25 Champions Tokens",
-     "squad": false,
-     "rules": []
-    },
-    {
-     "id": "304:4929",
-     "title": "Wing-Back Rampage",
-     "text": "Score in 3 separate matches using the 3-4-2-1 or 3-5-2 (without changing) in FUT Champions.",
-     "reward": "35 Champions Tokens",
-     "squad": false,
-     "rules": []
-    }
-   ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "287-into-the-blizzard",
@@ -192,7 +162,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "273-play-3",
@@ -214,7 +184,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "244-premier-league-barclaysmen-era-home-kit",
@@ -246,7 +216,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "270-season-3-pl-barclaysmen-tiered-objective",
@@ -300,7 +270,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "301-snowy-showoff",
@@ -346,7 +316,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "291-snowy-spoils",
@@ -392,7 +362,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "294-winter-wildcards-crafting-upgrade-completionist",
@@ -526,7 +496,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "303-winter-wildcards-daily-login-completionist",
@@ -588,7 +558,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "323-winter-wildcards-evolution-boost",
@@ -672,7 +642,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "322-winter-wildcards-live-event-completionist",
@@ -718,7 +688,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "280-barclaysmen-underdogs",
@@ -785,7 +755,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "298-by-a-whisker",
@@ -842,7 +812,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "112-claim-the-armband",
@@ -864,7 +834,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "223-daily-objectives",
@@ -894,7 +864,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "241-holiday-sweater-evolving-stage-1",
@@ -932,7 +902,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "242-holiday-sweater-evolving-stage-2",
@@ -970,7 +940,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "243-holiday-sweater-evolving-stage-3",
@@ -1008,7 +978,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "264-london-blues",
@@ -1076,7 +1046,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "272-red-devils-resurgence",
@@ -1144,7 +1114,7 @@
      ]
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "226-seasonal-objective",
@@ -1198,7 +1168,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "230-weekly-objectives",
@@ -1262,7 +1232,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "215-weekly-rush-points",
@@ -1316,7 +1286,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "246-welcome-to-premier-league-barclaysmen",
@@ -1354,7 +1324,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "44-champions-milestone",
@@ -1392,7 +1362,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "46-co-op-milestone",
@@ -1430,7 +1400,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "45-draft-milestone",
@@ -1468,7 +1438,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "123-gallery-foundations",
@@ -1522,7 +1492,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "81-gallery-milestone",
@@ -1576,7 +1546,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "48-live-events-milestone",
@@ -1614,7 +1584,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "51-moments-stars-milestone",
@@ -1652,7 +1622,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "43-rivals-milestone",
@@ -1690,7 +1660,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "50-rush-milestone",
@@ -1752,7 +1722,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "42-squad-battles-milestone",
@@ -1790,7 +1760,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "49-squad-building-milestone",
@@ -1828,7 +1798,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "98-ted-lassos-masterclass",
@@ -1921,7 +1891,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   },
   {
    "id": "47-transfer-market-milestone",
@@ -1967,7 +1937,7 @@
      "rules": []
     }
    ],
-   "updatedAt": 1798527596497
+   "updatedAt": 1798564375839
   }
  ]
 }
